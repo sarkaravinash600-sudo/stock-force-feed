@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-27 03:25:05",
+  "updated": "2026-12-27 07:01:19",
   "system": {
     "connected": true,
     "trading": true,
     "live": true,
-    "pid": 10816,
+    "pid": 17516,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 31
+    "heartbeat_age_sec": 15
   },
   "collections": [
     {
