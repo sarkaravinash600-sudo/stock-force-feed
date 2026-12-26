@@ -1,62 +1,62 @@
 {
-  "asof": "2026-12-27 07:00",
-  "generated_at": "2026-12-27T07:00:58.652639+09:00",
-  "summary": "국내 증시는 연말 배당락과 외국인 순매도 지속 등 수급 변동성 속에서 방향성을 모색했습니다. 코스닥에서는 로봇과 소부장 업종이 차별화된 흐름을 보였고, 거시경제 측면에서는 자영업자와 중소기업의 부채 부담이 가중되었습니다. 산업계는 철강업계의 저성장 생존 경쟁과 자동차 시장의 가격 등락이 이어졌습니다.",
-  "summary_long": "국내 증시는 연말 폐장을 앞두고 배당락과 수급 공백 등 다양한 변수 속에서 방향성을 모색하는 흐름을 보였습니다. 코스피 시장에서는 외국인 투자자들의 이탈이 이어지며 이달 들어 11조 원이 넘는 순매도가 발생했고, 외국인 보유 비중도 8개월 만에 최저 수준인 37.27퍼센트로 낮아졌습니다. 이와 함께 미중 반도체 갈등 재점화 우려와 연준의 통화정책 경계감이 겹치면서 증시의 연말 랠리 여부가 시험대에 올랐습니다. 연말 한산한 장세 속에서 배당락과 수급 변동성을 경계하는 움직임이 나타났으며, 코스닥 시장에서는 로봇과 소부장 업종이 주도주로 거론되며 차별화된 흐름을 보였습니다. 거시경제 지표 측면에서는 자영업자와 중소기업의 부채 부담이 가중되는 양상을 보였습니다. 자영업자 빚이 1100조 원에 육박한 가운데 금리 상승 시 이자 부담이 급증할 것으로 우려되었으며, 중소기업 역시 대기업보다 높은 차입 비중으로 금리 변동에 취약한 구조를 드러냈습니다. 산업계에서는 철강업계가 더딘 수요 회복과 높아지는 무역장벽 속에서 저성장 생존 경쟁을 벌이고 있으며, 자동차 시장에서는 하이브리드차 가격이 상승하고 전기차 가격이 하락하는 등 물가 등락이 엇갈렸습니다. 또한 정부가 2조 원 규모의 중기퇴직연기금 벤처투자를 허용하는 정책적 움직임도 함께 주목을 받았습니다.",
+  "asof": "2026-12-27 08:00",
+  "generated_at": "2026-12-27T08:00:24.672242+09:00",
+  "summary": "2026년 국내 금융시장은 기준금리 인상과 증시 변동성 속에서 채권시장 출렁임과 자영업자 이자 부담 증가를 겪었습니다. 중동전 리스크 속에서도 3.8% 성장과 수출 1조 달러를 기록했으나, AI 거품 우려와 환율 변동성 등이 이어졌습니다. 유통업계는 초단기 트렌드로 조기 퇴장 양상을 보였고 지자체들은 지역 경제 성장 전략을 밝혔습니다.",
+  "summary_long": "2026년 국내 금융시장은 기준금리 인상과 증시 급등락 속에서 산 높고 골이 깊은 한 해를 보냈습니다. 채권시장이 출렁였으며, 자영업자 대출이 1097조 원에 달하는 가운데 금리 0.25%p 상승으로 연 이자가 1조 9000억 원 늘어나는 부담을 겪었습니다. 한국 경제는 중동전 리스크 속에서도 3.8% 성장과 수출 1조 달러를 기록했으나 지갑은 제자리에 머물렀습니다. 환율 측면에서는 2027년 원·달러 환율이 1200원대로 내려갈 가능성이 제기되는 등 환율 변동성에 대한 관심이 이어졌습니다. 글로벌 시장에서는 인공지능(AI) 거품이 터질 경우 한국과 대만이 최대 피해를 입어 세계 경제에서 1조 7000억 달러가 증발할 수 있다는 분석이 제기되었습니다. 인천경제청은 산업용지 부족으로 올해 외국인투자 목표 달성이 불발되었으며, 공군은 지원이 끝난 익스플로러를 벗어나기 위해 380억 원 규모의 지휘망 계약을 추진했습니다. 유통업계는 초단기로 바뀌는 편의점 트렌드 속에서 메가 히트가 아니면 조기 퇴장하는 양상을 보였습니다. 지방자치단체들은 신년 인터뷰를 통해 AI 데이터센터 특구 육성과 반도체 산단 유치 등 지역 경제 성장 전략을 밝혔습니다.",
   "themes": [
-    "반도체",
     "금리/연준",
+    "반도체",
     "환율",
     "중국/수출"
   ],
   "highlights": [
     {
-      "title": "3년간 보험료 반값…1·2세대 실손, 5세대로 갈아타기 늘었다",
-      "link": "https://www.yna.co.kr/view/AKR20261226024500002",
+      "title": "베트남 경제 모닝 브리핑 | 2026년 12월 27일",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NUTRhd19YOTBBVUZrZXRxN2lkZ2ZtTW5nMjRwdjltQW10cV9IVU5TajVzUmk3bXBmQjhfZmU5cTBJcDN0bGVpMWFSYUJCQ0ZfVU8wakdHaWI4dFI1SVJMYnFuMks5MDQ4TmNIc042bEc?oc=5",
+      "source": "굿모닝베트남미디어",
+      "time": "07:56"
+    },
+    {
+      "title": "진호건 통합특별시의회위원장, “지역 특성과 현장 요구 담은 사회연대경제 조례 마련해야” &gt; 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIeWNuRnVNdmcyNXRYcDFEZTh4TmMyTHREbGZSWWlKZlY5Z09oZTFDSHBnM0JObVhlQXY4eEcyWVc4WjBIRmJJREFMYw?oc=5",
+      "source": "더코리아",
+      "time": "07:53"
+    },
+    {
+      "title": "자영업자 대출 1천97조…금리 0.25%p 상승에 연 이자 1조9천억 늘어",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Uem9NMW1YQmdIRFJ6cWNhR1ZxcHFJdHVYSU05OXZWMWdJU2FOZndNTXZ4WHNtVUtEVGhULUZUTU40WDhRalRzVmxrV1VRaE1MUkdUZlRucHM2QW1MQWhBU0RvUjZiTk5l?oc=5",
+      "source": "공감신문",
+      "time": "07:47"
+    },
+    {
+      "title": "“AI 거품 터지면 韓·대만 최대 피해…세계 경제 1조7000억달러 증발”",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2Q3ctVVdZMEJfNGh1SGFqN2lGTHdfZnNZNTJnUU1kamp4UG4wUWhwTUs1NWg3UzZNM3pRM0VPbENJRWhQVHE3by1sYkQ5RzdQN2xNVy0xTmJwUQ?oc=5",
+      "source": "한국경제",
+      "time": "07:42"
+    },
+    {
+      "title": "[EKW 경제] 한국 돈 100만 원의 가치로 살펴본 2026년 환율 변화",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wNS1jNnY4VGR3UUtPTUhBQzZvN253cElHb2ZuYTA4M1k1VkhKSzF3RlZoYWRJMktqZGtHcjJHNjVGcEhDVkNSc1VyMDRwMmJ1MEZQVGRCc0hUaGQtZUV2VzVNUEYtUQ?oc=5",
+      "source": "www.ekw.co.kr",
+      "time": "07:40"
+    },
+    {
+      "title": "[이색조달] 공군 지휘망, 지원 끝난 익스플로러 벗어난다…380억 원 계약",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rbE5QdnhtblJYRWF6ekpTNXlCNXd6T2dEeEVPblBjWk51ZVJQaVlqWHhOT25YNUh6UFhVN3FGVXZ6SnZZeXJpNktNVDNuRWQyNXF4bkhfVVptc2xDMENWOFE1VnRuTHI5VkM1dF9R?oc=5",
+      "source": "조달경제신문",
+      "time": "07:35"
+    },
+    {
+      "title": "박정선 특별시의원, 사회연대경제 자립이 지역순환경제의 출발점 &gt; 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwblRZek9lOEFHNmhtaXJCZEN3QWZTUmE3cUxvdUhGUnZyNEUxaGxqdTVsdlAxblpBdjJxR1RuVXg1RDBJSUl5LWFqQQ?oc=5",
+      "source": "더코리아",
+      "time": "07:34"
+    },
+    {
+      "title": "미식축구장만한 공항 라운지…美항공사들 '큰손' 고객 유치 경쟁",
+      "link": "https://www.yna.co.kr/view/AKR20261227006800072",
       "source": "",
-      "time": "06:45"
-    },
-    {
-      "title": "더딘 회복세·높아지는 무역장벽…철강업계, 저성장 속 생존경쟁",
-      "link": "https://www.yna.co.kr/view/AKR20261224175700003",
-      "source": "",
-      "time": "06:35"
-    },
-    {
-      "title": "자영업자 빚 1천100조 육박…금리 0.25%p 오르면 이자 1.9조↑",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQWWhkZVpSTjYwWnVhZlVUVmEyb0JMa0NTWTNGM3RjZjFiZkp0QzFoQ2hSNXpRTHFZOHBVSUNITmhnRDdYUHlVWXItMnRwNlpZUXdJdW1MNGJMMmPSAWBBVV95cUxQYlBRTjlMNEo5Q3ZhQ0lpSlFDT2poa2VyWWd4dU5vcFJxY3NEWGRQQzNUY3EydlJyN0xWdGc1OG9EYUVqRWpBcWlDMkt4aGlvQ044WDM0Ml9PS2dMX0lnank?oc=5",
-      "source": "연합뉴스",
-      "time": "06:33"
-    },
-    {
-      "title": "[다음 주 증시 전망] '서명' 대기 셋째 날…배당 막차·의사록까지, 28일 개장 전 '5가지 체크포인트'",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5nS29WcUNtUjhLOFVxelppbmY4MFZKY2VScm9Da3V0dmthdmtWZHNoWkdWRlE0b3RGYjQyTmloZENlVXY4WkdIWHRoR0ZnbzZ0dGlsUG5hVTRNWTlEX1dFQkpja1J3UTVtNVR1UWlMbw?oc=5",
-      "source": "톱뉴스",
-      "time": "06:31"
-    },
-    {
-      "title": "하이브리드차 8% 오르고 전기차 1% 내리고…엇갈린 자동차 물가",
-      "link": "https://www.yna.co.kr/view/AKR20261224155700003",
-      "source": "",
-      "time": "06:31"
-    },
-    {
-      "title": "정부, 2조원 규모 중기퇴직연기금 벤처투자 허용 추진",
-      "link": "https://www.yna.co.kr/view/AKR20261224159000030",
-      "source": "",
-      "time": "06:31"
-    },
-    {
-      "title": "토스트 굽기 '알바생 이순채' 효과…이삭토스트 매출 71.5% 급증",
-      "link": "https://www.yna.co.kr/view/AKR20261226039900030",
-      "source": "",
-      "time": "06:31"
-    },
-    {
-      "title": "코스피 외국인 보유 비중 37.27%, 8개월 만에 최저…이달 11.5조원 순매도",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15dFdkODZEanFsNUctUklwM2N1Tnk0ODN4U001TDFOcFUwSHFmR2ZNcDk2LUk5Njhka0p0NmQycVB6bDRBZzJCdkhGWWlWVnA0d3JacHJGT21GV0NuZnFYZlE5WFFqa0ZMOWFaUExENA?oc=5",
-      "source": "톱뉴스",
-      "time": "06:30"
+      "time": "07:28"
     }
   ],
   "note": "AI 작성 시황 · 참고용(투자판단 책임은 본인)"
