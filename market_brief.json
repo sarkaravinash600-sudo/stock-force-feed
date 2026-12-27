@@ -1,62 +1,62 @@
 {
-  "asof": "2026-12-27 20:00",
-  "generated_at": "2026-12-27T20:00:12.994125+09:00",
-  "summary": "글로벌 금융시장에서는 미 자금의 이동과 반도체주 약세 등이 나타났습니다. 국내 증시는 한산한 거래 속에서 배당락과 외국인 수급이 주요 변수로 작용했습니다. 한국은행은 물가 오름세를 고려해 금리 운용에 신중한 입장을 시사했습니다.",
-  "summary_long": "글로벌 금융시장에서는 금리 인상 기조와 인공지능 관련 회의론 속에서 미국 자금이 유럽과 일본, 인도 등지로 이동하는 흐름이 나타났습니다. 뉴욕증시에서는 다우존스지수가 상승세를 보이며 산타 랠리 지속 여부에 관심이 집중된 가운데, 반도체주는 수출 통제 우려로 약세 흐름을 보였습니다. 국내 외환시장에서 환율은 1330원대 수준으로 내려온 가운데, 연말 네고 물량과 배당금 역송금 요인이 주목받는 모습을 보였습니다. 국내 증시는 한 주간 상승 흐름을 보이며 연말을 앞두고 다소 한산한 거래 양상 속에서 배당락과 외국인 수급 변동성이 주요 변수로 작용했습니다. 한국은행은 내년 물가가 목표 수준을 웃도는 오름세를 상당 기간 이어갈 것으로 전망하면서 금리 방향성과 관련해 신중한 운용 입장을 시사했습니다. 이와 함께 기준금리 인상이 취약계층과 자영업자의 이자 부담에 미치는 영향에 대한 우려가 제기되었으며, 연말 대출금리와 물가 지표를 확인하려는 움직임이 이어졌습니다. 코스닥 시장 일부 기업들은 주가 급락 여파로 유상증자 발행가가 큰 폭으로 낮아지는 등 수급 변동성을 보였습니다. 지역 경제 부문에서는 지자체별로 민생경제 회복과 기업 유치를 위한 정책 성과가 발표되었고, 불빛축제 등 지역 행사가 경제적 효과를 거두었다는 소식이 전해졌습니다.",
+  "asof": "2026-12-28 07:00",
+  "generated_at": "2026-12-28T07:00:50.395821+09:00",
+  "summary": "연말 금융시장은 미국 연준의 회의록 공개를 앞두고 금리 인상 시계에 주목했습니다. 국내 증시는 삼성전자 배당락과 반도체 규제 우려 속에서 수급 변수와 1월 효과 기대를 동시에 보였습니다. 주담대 금리가 상승하고 민생 경제 양극화가 지속되는 가운데 기업들의 새해 경기 전망은 우려가 큰 양상을 나타냈습니다.",
+  "summary_long": "연말 금융시장은 미국 연방준비제도의 12월 회의록 공개를 앞두고 추가 금리 인상 베팅과 금리 인상 시계에 주목하는 흐름을 보였습니다. 올해 마지막 3거래일을 남겨둔 국내 증시는 삼성전자의 배당락과 미국 금리 인상 이슈, 반도체 규제 우려가 맞물리며 마지막 고비를 지나는 모습이었습니다. 코스피 시장은 산타 랠리 대신 연말 수급 변수와 북클로징, 윈도드레싱 등의 요인 속에서 1월 효과에 대한 기대감을 함께 내비쳤습니다. 대내적으로는 4대 금융지주 은행장 인선에 대한 금융감독원의 집중 점검이 이어졌고 가상자산 거래소 해킹 협박과 관련해 금융당국이 핫라인을 구축하는 등 시장 관리 체제가 강화되었습니다. 주택담보대출 금리가 7% 임계점에 육박하면서 내년도 상승 압력 전망에 따라 대출 차주들의 부담이 커졌고, 불황 여파로 초단기 취업자가 역대 최대를 기록하는 등 민생 경제의 양극화 우려가 지속되었습니다. 반도체 산업을 둘러싼 훈풍과 규제 변수가 공존하는 가운데, 국내 기업들의 새해 첫 달 경기 전망은 연말 특수 실종과 맞물려 기대보다 우려가 큰 양상을 나타냈습니다.",
   "themes": [
     "금리/연준",
     "반도체",
-    "환율",
-    "중국/수출"
+    "중국/수출",
+    "환율"
   ],
   "highlights": [
     {
-      "title": "17만명 찾은 불빛축제…경제효과 120.8억",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMRWVrSmM1cFBlNF9UcVdBd05kMV84LWpwcEF4VmFXTDBUUVZROWF4eUxBTjNnc3pDWGdOMHJkLWRuX0RQXzkyQUp5RDc3ME5SZEo5UlNpUUtGSDVMeWZn?oc=5",
-      "source": "경상매일신문",
-      "time": "19:58"
+      "title": "[뉴욕증시 주간전망] 연준 회의록에 쏠린 월가의 눈...2027년 금리 인상 시계 주목",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd2k2bTEteXpjaFZXSW5ocjJ4dnUzTHlBUXhlMGloTGp2MUhOSGp5YlUyOEd2anlBT2cwNWVsZUQ2V24xcmRPbGpFUXVTVEtyNzBpT0l6cmg3blhjRFI4T2E4UFRWNENoRHllQ3M1OFBJQWw0cjBuXzhlcHppekZESjVR?oc=5",
+      "source": "글로벌이코노믹",
+      "time": "06:49"
     },
     {
-      "title": "금리인상·AI회의론에…美→유럽·日·印 뭉칫돈",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5bThFam5zWTUwVG1fWHM1NXYzanRuMnlndUxyOERSTWpGNVpjYmRabXhocm1fd0ptN0xONU5zVHh1S0hJUEJHaE5Cb3VrdTBLMkt5QWpoQmhIZGxURnBpdDNxd2tOUm5ZVnpfUXZjN25meHc?oc=5",
-      "source": "마켓인",
-      "time": "19:34"
-    },
-    {
-      "title": "사회연대경제 필요하다 81.2%…충남도 여론조사 결과 발표",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EUEdfV3BVX0U5Q3FYV2pQQXJwZEFrOXNVWkJSWVdtNWY4cE9BR3c4aXVGclNGZXdncUFXVnB1Y2pOYTBDOF9jTnhhOE81akVFMGllSVRscFcxanF0dDlVeg?oc=5",
-      "source": "타파인",
-      "time": "19:26"
-    },
-    {
-      "title": "다음 주 경제 일정, 연말 물가·대출금리에서 무엇을 확인해야 하나",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JVDJEX1lXSG9lWWR4TFNSd1JkMVB6MEdqZExSVjFYYUdPV2oyS29rTmMzN3JHSlNyMlB1dXQtaC00Z0VXYXdPbG9CRW1veWZFY1BhU3l0MVhCeUZiT2ZGRHhpa1FDYWpxVVF3SWpGQQ?oc=5",
-      "source": "강릉뉴스",
-      "time": "19:26"
-    },
-    {
-      "title": "코스피, 한 주간 1.86% 올라 5240선…올해 마지막 주 배당락·외국인 수급 주목",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10ZG5VTHdraFZyRm9yZjVROUZ4Sk9MOGV2Ti1YanEtNktMNTFkU1BsTHduNE41RGxPeTQyLTFpZGJhTlNCeU9uT3MwWVk3YTA0UmRTS0NaQUVGOVlhSUZsRkVicUxkd1o4cVRN0gFvQVVfeXFMUGJ5UktPSzhPd0RWdEZpcDBqRU53TUctUmRDallWdllJd0trd18wWE5SQ1RBS1lnNTFyWEhBNVhCTzBkTVNJdDZISndCSlBzU3R6MWk0bDU2NVlCcVNGX01wbk53VW5rZUlmay1meTkw?oc=5",
-      "source": "펜앤마이크",
-      "time": "19:24"
-    },
-    {
-      "title": "[이번주 증시] 연말 앞두고 한산할 듯...수급 변동성은 유의",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JMmRKRHhqcE41Mkp0dTVRWnJsazd2VXhzWEYtd1FGS09kRE9aRTRNZFdLblNiLTVmWURFdlRZOGhFSXpQenptMVhVNi16Uk5uYWZpYnZxQUI5aWRfaG1Tc29qS3pSMi1GOEhZUUxwOGF2UQ?oc=5",
-      "source": "오피니언뉴스",
-      "time": "19:05"
-    },
-    {
-      "title": "[이번주 환율] 1330원대로 내려온 환율…연말 네고·배당금 역송금 주목",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wQ3VqRTkzRG9hQ1ZUVVVsWlp1Qkp0djhGLVBHVmFWaXczeDhWbWdjUVcwYjhGQW9HVUEyYm5wU00yYUIyTFVGOUphYk9sZzhUWFJ4bGgzWVlWck9mZEU5QXVrRnNnT1BVeEowSWdremFpZw?oc=5",
-      "source": "오피니언뉴스",
-      "time": "19:04"
-    },
-    {
-      "title": "李대통령 \"일각서 집값폭락 걱정…경착륙해도 시장개입 않을 것\"",
-      "link": "https://www.yna.co.kr/view/AKR20261227055000001",
+      "title": "가상자산 거래소 4곳에 해킹 협박 8건…금감원 핫라인 구축",
+      "link": "https://www.yna.co.kr/view/AKR20261224146500002",
       "source": "",
-      "time": "19:03"
+      "time": "06:45"
+    },
+    {
+      "title": "재건축 코앞인데 \"지금 팔아요\"…은마아파트 집주인 속사정 [시장톡]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qQWFBVDJpd18xSkhUTURRRHFBZEVKVkVmMVBiRVZMaU9lTjFidl9uLU9qS2V6Q1g2cUNRNnJMcWJpaFZETG1RLS1zeXk3Y3d4UFBRbjFRR1BHUQ?oc=5",
+      "source": "한국경제",
+      "time": "06:30"
+    },
+    {
+      "title": "희망과 절망 사이, ‘아슬아슬한’ 홈플러스 노동자",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LekF6QVFWQ3F1T01VNW9GeENCX2VfemFfNFhxNjZfXzN6WWZLRHRXSWJ5R2M3R09WTHpUbUVXODZEZGQyQXlaTXI5SzVvdjUzZ3VST01TdXJfMnZleGZHc3hjdmMzQ19ZQndKam0tM2g?oc=5",
+      "source": "매일노동뉴스",
+      "time": "06:30"
+    },
+    {
+      "title": "[아듀 2026] 코스피, 9000 찍고 반토막… 반도체가 뒤흔든 1년",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zaDVkaGpzWG5rM3oxWTU2YlFWVU9pdkF1Q1lnbVl3aFNkQ0ZkWUVGZmFDMFowUjlqTkRkay1FZUJxTmpOUVhlZHRTYUtVWmQwVWpXSzg5bEpTdUJzanlPUEJFWGV1UXBzSE9BeEFMUXLSAXRBVV95cUxQaHp2VDZJZU9oZmJqanlSVnVOaWJ5MV9LaUNZMGliUEhKVENjTk53VVlucGF1eXE3UzVuSlAxVlo5WlNoMlBTRXFSRlJoQmNXTDJidTBZV1c3ZHp1UlI2ekY1MERqMXFlSWFENWJQcnQybWVVdg?oc=5",
+      "source": "IT조선",
+      "time": "06:30"
+    },
+    {
+      "title": "올해 마지막 3거래일…美 금리·반도체 규제에 쏠린 눈 [주간 증시 전망]",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00VFRiTVFsZTVSWXd6UG9LRG5aRldwUmZCTnNwNnJKYzMxY3RpV1lvQ0tmMzgwVzNnM3BFdHhKTWhLOGlnV3kzd0Y3YjROZ2VSOGfSAVNBVV95cUxPQ1phNkpxZXRHUkpSYzFUNWl0dzYtNXJZbzZBRXV2dHBfX1pyQTNFcDFVV1lnQWtXVkViSm5FNlJOQUdlM0lndkVvZk1aX01kTGpHYw?oc=5",
+      "source": "서울경제",
+      "time": "06:15"
+    },
+    {
+      "title": "“삼전닉스도 코스피도 더 갈 수 있다”…20년 가치투자 고수의 통찰",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TQXIzaVZWTlMtS3dMZEduN3JBYzRJOVg2eTNDalp2aTY3dzF4Ylh2bEh0VHpHbjUyMmpDSHNjQmtMRlU5alpGNUx2RVlpcGxXUmc?oc=5",
+      "source": "매일경제 마켓",
+      "time": "06:13"
+    },
+    {
+      "title": "삼전닉스 요란떨때… 수익률 400·500% 찍은 톱종목 따로 있었다",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE53Tmx4WmxJRVBWRXFPQmpscUlHVUJmSnNRcHl4YjFHU2haTHYxMUZtMUdDcU9aa012LWlPeW9kejVmMENZWGRUT2cta1hIbXVQV0E?oc=5",
+      "source": "매일경제 마켓",
+      "time": "06:13"
     }
   ],
   "note": "AI 작성 시황 · 참고용(투자판단 책임은 본인)"
