@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 07:00",
+  "updated": "2026-12-28 07:01",
   "todayRealized": 0,
   "weekRealized": 0,
   "realizedSeries": [
@@ -1626,6 +1626,10 @@
     {
       "d": "2026-12-24",
       "v": 10312
+    },
+    {
+      "d": "2026-12-28",
+      "v": 0
     }
   ],
   "totalBuying": 61545430,
@@ -1640,7 +1644,7 @@
   "primary_account": "3699285811",
   "accounts": {
     "5101152910": {
-      "updated": "2026-12-28 07:00",
+      "updated": "2026-12-28 07:01",
       "todayRealized": 0,
       "weekRealized": 0,
       "realizedSeries": [],
@@ -1655,7 +1659,7 @@
       "cumRealized": 365930
     },
     "5931460210": {
-      "updated": "2026-12-28 07:00",
+      "updated": "2026-12-28 07:01",
       "todayRealized": null,
       "weekRealized": null,
       "realizedSeries": [],
@@ -1670,7 +1674,7 @@
       "cumRealized": null
     },
     "6070547210": {
-      "updated": "2026-12-28 07:00",
+      "updated": "2026-12-28 07:01",
       "todayRealized": null,
       "weekRealized": null,
       "realizedSeries": [],
@@ -1685,7 +1689,7 @@
       "cumRealized": null
     },
     "6138743810": {
-      "updated": "2026-12-28 07:00",
+      "updated": "2026-12-28 07:01",
       "todayRealized": null,
       "weekRealized": null,
       "realizedSeries": [],
