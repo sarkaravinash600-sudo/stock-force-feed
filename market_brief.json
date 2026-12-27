@@ -1,8 +1,8 @@
 {
-  "asof": "2026-12-28 07:00",
-  "generated_at": "2026-12-28T07:00:50.395821+09:00",
-  "summary": "연말 금융시장은 미국 연준의 회의록 공개를 앞두고 금리 인상 시계에 주목했습니다. 국내 증시는 삼성전자 배당락과 반도체 규제 우려 속에서 수급 변수와 1월 효과 기대를 동시에 보였습니다. 주담대 금리가 상승하고 민생 경제 양극화가 지속되는 가운데 기업들의 새해 경기 전망은 우려가 큰 양상을 나타냈습니다.",
-  "summary_long": "연말 금융시장은 미국 연방준비제도의 12월 회의록 공개를 앞두고 추가 금리 인상 베팅과 금리 인상 시계에 주목하는 흐름을 보였습니다. 올해 마지막 3거래일을 남겨둔 국내 증시는 삼성전자의 배당락과 미국 금리 인상 이슈, 반도체 규제 우려가 맞물리며 마지막 고비를 지나는 모습이었습니다. 코스피 시장은 산타 랠리 대신 연말 수급 변수와 북클로징, 윈도드레싱 등의 요인 속에서 1월 효과에 대한 기대감을 함께 내비쳤습니다. 대내적으로는 4대 금융지주 은행장 인선에 대한 금융감독원의 집중 점검이 이어졌고 가상자산 거래소 해킹 협박과 관련해 금융당국이 핫라인을 구축하는 등 시장 관리 체제가 강화되었습니다. 주택담보대출 금리가 7% 임계점에 육박하면서 내년도 상승 압력 전망에 따라 대출 차주들의 부담이 커졌고, 불황 여파로 초단기 취업자가 역대 최대를 기록하는 등 민생 경제의 양극화 우려가 지속되었습니다. 반도체 산업을 둘러싼 훈풍과 규제 변수가 공존하는 가운데, 국내 기업들의 새해 첫 달 경기 전망은 연말 특수 실종과 맞물려 기대보다 우려가 큰 양상을 나타냈습니다.",
+  "asof": "2026-12-28 08:00",
+  "generated_at": "2026-12-28T08:00:11.321597+09:00",
+  "summary": "올해 마지막 거래 주간을 맞이한 국내외 금융시장은 배당락과 반도체 규제 등 불확실성 속에서 신중한 흐름을 보였습니다. 뉴욕증시는 연준의 통화정책을 주시하며 혼조세를 보였고, 국내 증시는 한산한 분위기 속에서 제한적인 움직임을 나타냈습니다. 시장은 미국의 금리 향방과 반도체 반등 지속 여부 등 대외 변수에 촉각을 곤두세웠습니다.",
+  "summary_long": "올해 마지막 거래 주간을 맞이한 국내외 금융시장은 배당락과 반도체 관련 규제 등 여러 고비를 앞두고 신중한 흐름을 보였습니다. 뉴욕증시는 연말 산타 랠리의 지속 여부와 함께 연방준비제도의 통화정책 방향을 주시하는 가운데 월가의 새해 전망이 엇갈리는 양상을 나타냈습니다. 국내 증시 역시 사흘밖에 남지 않은 올해 거래일 동안 배당락과 반도체법 등 정책적 불확실성이 이중 부담으로 작용하며 한산한 분위기 속에서 방향성을 모색했습니다. 코스피는 삼성전자의 소폭 상승과 함께 제한적인 움직임을 보였으며, 주간 환율 시장은 SK하이닉스의 배당 환전 물량 등의 요인과 맞물려 1350원 선을 상단으로 한 움직임이 전망되었습니다. 연말을 맞아 금융시장 전반은 미국의 금리 향방과 인공지능 관련 반도체 반등 지속 여부 등 대외 변수에 촉각을 곤두세우는 모습을 보였습니다.",
   "themes": [
     "금리/연준",
     "반도체",
@@ -11,52 +11,52 @@
   ],
   "highlights": [
     {
-      "title": "[뉴욕증시 주간전망] 연준 회의록에 쏠린 월가의 눈...2027년 금리 인상 시계 주목",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd2k2bTEteXpjaFZXSW5ocjJ4dnUzTHlBUXhlMGloTGp2MUhOSGp5YlUyOEd2anlBT2cwNWVsZUQ2V24xcmRPbGpFUXVTVEtyNzBpT0l6cmg3blhjRFI4T2E4UFRWNENoRHllQ3M1OFBJQWw0cjBuXzhlcHppekZESjVR?oc=5",
-      "source": "글로벌이코노믹",
-      "time": "06:49"
+      "title": "[글로벌 마켓시황] 올해 마지막 거래 주간…뉴욕증시 '산타 랠리' 이어갈까",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNczlUY191NmhyVFZtcjBUVWRPNFc1TU1DNTFEVnNpRlR3dGdmd1VQYmN2Z0Z6UVdrQkt1V215YjlUSGpMZU5jdVZCRmRiTG1IaEJZOVZyaGcwTWllVTZCdHhUSUhXVVJ6WWZqWU9TTi1zemJFcjBYMkZzTWgtbElma1lFd2Vmdw?oc=5",
+      "source": "news.sbs.co.kr",
+      "time": "07:37"
     },
     {
-      "title": "가상자산 거래소 4곳에 해킹 협박 8건…금감원 핫라인 구축",
-      "link": "https://www.yna.co.kr/view/AKR20261224146500002",
+      "title": "경기도서관, 겨울방학 맞아 한국은행과 어린이 경제교육 운영",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZaGRTMy1UNFpEUzNYd2tkNGtHa0FxbnNOUUoyaklSRlRFOFhwWVptRGItQlY4VWRFZHhKTWNSV292N0lOMFduNlJUMkdYMmotdlF4RGo2cnpnV2NGQjN5OWpDZEp6TUZYSnpReHZJNA?oc=5",
+      "source": "오토투데이",
+      "time": "07:35"
+    },
+    {
+      "title": "[주간증시전망] 코스피 사흘 남았다…배당락·반도체법 고비",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKZFFEZlhtLWtRQXN5Wmx2bXk0UFNLRWo0X1h2OEtsVVI2aG9zOV9tS212a3lnMUpUUXBxd3BJQ3M4OVpyYnNnMGh6dVQ1V0g5c3RNaEJlVWx5VkNqVjNobjZLSjNYVlFL?oc=5",
+      "source": "자본시장뉴스",
+      "time": "07:35"
+    },
+    {
+      "title": "트럼프 \"연준은 美 최대의 적…금리, 세계에서 가장 낮아야\"(상보)",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pQUxWLTJvTXc0LVFvWjNJVmtLdUpoZl9BM3k0Qzljb3ozNkkxMWhqX2IzV3NIV21oX3NfdTFfMmRYWEE3Xzk3eWUxNm82NWlic1Q5d242SktKRkZPamJtbXZPTTJlcFNfV0ZJb3JZdExxdw?oc=5",
+      "source": "KB Think",
+      "time": "07:32"
+    },
+    {
+      "title": "[주간환율전망] SK하이닉스 배당 환전…1350원이 상단",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MTzR1RlpXOGpVMGlKUVd5YWVMbzdLOTR2UHdtOXRBc0pmWTZNelZBSW50SjJtMDl4dk1NcFFqVmc3OHE4NDF0RU9WZkY1dlBfSFY3Y2R4b1FSN3FJV21ISW9WUVN3MUdi?oc=5",
+      "source": "자본시장뉴스",
+      "time": "07:30"
+    },
+    {
+      "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
+      "link": "https://www.yna.co.kr/view/AKR20261228011000011",
       "source": "",
-      "time": "06:45"
+      "time": "07:30"
     },
     {
-      "title": "재건축 코앞인데 \"지금 팔아요\"…은마아파트 집주인 속사정 [시장톡]",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qQWFBVDJpd18xSkhUTURRRHFBZEVKVkVmMVBiRVZMaU9lTjFidl9uLU9qS2V6Q1g2cUNRNnJMcWJpaFZETG1RLS1zeXk3Y3d4UFBRbjFRR1BHUQ?oc=5",
-      "source": "한국경제",
-      "time": "06:30"
+      "title": "증시 산타 랠리 뒷심 '안갯속'...월가 새해 전망 극과 극",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nVmtfZW41Q3dJODVCUEZYTHJMbHFpdVlpNldiTzVBcmxpU2c2ZjlybTlkaFY4clVmTmN3SVR1clR4NHc4V3hfaXBOSGRrcjJSUTAzY2tPTGhYWUF0MFE?oc=5",
+      "source": "YTN",
+      "time": "07:28"
     },
     {
-      "title": "희망과 절망 사이, ‘아슬아슬한’ 홈플러스 노동자",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LekF6QVFWQ3F1T01VNW9GeENCX2VfemFfNFhxNjZfXzN6WWZLRHRXSWJ5R2M3R09WTHpUbUVXODZEZGQyQXlaTXI5SzVvdjUzZ3VST01TdXJfMnZleGZHc3hjdmMzQ19ZQndKam0tM2g?oc=5",
-      "source": "매일노동뉴스",
-      "time": "06:30"
-    },
-    {
-      "title": "[아듀 2026] 코스피, 9000 찍고 반토막… 반도체가 뒤흔든 1년",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zaDVkaGpzWG5rM3oxWTU2YlFWVU9pdkF1Q1lnbVl3aFNkQ0ZkWUVGZmFDMFowUjlqTkRkay1FZUJxTmpOUVhlZHRTYUtVWmQwVWpXSzg5bEpTdUJzanlPUEJFWGV1UXBzSE9BeEFMUXLSAXRBVV95cUxQaHp2VDZJZU9oZmJqanlSVnVOaWJ5MV9LaUNZMGliUEhKVENjTk53VVlucGF1eXE3UzVuSlAxVlo5WlNoMlBTRXFSRlJoQmNXTDJidTBZV1c3ZHp1UlI2ekY1MERqMXFlSWFENWJQcnQybWVVdg?oc=5",
-      "source": "IT조선",
-      "time": "06:30"
-    },
-    {
-      "title": "올해 마지막 3거래일…美 금리·반도체 규제에 쏠린 눈 [주간 증시 전망]",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00VFRiTVFsZTVSWXd6UG9LRG5aRldwUmZCTnNwNnJKYzMxY3RpV1lvQ0tmMzgwVzNnM3BFdHhKTWhLOGlnV3kzd0Y3YjROZ2VSOGfSAVNBVV95cUxPQ1phNkpxZXRHUkpSYzFUNWl0dzYtNXJZbzZBRXV2dHBfX1pyQTNFcDFVV1lnQWtXVkViSm5FNlJOQUdlM0lndkVvZk1aX01kTGpHYw?oc=5",
-      "source": "서울경제",
-      "time": "06:15"
-    },
-    {
-      "title": "“삼전닉스도 코스피도 더 갈 수 있다”…20년 가치투자 고수의 통찰",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TQXIzaVZWTlMtS3dMZEduN3JBYzRJOVg2eTNDalp2aTY3dzF4Ylh2bEh0VHpHbjUyMmpDSHNjQmtMRlU5alpGNUx2RVlpcGxXUmc?oc=5",
-      "source": "매일경제 마켓",
-      "time": "06:13"
-    },
-    {
-      "title": "삼전닉스 요란떨때… 수익률 400·500% 찍은 톱종목 따로 있었다",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE53Tmx4WmxJRVBWRXFPQmpscUlHVUJmSnNRcHl4YjFHU2haTHYxMUZtMUdDcU9aa012LWlPeW9kejVmMENZWGRUT2cta1hIbXVQV0E?oc=5",
-      "source": "매일경제 마켓",
-      "time": "06:13"
+      "title": "기준금리 더 오르면…내년 신규 보험료 내려갈까",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nV2xPNXBMdTJXTVRHOVNDTUdBU0ZMeU5odlNqZzZ3YlpsdVcxdGF0YzNQWTJ3NXZyNVh6OEE0TURUd25TbGZoMmp4Ukxhb1FhV3puY1AzVDVUT1RQUHF1bDBiWi1kemZX?oc=5",
+      "source": "보험매일",
+      "time": "07:20"
     }
   ],
   "note": "AI 작성 시황 · 참고용(투자판단 책임은 본인)"
