@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 07:01:19",
+  "updated": "2026-12-28 07:35:04",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 19368,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 15
+    "heartbeat_age_sec": 0
   },
   "collections": [
     {
