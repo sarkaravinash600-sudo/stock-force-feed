@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27 07:00",
+  "updated": "2026-12-27 21:30",
   "holdings": [
     {
       "code": "000270",
@@ -8,7 +8,6 @@
       "avgPrice": 125674,
       "buyLevel": 5,
       "maxLevel": 7,
-      "dps": 6800,
       "plan": {
         "water": 106800,
         "waterQty": 45,
@@ -23,7 +22,6 @@
       "avgPrice": 546888,
       "buyLevel": 4,
       "maxLevel": 7,
-      "dps": 19500,
       "plan": {
         "water": 464500,
         "waterQty": 10,
@@ -38,7 +36,6 @@
       "avgPrice": 449772,
       "buyLevel": 6,
       "maxLevel": 7,
-      "dps": 10000,
       "plan": {
         "trailArm": 540000,
         "trailQty": 16
@@ -51,7 +48,6 @@
       "avgPrice": 257500,
       "buyLevel": 4,
       "maxLevel": 7,
-      "dps": 1668,
       "plan": {
         "water": 218500,
         "waterQty": 9,
@@ -67,7 +63,6 @@
       "avgPrice": 26452,
       "buyLevel": 5,
       "maxLevel": 7,
-      "dps": 1300,
       "plan": {
         "water": 22450,
         "waterQty": 172,
@@ -82,7 +77,6 @@
       "avgPrice": 183000,
       "buyLevel": 3,
       "maxLevel": 7,
-      "dps": 6576,
       "plan": {
         "trailArm": 220000,
         "trailQty": 5,
@@ -97,7 +91,6 @@
       "avgPrice": 5375,
       "buyLevel": 2,
       "maxLevel": 7,
-      "dps": 280,
       "plan": {
         "trailArm": 6450,
         "trailQty": 74,
@@ -112,7 +105,6 @@
       "avgPrice": 27220,
       "buyLevel": 4,
       "maxLevel": 7,
-      "dps": 1542,
       "plan": {
         "water": 23100,
         "waterQty": 96,
@@ -128,7 +120,6 @@
       "avgPrice": 87206,
       "buyLevel": 5,
       "maxLevel": 7,
-      "dps": 4000,
       "plan": {
         "water": 74100,
         "waterQty": 52,
@@ -143,7 +134,6 @@
       "avgPrice": 74200,
       "buyLevel": 3,
       "maxLevel": 7,
-      "dps": 1660,
       "plan": {
         "water": 63000,
         "waterQty": 21,
@@ -158,7 +148,6 @@
       "avgPrice": 68233,
       "buyLevel": 2,
       "maxLevel": 7,
-      "dps": 14010,
       "plan": {
         "water": 57900,
         "waterQty": 7,
@@ -173,7 +162,6 @@
       "avgPrice": 12005,
       "buyLevel": 2,
       "maxLevel": 7,
-      "dps": 190,
       "plan": {
         "trailArm": 14410,
         "trailQty": 34,
@@ -188,7 +176,6 @@
       "avgPrice": 20810,
       "buyLevel": 3,
       "maxLevel": 7,
-      "dps": 1048,
       "plan": {
         "water": 17680,
         "waterQty": 81,
@@ -203,7 +190,6 @@
       "avgPrice": 46189,
       "buyLevel": 3,
       "maxLevel": 7,
-      "dps": 2800,
       "plan": {
         "water": 39250,
         "waterQty": 32,
@@ -218,7 +204,6 @@
       "avgPrice": 184225,
       "buyLevel": 2,
       "maxLevel": 7,
-      "dps": 6000,
       "plan": {
         "water": 156500,
         "waterQty": 4,
@@ -233,7 +218,6 @@
       "avgPrice": 104533,
       "buyLevel": 2,
       "maxLevel": 7,
-      "dps": 8009,
       "plan": {
         "trailArm": 125500,
         "trailQty": 6,
@@ -248,7 +232,6 @@
       "avgPrice": 36000,
       "buyLevel": 1,
       "maxLevel": 7,
-      "dps": 75,
       "plan": {
         "trailArm": 43200,
         "trailQty": 6,
@@ -263,7 +246,6 @@
       "avgPrice": 81162,
       "buyLevel": 2,
       "maxLevel": 7,
-      "dps": 600,
       "plan": {
         "trailArm": 97400,
         "trailQty": 8,
@@ -278,7 +260,6 @@
       "avgPrice": 44350,
       "buyLevel": 1,
       "maxLevel": 7,
-      "dps": 6000,
       "plan": {
         "water": 37650,
         "waterQty": 5
@@ -291,7 +272,6 @@
       "avgPrice": 155848,
       "buyLevel": 7,
       "maxLevel": 7,
-      "dps": 8690,
       "plan": {
         "trailArm": 187100,
         "trailQty": 78,
@@ -306,7 +286,6 @@
       "avgPrice": 13328,
       "buyLevel": 2,
       "maxLevel": 7,
-      "dps": 1320,
       "plan": {
         "water": 11320,
         "waterQty": 35,
@@ -321,7 +300,6 @@
       "avgPrice": 82690,
       "buyLevel": 4,
       "maxLevel": 7,
-      "dps": 3000,
       "plan": {
         "water": 70200,
         "waterQty": 23,
@@ -336,7 +314,6 @@
       "avgPrice": 14316,
       "buyLevel": 1,
       "maxLevel": 7,
-      "dps": 850,
       "plan": {
         "trailArm": 17180,
         "trailQty": 17,
@@ -351,7 +328,6 @@
       "avgPrice": 149075,
       "buyLevel": 2,
       "maxLevel": 7,
-      "dps": 4367,
       "plan": {
         "water": 126700,
         "waterQty": 4,
@@ -366,7 +342,6 @@
       "avgPrice": 2304,
       "buyLevel": 2,
       "maxLevel": 7,
-      "dps": 150,
       "plan": {
         "water": 1958,
         "waterQty": 235,
@@ -381,7 +356,6 @@
       "avgPrice": 26570,
       "buyLevel": 2,
       "maxLevel": 7,
-      "dps": 1000,
       "plan": {
         "trailArm": 31900,
         "trailQty": 15,
@@ -396,7 +370,6 @@
       "avgPrice": 5231,
       "buyLevel": 1,
       "maxLevel": 7,
-      "dps": 70,
       "plan": {
         "trailArm": 6280,
         "trailQty": 47,
@@ -414,8 +387,7 @@
         "shares": 2,
         "avgPrice": 97600,
         "buyLevel": 1,
-        "maxLevel": 10,
-        "dps": 6800
+        "maxLevel": 10
       },
       {
         "code": "000810",
@@ -423,8 +395,7 @@
         "shares": 1,
         "avgPrice": 570000,
         "buyLevel": 1,
-        "maxLevel": 10,
-        "dps": 19500
+        "maxLevel": 10
       },
       {
         "code": "001720",
@@ -432,8 +403,7 @@
         "shares": 1,
         "avgPrice": 138500,
         "buyLevel": 1,
-        "maxLevel": 10,
-        "dps": 5000
+        "maxLevel": 10
       },
       {
         "code": "002900",
@@ -441,8 +411,7 @@
         "shares": 27,
         "avgPrice": 7330,
         "buyLevel": 1,
-        "maxLevel": 10,
-        "dps": 290
+        "maxLevel": 10
       },
       {
         "code": "003690",
@@ -450,8 +419,7 @@
         "shares": 16,
         "avgPrice": 12260,
         "buyLevel": 1,
-        "maxLevel": 10,
-        "dps": 570
+        "maxLevel": 10
       },
       {
         "code": "005830",
@@ -459,8 +427,7 @@
         "shares": 1,
         "avgPrice": 168300,
         "buyLevel": 1,
-        "maxLevel": 10,
-        "dps": 7600
+        "maxLevel": 10
       },
       {
         "code": "005940",
@@ -468,8 +435,7 @@
         "shares": 7,
         "avgPrice": 25600,
         "buyLevel": 1,
-        "maxLevel": 10,
-        "dps": 1300
+        "maxLevel": 10
       },
       {
         "code": "008040",
@@ -477,8 +443,7 @@
         "shares": 31,
         "avgPrice": 6650,
         "buyLevel": 1,
-        "maxLevel": 10,
-        "dps": 20
+        "maxLevel": 10
       },
       {
         "code": "016360",
@@ -486,8 +451,7 @@
         "shares": 2,
         "avgPrice": 81000,
         "buyLevel": 1,
-        "maxLevel": 10,
-        "dps": 4000
+        "maxLevel": 10
       },
       {
         "code": "017670",
@@ -495,8 +459,7 @@
         "shares": 2,
         "avgPrice": 75100,
         "buyLevel": 1,
-        "maxLevel": 10,
-        "dps": 1660
+        "maxLevel": 10
       },
       {
         "code": "017800",
@@ -504,8 +467,7 @@
         "shares": 2,
         "avgPrice": 71700,
         "buyLevel": 1,
-        "maxLevel": 10,
-        "dps": 14010
+        "maxLevel": 10
       },
       {
         "code": "024110",
@@ -513,8 +475,7 @@
         "shares": 10,
         "avgPrice": 18930,
         "buyLevel": 1,
-        "maxLevel": 10,
-        "dps": 1048
+        "maxLevel": 10
       },
       {
         "code": "029780",
@@ -522,8 +483,7 @@
         "shares": 4,
         "avgPrice": 42000,
         "buyLevel": 1,
-        "maxLevel": 10,
-        "dps": 2800
+        "maxLevel": 10
       },
       {
         "code": "030000",
@@ -531,8 +491,7 @@
         "shares": 10,
         "avgPrice": 19200,
         "buyLevel": 1,
-        "maxLevel": 10,
-        "dps": 1230
+        "maxLevel": 10
       },
       {
         "code": "030200",
@@ -540,8 +499,7 @@
         "shares": 4,
         "avgPrice": 45200,
         "buyLevel": 1,
-        "maxLevel": 10,
-        "dps": 2400
+        "maxLevel": 10
       },
       {
         "code": "032640",
@@ -549,8 +507,7 @@
         "shares": 22,
         "avgPrice": 15735,
         "buyLevel": 2,
-        "maxLevel": 10,
-        "dps": 660
+        "maxLevel": 10
       },
       {
         "code": "033780",
@@ -558,8 +515,7 @@
         "shares": 1,
         "avgPrice": 167800,
         "buyLevel": 1,
-        "maxLevel": 10,
-        "dps": 6000
+        "maxLevel": 10
       },
       {
         "code": "035250",
@@ -567,8 +523,7 @@
         "shares": 14,
         "avgPrice": 13770,
         "buyLevel": 1,
-        "maxLevel": 10,
-        "dps": 950
+        "maxLevel": 10
       },
       {
         "code": "039490",
@@ -576,8 +531,7 @@
         "shares": 1,
         "avgPrice": 246000,
         "buyLevel": 1,
-        "maxLevel": 10,
-        "dps": 11500
+        "maxLevel": 10
       },
       {
         "code": "042520",
@@ -593,8 +547,7 @@
         "shares": 2,
         "avgPrice": 83400,
         "buyLevel": 1,
-        "maxLevel": 10,
-        "dps": 2590
+        "maxLevel": 10
       },
       {
         "code": "078930",
@@ -602,8 +555,7 @@
         "shares": 8,
         "avgPrice": 74075,
         "buyLevel": 2,
-        "maxLevel": 10,
-        "dps": 3000
+        "maxLevel": 10
       },
       {
         "code": "079940",
@@ -611,8 +563,7 @@
         "shares": 4,
         "avgPrice": 49150,
         "buyLevel": 1,
-        "maxLevel": 10,
-        "dps": 100
+        "maxLevel": 10
       },
       {
         "code": "086790",
@@ -620,8 +571,7 @@
         "shares": 2,
         "avgPrice": 111400,
         "buyLevel": 1,
-        "maxLevel": 10,
-        "dps": 4105
+        "maxLevel": 10
       },
       {
         "code": "138930",
@@ -629,8 +579,7 @@
         "shares": 15,
         "avgPrice": 13243,
         "buyLevel": 1,
-        "maxLevel": 10,
-        "dps": 735
+        "maxLevel": 10
       },
       {
         "code": "139130",
@@ -638,8 +587,7 @@
         "shares": 12,
         "avgPrice": 15880,
         "buyLevel": 1,
-        "maxLevel": 10,
-        "dps": 700
+        "maxLevel": 10
       },
       {
         "code": "163730",
@@ -647,8 +595,7 @@
         "shares": 20,
         "avgPrice": 9975,
         "buyLevel": 1,
-        "maxLevel": 10,
-        "dps": 100
+        "maxLevel": 10
       },
       {
         "code": "175330",
@@ -656,8 +603,7 @@
         "shares": 17,
         "avgPrice": 22485,
         "buyLevel": 2,
-        "maxLevel": 10,
-        "dps": 1140
+        "maxLevel": 10
       },
       {
         "code": "300720",
@@ -665,8 +611,7 @@
         "shares": 12,
         "avgPrice": 15590,
         "buyLevel": 1,
-        "maxLevel": 10,
-        "dps": 1000
+        "maxLevel": 10
       },
       {
         "code": "316140",
@@ -674,8 +619,7 @@
         "shares": 12,
         "avgPrice": 29825,
         "buyLevel": 2,
-        "maxLevel": 10,
-        "dps": 1360
+        "maxLevel": 10
       }
     ],
     "5931460210": [],
