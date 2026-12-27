@@ -1,8 +1,8 @@
 {
-  "asof": "2026-12-27 16:00",
-  "generated_at": "2026-12-27T16:00:13.561827+09:00",
-  "summary": "국내 증시는 배당락과 미중 반도체 갈등 등 대내외 변수를 앞두고 관망세를 보였습니다. 외국인 순매도 속 삼성전자 주가 변동과 SK하이닉스 수급 등이 시장의 주요 시험대로 작용했습니다. 뉴욕증시 또한 통화정책 기조와 연준 의사록 공개를 대기하며 신중한 흐름을 나타냈습니다.",
-  "summary_long": "올해 마지막 주 3거래일을 남겨둔 국내 증시는 배당락과 미중 반도체 갈등 등 대내외 변수를 앞두고 관망세를 보였습니다. 지난주 코스피 시장에서 외국인 투자자들이 대규모 순매도를 기록한 가운데, 배당 기준일을 맞이한 삼성전자의 주가 변동과 수급 동향이 시장의 주요 시험대로 작용했습니다. SK하이닉스는 본주와 ADR 가격 격차가 벌어지며 나스닥 상장 효과가 제한되는 모습을 보였습니다. 뉴욕증시 역시 연방준비제도(Fed)의 통화정책 기조와 연준 의사록 공개를 대기하며 신중한 흐름을 나타냈습니다. 전문가들은 내년 1분기 기업 경영 전망이 여전히 수비적인 기조를 유지할 것으로 내다봤으며, 고금리와 환율 흐름이 향후 경기 회복의 주요 변수가 될 것이라고 분석했습니다. 한국은행은 내년에도 물가 상황에 맞춘 통화정책과 긴축 기조를 이어갈 것으로 전망됐습니다. 한편, 주식시장 변동성 확대와 함께 ETF 시장은 하반기 들어 규모가 조정되는 양상을 보였으며, 부동산 시장 역시 금리 변수와 함께 조용한 하락장을 이어가며 민생 경제 전반에 부담으로 작용했습니다.",
+  "asof": "2026-12-27 20:00",
+  "generated_at": "2026-12-27T20:00:12.994125+09:00",
+  "summary": "글로벌 금융시장에서는 미 자금의 이동과 반도체주 약세 등이 나타났습니다. 국내 증시는 한산한 거래 속에서 배당락과 외국인 수급이 주요 변수로 작용했습니다. 한국은행은 물가 오름세를 고려해 금리 운용에 신중한 입장을 시사했습니다.",
+  "summary_long": "글로벌 금융시장에서는 금리 인상 기조와 인공지능 관련 회의론 속에서 미국 자금이 유럽과 일본, 인도 등지로 이동하는 흐름이 나타났습니다. 뉴욕증시에서는 다우존스지수가 상승세를 보이며 산타 랠리 지속 여부에 관심이 집중된 가운데, 반도체주는 수출 통제 우려로 약세 흐름을 보였습니다. 국내 외환시장에서 환율은 1330원대 수준으로 내려온 가운데, 연말 네고 물량과 배당금 역송금 요인이 주목받는 모습을 보였습니다. 국내 증시는 한 주간 상승 흐름을 보이며 연말을 앞두고 다소 한산한 거래 양상 속에서 배당락과 외국인 수급 변동성이 주요 변수로 작용했습니다. 한국은행은 내년 물가가 목표 수준을 웃도는 오름세를 상당 기간 이어갈 것으로 전망하면서 금리 방향성과 관련해 신중한 운용 입장을 시사했습니다. 이와 함께 기준금리 인상이 취약계층과 자영업자의 이자 부담에 미치는 영향에 대한 우려가 제기되었으며, 연말 대출금리와 물가 지표를 확인하려는 움직임이 이어졌습니다. 코스닥 시장 일부 기업들은 주가 급락 여파로 유상증자 발행가가 큰 폭으로 낮아지는 등 수급 변동성을 보였습니다. 지역 경제 부문에서는 지자체별로 민생경제 회복과 기업 유치를 위한 정책 성과가 발표되었고, 불빛축제 등 지역 행사가 경제적 효과를 거두었다는 소식이 전해졌습니다.",
   "themes": [
     "금리/연준",
     "반도체",
@@ -11,52 +11,52 @@
   ],
   "highlights": [
     {
-      "title": "송구영신(送舊迎新)…2026 달라진 세모 풍경 속 새해 경제 소망",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42MDFJbnVvS1JhSU81UDhRQWNTNlpURHpKSTRpc1hCRW8xWFVySEdQdEVLSW9UMWUtRXBseThtMVVic1c5aHlRZmNzTmlEZUgwTkJZMTFHdHRpekdSeF9qSGFfWTQ2RDBfeXc?oc=5",
-      "source": "금융소비자뉴스",
-      "time": "15:57"
+      "title": "17만명 찾은 불빛축제…경제효과 120.8억",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMRWVrSmM1cFBlNF9UcVdBd05kMV84LWpwcEF4VmFXTDBUUVZROWF4eUxBTjNnc3pDWGdOMHJkLWRuX0RQXzkyQUp5RDc3ME5SZEo5UlNpUUtGSDVMeWZn?oc=5",
+      "source": "경상매일신문",
+      "time": "19:58"
     },
     {
-      "title": "[이번주 증시] 마지막 주 3거래일…미중 반도체 갈등·배당락 '주목'",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Gald0QkJBMlZLNDJ5REt5Y3BqcDhYRjZvMDJBanNIS1d0eklxN2UxSVZoT2pERmpfbmc2R2pzZERfX21DSnhfR3pPejdRblZfdTFiZkEtNmhOMC1Sb2JVMjBZMmlZa01tQ3QxMw?oc=5",
-      "source": "뉴시안",
-      "time": "15:51"
+      "title": "금리인상·AI회의론에…美→유럽·日·印 뭉칫돈",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5bThFam5zWTUwVG1fWHM1NXYzanRuMnlndUxyOERSTWpGNVpjYmRabXhocm1fd0ptN0xONU5zVHh1S0hJUEJHaE5Cb3VrdTBLMkt5QWpoQmhIZGxURnBpdDNxd2tOUm5ZVnpfUXZjN25meHc?oc=5",
+      "source": "마켓인",
+      "time": "19:34"
     },
     {
-      "title": "SK하이닉스, ADR·본주 가격 격차 40%대…나스닥 상장 효과 제한적",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90Ym9TOVhWU0tseGs5aHdzOWNvRHNsZ21aYUZaRS1icWNXcVQ0T2hmSHp6VjY4bUhpaXlmV1hZVzhVNnczR29nUGxpN3gyaEJEVUo5VjBWSmhISVdabU94T3dta0lvTDNYVmFlQ0hOeXTSAXRBVV95cUxOTUNINmlIWkt2MTlNaVd4M0N3UFBTUTUtaFRvWnBsbXZtd2hQMUtneFVRcGR5Z3VUWGlENU42dGZteldCdnYwYy1Vbzc3SEpaYlJ1M0xhSVBfSUNGUnZrUmRZaDdFcWc5cVBfUHNfaGpHMW9BdQ?oc=5",
-      "source": "산경투데이",
-      "time": "15:46"
+      "title": "사회연대경제 필요하다 81.2%…충남도 여론조사 결과 발표",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EUEdfV3BVX0U5Q3FYV2pQQXJwZEFrOXNVWkJSWVdtNWY4cE9BR3c4aXVGclNGZXdncUFXVnB1Y2pOYTBDOF9jTnhhOE81akVFMGllSVRscFcxanF0dDlVeg?oc=5",
+      "source": "타파인",
+      "time": "19:26"
     },
     {
-      "title": "중국 증권업협회, 증시 안정을 위한 정책 공조 강화 촉구",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JbXA1bTlGZHZNM25icmo5S2hPVXBHSmV5a3JleHBzbndDVFFhb3l0Yi1GOE1yNGNsV1RFR0dOcVVfQTRvaWpQRUVZMVc1aGJXY1dOMExQWENPMUhFajl2eDNxaUNJM3U3S3VES041NHE?oc=5",
-      "source": "Investing.com 한국어",
-      "time": "15:41"
+      "title": "다음 주 경제 일정, 연말 물가·대출금리에서 무엇을 확인해야 하나",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JVDJEX1lXSG9lWWR4TFNSd1JkMVB6MEdqZExSVjFYYUdPV2oyS29rTmMzN3JHSlNyMlB1dXQtaC00Z0VXYXdPbG9CRW1veWZFY1BhU3l0MVhCeUZiT2ZGRHhpa1FDYWpxVVF3SWpGQQ?oc=5",
+      "source": "강릉뉴스",
+      "time": "19:26"
     },
     {
-      "title": "[뉴욕증시 주간전망] 연준 의사록 31일 새벽 공개…지난주 외국인 1조9,781억원 판 코스피 30일 폐장",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52ank4ZlBHUnJ3Yy1Gakl4bExfZjBfLThnSVZGbG1PVkNndERqeWgzazhGTlMzUjJDNkdyUmU3bFRaWThtTDkwY09pLWU5RV8xdjd2N0NST3g5Y1M0RTMyN2VQd2dLT1VTWTIzYTVZSXTSAXRBVV95cUxOTDNZQXU0TDBzeGdWbFp5VDdtdDJNdlFRaTViRldEeVl2aTY0RnQydk1iVEYyZFNwVEx0RUtxRzJKVjZjZ3VZT1hwcXY4NEI1dmNTT2RFTlZBM2pqZWhQM1ozQXlZUXNwTXN5dXg1ejlsTzF0UQ?oc=5",
-      "source": "더페어",
-      "time": "15:29"
+      "title": "코스피, 한 주간 1.86% 올라 5240선…올해 마지막 주 배당락·외국인 수급 주목",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10ZG5VTHdraFZyRm9yZjVROUZ4Sk9MOGV2Ti1YanEtNktMNTFkU1BsTHduNE41RGxPeTQyLTFpZGJhTlNCeU9uT3MwWVk3YTA0UmRTS0NaQUVGOVlhSUZsRkVicUxkd1o4cVRN0gFvQVVfeXFMUGJ5UktPSzhPd0RWdEZpcDBqRU53TUctUmRDallWdllJd0trd18wWE5SQ1RBS1lnNTFyWEhBNVhCTzBkTVNJdDZISndCSlBzU3R6MWk0bDU2NVlCcVNGX01wbk53VW5rZUlmay1meTkw?oc=5",
+      "source": "펜앤마이크",
+      "time": "19:24"
     },
     {
-      "title": "[2027 경제전망①] 성장 눈높이 높아진 한국 경제…고금리·환율이 경기 회복 좌우",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UNExmR2U4TzFTMHF2OWo5b25hSWlVSmprXzJuenFjdVMzdjBLaTNfcGNnT25ZcXAyRHFYUHBnbGV0WW9lR2NlRUpHSFUyd3JjOXN1alE4UHRCQQ?oc=5",
-      "source": "아주경제",
-      "time": "15:24"
+      "title": "[이번주 증시] 연말 앞두고 한산할 듯...수급 변동성은 유의",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JMmRKRHhqcE41Mkp0dTVRWnJsazd2VXhzWEYtd1FGS09kRE9aRTRNZFdLblNiLTVmWURFdlRZOGhFSXpQenptMVhVNi16Uk5uYWZpYnZxQUI5aWRfaG1Tc29qS3pSMi1GOEhZUUxwOGF2UQ?oc=5",
+      "source": "오피니언뉴스",
+      "time": "19:05"
     },
     {
-      "title": "도민 10명 중 8명 “사회연대경제 필요”",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IU2NVbmgwejZZSWp1RGFadWZLeHd4Q1JNV1diZWUyTjVUQWhHUnF2SkFBS29VR1ZhS0pSQ0ViSDVoaFplNkZ0dm1oeGFoRzQwWlh4VllURVJ4djBpM3lQSTl0djI0ZjFJXzVn?oc=5",
-      "source": "충청메시지",
-      "time": "15:22"
+      "title": "[이번주 환율] 1330원대로 내려온 환율…연말 네고·배당금 역송금 주목",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wQ3VqRTkzRG9hQ1ZUVVVsWlp1Qkp0djhGLVBHVmFWaXczeDhWbWdjUVcwYjhGQW9HVUEyYm5wU00yYUIyTFVGOUphYk9sZzhUWFJ4bGgzWVlWck9mZEU5QXVrRnNnT1BVeEowSWdremFpZw?oc=5",
+      "source": "오피니언뉴스",
+      "time": "19:04"
     },
     {
-      "title": "“시장 쏠림 심한 코스피, 투자기회 글쎄”…쓴소리 던진 日 전문가",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1odW95ZHd0SU1seTJMRzRDSERhdHdSYTZVOURpTnVzVmlESWxNV3BSRXRHY0xxVlZZcnVMSXB2dS1UdTc3WVhRaDN4T21zN2ZtcGc?oc=5",
-      "source": "매일경제 마켓",
-      "time": "15:20"
+      "title": "李대통령 \"일각서 집값폭락 걱정…경착륙해도 시장개입 않을 것\"",
+      "link": "https://www.yna.co.kr/view/AKR20261227055000001",
+      "source": "",
+      "time": "19:03"
     }
   ],
   "note": "AI 작성 시황 · 참고용(투자판단 책임은 본인)"
