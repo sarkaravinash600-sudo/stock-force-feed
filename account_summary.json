@@ -1645,7 +1645,7 @@
   "accounts": {
     "5101152910": {
       "updated": "2026-12-28 09:02",
-      "todayRealized": 0,
+      "todayRealized": 37,
       "weekRealized": 0,
       "realizedSeries": [],
       "totalBuying": 6872510,
@@ -1656,7 +1656,7 @@
       "balanceAsset": 10066440,
       "monthRealized": 26697,
       "yearRealized": 9756,
-      "cumRealized": 365930
+      "cumRealized": 365967
     },
     "5931460210": {
       "updated": "2026-12-28 09:02",
