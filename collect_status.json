@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29 00:30:06",
+  "updated": "2026-12-29 00:35:04",
   "system": {
     "connected": true,
     "trading": true,
@@ -109,7 +109,7 @@
       "target": 2362,
       "first": "2023-03-24",
       "last": "2026-12-28",
-      "progress_pct": 100,
+      "progress_pct": null,
       "busy": true,
       "state": "busy",
       "fmt": "미도달 2,155종목(최대 179일)",
