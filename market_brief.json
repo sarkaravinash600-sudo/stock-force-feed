@@ -1,62 +1,62 @@
 {
-  "asof": "2026-12-28 20:00",
-  "generated_at": "2026-12-28T20:00:12.335965+09:00",
-  "summary": "미국의 대중국 반도체 규제와 쿠바 공습 등 대외 악재가 겹치면서 국내외 금융시장이 크게 흔들렸습니다. 코스피는 개인 매도세와 양도세 회피 물량 출회로 하락했고, 반도체주는 약세를 보였습니다. 쿠바 공습 여파로 해외 증시도 나스닥 선물 하락과 엔화 약세 등 글로벌 변동성이 확대되었습니다.",
-  "summary_long": "미국의 대중국 반도체 규제 강화와 갑작스러운 쿠바 공습이라는 대외 악재가 겹치면서 국내외 금융시장이 크게 흔들렸습니다. 미국발 지정학적 긴장과 반도체 산업에 대한 우려가 확산되면서 코스피 지수는 개인 매도세와 배당락을 앞둔 양도세 회피 매물이 대거 출회되며 하락 마감했습니다. 특히 미중 갈등과 반도체 규제 여파로 아시아 증시가 전반적인 약세를 보인 가운데, 코스피 시장에서도 반도체 관련 주식들이 큰 폭의 하락세를 나타냈습니다. 반면 시장의 불안 속에서 일부 희토류 관련 주식들은 강세를 기록하며 대조적인 흐름을 보였습니다. \n\n해외 증시 역시 미국 크리스마스 연휴 기간 발생한 쿠바 공습 여파로 직격탄을 맞았습니다. 나스닥 선물 지수가 1퍼센트 이상 하락하고 비트코인 가격이 약세를 보였으며, 안전자산 선호 심리가 강해지면서 달러화가 강세를 보였습니다. 도쿄증시 등 아시아 주요 증시도 연말 거래 부진 속에 반도체와 소매주를 중심으로 약세를 면치 못했습니다. 환율 시장에서는 쿠바 공습 충격의 영향으로 엔·달러 환율이 5개월 만에 최고 수준인 162엔 후반대까지 치솟는 등 글로벌 금융시장의 변동성이 확대되었습니다. \n\n국내 산업계와 증권가에서는 연말 배당락을 앞둔 수급 변화와 함께 새해 증시 향방에 대한 경계감이 커졌습니다. 기관 투자자들의 매매 동향과 대주주 양도소득세 회피를 위한 개인의 매도 공세가 맞물리면서 지수 하락을 부추겼습니다. 서학개미들의 미국 주식 보관액 증가율도 인공지능 투자 회의론과 맞물려 4년 만에 최저 수준을 기록하는 등 투자 심리가 위축된 모습을 보였습니다. 이날 금융시장에서는 지정학적 리스크와 통화정책을 둘러싼 불확실성이 자금 이동과 업종별 등락에 직접적인 영향을 미쳤습니다.",
+  "asof": "2026-12-29 07:00",
+  "generated_at": "2026-12-29T07:00:54.642949+09:00",
+  "summary": "미국 뉴욕증시는 쿠바 공습과 대중국 반도체 수출 통제 강화 등 겹악재로 3대 지수 모두 하락 마감했습니다. 국내 증시는 소수 대형주 의존도와 함께 반도체 쏠림 현상에 대한 고민이 이어졌습니다. 미국은 대중 반도체 규제 여파로 기술주가 부진했습니다.",
+  "summary_long": "미국 뉴욕증시는 미국의 쿠바 공습과 대중국 반도체 수출 통제 강화라는 겹악재가 겹치면서 3대 지수 모두 일제히 하락 마감했습니다. 나스닥 지수는 반도체주와 빅테크의 약세 속에 0.38퍼센트 하락했습니다. 미국의 대중 반도체 규제 여파로 기술주가 부진한 흐름을 보였으며 국제유가는 쿠바 공격에도 불구하고 이란 요인이 주목받으면서 서부텍사스산원유가 1.3퍼센트 하락했습니다. 국내 증시에서는 개인투자자들이 고점 부근에서 대거 자금을 투입하면서 코스피가 큰 폭으로 오르거나 본전 수준을 회복해야 하는 부담을 안고 있는 것으로 나타났습니다. 특히 삼성전자와 SK하이닉스 등 소수 대형주에 대한 의존도가 높은 국내 증시의 구조적 특징과 함께 내년도 주도주 찾기와 반도체 쏠림 현상에 대한 시장의 고민이 이어졌습니다. 미국 국방부가 중국 CXMT를 군사기업 명단에서 제외했다는 소식도 전해졌으며 내년 소상공인 지원 예산 8조 5천억 원 편성과 건강검진, 청년 폐업 지원 등의 정책적 이슈도 함께 주목받았습니다. 국내 산업계에서는 AI 설비투자 등의 영향으로 미국의 11월 상품 무역적자가 사상 최대를 기록한 가운데 의약품과 의료기기 수출 증가폭 둔화에 따른 국산화 필요성과 아프리카 수출 거점 공략 과제가 제기됐습니다.",
   "themes": [
     "반도체",
     "금리/연준",
-    "중국/수출",
-    "환율"
+    "환율",
+    "중국/수출"
   ],
   "highlights": [
     {
-      "title": "[인도증시] 美 대중 반도체 규제발 亞 증시 약세 속 나 홀로 반등...금융주 강세",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSaVJ0Umt4bTlkQ2hGNWFDTUpOWU1xSVZRNjF6dVVXSkpqN1Z3MExxWWR1UDBqY2dkc0lWd2xWX2NFWjFkdzhrMEN2LTM1TXdJUUtIWkZ3eVNuSzZZ?oc=5",
-      "source": "뉴스핌",
-      "time": "19:53"
+      "title": "고점서 83조 쓸어담은 개미들…코스피 46.8% 올라야 겨우 본전",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53VTlhOHc4a1EzM3ZEZ0J2ODVxbVpHTnREM3h6UENlTkxGNERIbUlhamZDMGV5RFNiU3JmRVJ4cEFGcmp3UXZvcTM5dEszM0UzTTQ4YURhdHRhUQ?oc=5",
+      "source": "한국경제",
+      "time": "06:57"
     },
     {
-      "title": "[亞증시-종합] 美 반도체 규제 우려에 대부분 하락",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LT1RpWXBjWlYwRUVrZEgxVTNZYklxWk5WbUdtYVZER0pIRXhpa1M3SVd2NVh5MHJtb2EtZk95dlNNMU1raTJKLWRENUpkRGtoRUJRN0lUSzlLakFiRnFYa1dkMzRTTEVDOXRNNUNxLUw?oc=5",
-      "source": "연합인포맥스",
-      "time": "19:37"
+      "title": "[속보]美, 쿠바 공습에 뉴욕증시 일제 하락…나스닥 0.4%↓",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HeklxWmRYYjcyTHZ6eDd2QTRpbUtvX3o4bGJ5U2VCRWZvUHVTby1jZHN6SXVRbTJ0bnZPcGQ0WW90STlmT3RldVQ2dWVhcEZs?oc=5",
+      "source": "문화일보",
+      "time": "06:51"
     },
     {
-      "title": "[이슈빡] 천당-지옥 코스피에 개미 피눈물…새해 증시 향방은?",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN0ZuY1AzZVFZbjZpaHF6a2txU01Ga0Rxak9RRXFVRHJEOTUzY3hnRzB5UHpFbFFoRmNQRjhuSXlhVjZqWVM4LVhfaTRlVjNSTnRXenRkRE1UUVc3U1dOcDFNTWwwbV8xYzcxZ1FWVEtyTjFHMUJxYjIzRXVIYVVXaW9aMUQ5ajdCTEVpRW5NZ3hQbG9kNEHSAWZBVV95cUxNd0RfdnBfYkRqU3c1Wk5NWVZkcFQxMkx6TndrOExmclNUN0lYcEYtbEZmcm9RM1NneU5WbDVza1pnMjBUY2JxSzJkR3A4ZkpHTGRyT1RIdTJqMmhPRHJpYVVMWGVoRVE?oc=5",
-      "source": "SBS 뉴스",
-      "time": "19:32"
+      "title": "뉴욕증시, 美 반도체 수출통제 강화·쿠바 공격 여파에 하락 마감",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSjZlSktYYmM3WUNJSDQwdG5sUGRBTEpjczZhbGFWZWFFUFZMVV9OTlVSRXVNR1BnVFlWT1ZNTTRiVzdjdE1qTTRoZi1XNkFRQ196RHAwN2R6N0EyNUI1QlhVaE1nVVN6Q1VPZERlSmVlS28xWTdXb3duYzFLamJkdmtlcjlibHl6aGhlWnVXYkhyTjR0QzhmZ3ozcnVVd9IBsgFBVV95cUxPU1Nfazd5akN1b0o0bGRxTTgyWFlHU0JqYnlia3NGQjg0a0h3V1ZSelRaVldSQnhRTTdjaEpQdmMzcFpLYlRnaHUwSDc3V1loUzJ4bVRSS1c4ZGdOQzh0NEJ1d1R3a0M4NWVOYlpMXzdtazlkVkpMTjhHby1zOWs2ZG5GLTdYUkdXZVpTZW85TThoZG5sVmtha29tUXlEUkY5MmtZSU1mRHZsLWFpNmNES2x3?oc=5",
+      "source": "Chosunbiz",
+      "time": "06:48"
     },
     {
-      "title": "美의 쿠바 공습 여파에 비트코인·美증시 하락·달러화 강세",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52WXZRclhlWW04UGw1TnBLZVRNY1U0bFEzdUtxaXM1WmUtdVBlQ3o0TE1tbUxhcVBveUNTMXRuTDVNZTdRVlBvTnZENXJqRktsZEp1YUE4dTl5M3J0Tlo5TjFjNTlZOHlaQzBTRnpaT3A?oc=5",
-      "source": "연합인포맥스",
-      "time": "19:22"
+      "title": "[글로벌증시] 뉴욕 증시, 일제히 하락…’쿠바 공습’ 영향",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZcHhURkM0ZGREOEYyeEFZVHNuUHUyU0NWM0VERkVseXFyb0hvUFpuSTF2c1JMY092VXRId0I1X1ZfZm40bWx1cE1mT25aZ195TV9HNDNnN1hydXlISXJkRHFySzNTeDg?oc=5",
+      "source": "연합뉴스TV",
+      "time": "06:47"
     },
     {
-      "title": "지아이이노베이션, 유한양행에 알레르기치료제 후보 기술이전",
-      "link": "https://www.yna.co.kr/view/AKR20261228155500017",
-      "source": "",
-      "time": "18:54"
+      "title": "[뉴욕증시] 반도체주 약세·쿠바 공습 겹악재…나스닥 0.38% 하락",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMzYxV1ZmejZZRnkzZVJqWGFtVDBTalNVWUJoRjFPaHFvOEpfUld0VmFzaFI5Y2ZGNUo2WFBMOERoLVpxZi1HU0JZWHMxM2dON3V2b3RzbkZ5eWdGdGF3RHY5U0Z0LVFtazkyenpHS1NWTjhKMzJyOEdIdk90UXlPU0Z3?oc=5",
+      "source": "글로벌이코노믹",
+      "time": "06:44"
     },
     {
-      "title": "대기업 내년 R&D 채용 축소 전망…'AI 인력 대체' IT서 가속",
-      "link": "https://www.yna.co.kr/view/AKR20261228151900017",
-      "source": "",
-      "time": "18:52"
+      "title": "北, 황주군 양곡가공종합공장 준공식",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82LUFGSkczb0FuMWhoNk5Jb1BpTzlSS1kyVFdIazFhQ1NKTnZMSG9SZWtvTzNnNFBUR1BFMm16QkRadFBaT2RHdWxTdjBmbkVKVVgxZ3dlRDhCbnBCVWktQzVmYkFYcHVnaUNZ?oc=5",
+      "source": "SPN 서울평양뉴스",
+      "time": "06:43"
     },
     {
-      "title": "식약처, '카드뮴 초과' 중국산 고사리 일부 제품 회수",
-      "link": "https://www.yna.co.kr/view/AKR20261228153100017",
-      "source": "",
-      "time": "18:50"
+      "title": "미국 국방부, 중국 CXMT '군사기업 명단'서 제외",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MQ3dDWURmY2x4cmtvT3lkY0RDaDRyWjZ0Q1FDdGFFRm95ZW9YWTZPQ05EQWNxM1JLZ24xRmpyNkx6VDhKQlFBekZicW9PYTYyT2NZZk1aZ3h2WE9TbEw4?oc=5",
+      "source": "포커스온경제",
+      "time": "06:36"
     },
     {
-      "title": "경주시, 캄보디아 정부 대신 민간업체와 거래하다 '사달'(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261228147151053",
-      "source": "",
-      "time": "18:48"
+      "title": "[뉴욕마감]나스닥 0.38% 하락…美 쿠바 공습·대중 반도체 규제 - 뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80aVU0WlRyanNUSVFsZ3dYZTdLYy1MOFZYVFN3Ymp0bHBVbDIydDNKRW9Cd0JUVG1CZXVLcGZEY05wV2p6OHVmLXdZcDBlVHhCRjdyUXdobjBKd2FwV1cxUmJPSzhsN0k?oc=5",
+      "source": "뉴스1",
+      "time": "06:36"
     }
   ],
   "note": "AI 작성 시황 · 참고용(투자판단 책임은 본인)"
