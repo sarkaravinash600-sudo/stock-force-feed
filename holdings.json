@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 09:04",
+  "updated": "2026-12-28 10:26",
   "holdings": [
     {
       "code": "000270",
@@ -47,17 +47,17 @@
     {
       "code": "005930",
       "name": "삼성전자",
-      "shares": 8,
-      "avgPrice": 257500,
-      "buyLevel": 4,
+      "shares": 20,
+      "avgPrice": 211420,
+      "buyLevel": 5,
       "maxLevel": 7,
       "dps": 1668,
       "plan": {
-        "water": 218500,
-        "waterQty": 9,
-        "trailArm": 309000,
-        "trailQty": 4,
-        "fastArm": 270500
+        "water": 179700,
+        "waterQty": 23,
+        "trailArm": 254000,
+        "trailQty": 10,
+        "fastArm": 222000
       }
     },
     {
