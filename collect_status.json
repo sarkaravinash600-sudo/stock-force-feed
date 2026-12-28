@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 16:50:05",
+  "updated": "2026-12-28 16:55:04",
   "system": {
     "connected": true,
     "trading": true,
@@ -49,10 +49,10 @@
       "target": 2362,
       "first": "2026-01-26",
       "last": "2026-12-24",
-      "progress_pct": 75,
+      "progress_pct": 86,
       "busy": true,
       "state": "busy",
-      "fmt": "1,761/2,362 (75%)",
+      "fmt": "2,040/2,362 (86%)",
       "schedule": "매일 투17:05·창16:20·신15:35·일15:35"
     },
     {
