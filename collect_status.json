@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 18:30:06",
+  "updated": "2026-12-28 18:35:09",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,14 +7,14 @@
     "pid": 19368,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 0
+    "heartbeat_age_sec": 1
   },
   "collections": [
     {
       "table": "flow_investor",
       "label": "투자자",
       "tr": "opt10059",
-      "rows": 31517109,
+      "rows": 31525273,
       "codes": 2615,
       "target": 2362,
       "first": "2022-09-07",
@@ -104,7 +104,7 @@
       "table": "broker_daily",
       "label": "창구일별",
       "tr": "opt10078",
-      "rows": 114385330,
+      "rows": 114385447,
       "codes": 2487,
       "target": 2362,
       "first": "2023-03-24",
@@ -112,10 +112,10 @@
       "progress_pct": null,
       "busy": true,
       "state": "busy",
-      "fmt": "미도달 2,481종목(최대 179일)",
+      "fmt": "미도달 2,480종목(최대 179일)",
       "schedule": "상시(장외 이어받기)",
       "lag": {
-        "behind": 2481,
+        "behind": 2480,
         "max_lag": 179,
         "latest": "2026-12-28",
         "total": 2487
@@ -125,15 +125,15 @@
       "table": "news_volume",
       "label": "뉴스량",
       "tr": "뉴스크롤",
-      "rows": 23161,
+      "rows": 23271,
       "codes": 625,
       "target": 2362,
       "first": "2025-02-03",
-      "last": "2026-12-25",
+      "last": "2026-12-28",
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "최신 12-25 · 23,161행",
+      "fmt": "최신 12-28 · 23,271행",
       "schedule": ""
     },
     {
