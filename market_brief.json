@@ -1,62 +1,62 @@
 {
-  "asof": "2026-12-28 08:00",
-  "generated_at": "2026-12-28T08:00:11.321597+09:00",
-  "summary": "올해 마지막 거래 주간을 맞이한 국내외 금융시장은 배당락과 반도체 규제 등 불확실성 속에서 신중한 흐름을 보였습니다. 뉴욕증시는 연준의 통화정책을 주시하며 혼조세를 보였고, 국내 증시는 한산한 분위기 속에서 제한적인 움직임을 나타냈습니다. 시장은 미국의 금리 향방과 반도체 반등 지속 여부 등 대외 변수에 촉각을 곤두세웠습니다.",
-  "summary_long": "올해 마지막 거래 주간을 맞이한 국내외 금융시장은 배당락과 반도체 관련 규제 등 여러 고비를 앞두고 신중한 흐름을 보였습니다. 뉴욕증시는 연말 산타 랠리의 지속 여부와 함께 연방준비제도의 통화정책 방향을 주시하는 가운데 월가의 새해 전망이 엇갈리는 양상을 나타냈습니다. 국내 증시 역시 사흘밖에 남지 않은 올해 거래일 동안 배당락과 반도체법 등 정책적 불확실성이 이중 부담으로 작용하며 한산한 분위기 속에서 방향성을 모색했습니다. 코스피는 삼성전자의 소폭 상승과 함께 제한적인 움직임을 보였으며, 주간 환율 시장은 SK하이닉스의 배당 환전 물량 등의 요인과 맞물려 1350원 선을 상단으로 한 움직임이 전망되었습니다. 연말을 맞아 금융시장 전반은 미국의 금리 향방과 인공지능 관련 반도체 반등 지속 여부 등 대외 변수에 촉각을 곤두세우는 모습을 보였습니다.",
+  "asof": "2026-12-28 12:00",
+  "generated_at": "2026-12-28T12:00:17.160052+09:00",
+  "summary": "뉴욕증시 상승에도 국내 코스피는 미중 갈등과 반도체주 약세로 5,190선으로 하락했고, 코스닥은 상승 전환했습니다. 국고채 금리는 대체로 상승세를 보였고, 원-엔화 환율은 하락했습니다. 케이뱅크는 AI 데이터센터를 신설하기로 했습니다.",
+  "summary_long": "미중 무역 휴전 연장에 힘입은 뉴욕증시 상승세에도 불구하고, 국내 증시는 반도체주 약세 등의 영향으로 엇갈린 흐름을 보였습니다. 코스피는 미중 갈등과 반도체주 약세가 겹치면서 5,200선을 하회하여 5,190선까지 후퇴하는 하락세를 나타냈습니다. 반면 코스닥은 장중 하락세에서 벗어나 상승 전환하며 강세를 기록했습니다. 채권시장에서는 국고채 금리가 대체로 상승세를 보였으며, 3년물이 장중 연 3.464%를 기록했습니다. 자본시장연구원에서는 초장기 수요 둔화 등에 대응하기 위해 '1년 이하' 단기국채 도입을 제언했습니다. 외환시장에서 원-엔화 환율은 3원 이상 하락하면서 824원 초반대로 내려섰고, 달러-엔화 환율은 161엔 후반대로 하락했습니다. 일본은행은 엔저에 따른 금리 동결이 상당한 위험이라고 평가하며 추가 인상 논의 가능성을 시사했습니다. 가상자산 시장에서는 고팍스가 한 달여 만에 입출금을 재개했습니다. 산업계에서는 케이뱅크가 구로구에 AI 데이터센터를 신설하고 GPU 플랫폼을 구축하기로 했습니다. 금융보안원 역시 AI 위협 대응을 강화하기 위해 침해사고 대응 조직을 확대했습니다. 스타벅스 명동역점은 임대차 계약 만료로 내년 1월 7일 영업을 종료할 예정입니다. 당정은 청년취업 지원에 총력을 기울이기로 했습니다.",
   "themes": [
     "금리/연준",
     "반도체",
-    "중국/수출",
-    "환율"
+    "환율",
+    "중국/수출"
   ],
   "highlights": [
     {
-      "title": "[글로벌 마켓시황] 올해 마지막 거래 주간…뉴욕증시 '산타 랠리' 이어갈까",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNczlUY191NmhyVFZtcjBUVWRPNFc1TU1DNTFEVnNpRlR3dGdmd1VQYmN2Z0Z6UVdrQkt1V215YjlUSGpMZU5jdVZCRmRiTG1IaEJZOVZyaGcwTWllVTZCdHhUSUhXVVJ6WWZqWU9TTi1zemJFcjBYMkZzTWgtbElma1lFd2Vmdw?oc=5",
-      "source": "news.sbs.co.kr",
-      "time": "07:37"
+      "title": "코스피 하락과 서울 월세화 가속까지 이시각 주요뉴스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9welo5Ykx1amppUkVsMjY1LWQ5aWRVcllFaUhWOFQ0RjNwWTg5VGtqMDlfS3FxSGl2b3VHRHZhYks5ZmR0YUl1S2drakR3UmsxM1F5WExYWDh2cXZDbU1qbVBGYVV0Q0xhUWZDMG40aETSAXRBVV95cUxNeXdCaGNueEMyNjdIMWIwcTl2X0JZWHl0UWk1eFJZcVZhNlVSMElvTjBKR2dDRkpEZVhGU25pc1JZNkUxSW1vMWNWRUhIN0dzNjhJd0dLanBENTM5T1o1eGhaSkgzVWt4NnVoUjFFMkVKMlRERw?oc=5",
+      "source": "연합인포맥스",
+      "time": "11:53"
     },
     {
-      "title": "경기도서관, 겨울방학 맞아 한국은행과 어린이 경제교육 운영",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZaGRTMy1UNFpEUzNYd2tkNGtHa0FxbnNOUUoyaklSRlRFOFhwWVptRGItQlY4VWRFZHhKTWNSV292N0lOMFduNlJUMkdYMmotdlF4RGo2cnpnV2NGQjN5OWpDZEp6TUZYSnpReHZJNA?oc=5",
-      "source": "오토투데이",
-      "time": "07:35"
-    },
-    {
-      "title": "[주간증시전망] 코스피 사흘 남았다…배당락·반도체법 고비",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKZFFEZlhtLWtRQXN5Wmx2bXk0UFNLRWo0X1h2OEtsVVI2aG9zOV9tS212a3lnMUpUUXBxd3BJQ3M4OVpyYnNnMGh6dVQ1V0g5c3RNaEJlVWx5VkNqVjNobjZLSjNYVlFL?oc=5",
-      "source": "자본시장뉴스",
-      "time": "07:35"
-    },
-    {
-      "title": "트럼프 \"연준은 美 최대의 적…금리, 세계에서 가장 낮아야\"(상보)",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pQUxWLTJvTXc0LVFvWjNJVmtLdUpoZl9BM3k0Qzljb3ozNkkxMWhqX2IzV3NIV21oX3NfdTFfMmRYWEE3Xzk3eWUxNm82NWlic1Q5d242SktKRkZPamJtbXZPTTJlcFNfV0ZJb3JZdExxdw?oc=5",
-      "source": "KB Think",
-      "time": "07:32"
-    },
-    {
-      "title": "[주간환율전망] SK하이닉스 배당 환전…1350원이 상단",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MTzR1RlpXOGpVMGlKUVd5YWVMbzdLOTR2UHdtOXRBc0pmWTZNelZBSW50SjJtMDl4dk1NcFFqVmc3OHE4NDF0RU9WZkY1dlBfSFY3Y2R4b1FSN3FJV21ISW9WUVN3MUdi?oc=5",
-      "source": "자본시장뉴스",
-      "time": "07:30"
-    },
-    {
-      "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
-      "link": "https://www.yna.co.kr/view/AKR20261228011000011",
+      "title": "고팍스, 한 달여 만에 가상자산 입출금 재개…매매는 아직",
+      "link": "https://www.yna.co.kr/view/AKR20261228078900002",
       "source": "",
-      "time": "07:30"
+      "time": "11:46"
     },
     {
-      "title": "증시 산타 랠리 뒷심 '안갯속'...월가 새해 전망 극과 극",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nVmtfZW41Q3dJODVCUEZYTHJMbHFpdVlpNldiTzVBcmxpU2c2ZjlybTlkaFY4clVmTmN3SVR1clR4NHc4V3hfaXBOSGRrcjJSUTAzY2tPTGhYWUF0MFE?oc=5",
-      "source": "YTN",
-      "time": "07:28"
+      "title": "당정 \"청년취업에 총력\"…청년들 \"알바·창업청년 보호\" 등 요구(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261228048351001",
+      "source": "",
+      "time": "11:43"
     },
     {
-      "title": "기준금리 더 오르면…내년 신규 보험료 내려갈까",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nV2xPNXBMdTJXTVRHOVNDTUdBU0ZMeU5odlNqZzZ3YlpsdVcxdGF0YzNQWTJ3NXZyNVh6OEE0TURUd25TbGZoMmp4Ukxhb1FhV3puY1AzVDVUT1RQUHF1bDBiWi1kemZX?oc=5",
-      "source": "보험매일",
-      "time": "07:20"
+      "title": "FT가 짚은 코스피 광풍의 그늘",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90YmxGV2pvd0pqZS1PU2hzdGxUNm1oWnh5TGMtbWctMTNyaVVwSHRGZ1huV2h2enZMbmtoOEFPVG96cVY2VzRaVElJdEZxOXQ1TFNkUi01ZUJxXzZIRDctUHFsQzc1Zw?oc=5",
+      "source": "시사주간",
+      "time": "11:42"
+    },
+    {
+      "title": "디지털엑스 “내년 디지털자산 시장, 금리·AI가 핵심 변수”",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1WTQ3NXRxMGxhTDJHUnYyelZJcm5ZNGhYajV5U0tTR3I0ZmdXcHZLR2ZrdjhhX1lPSzJuSTZ0TDV6R2hJUHowNXN0SW01SWE1?oc=5",
+      "source": "문화일보",
+      "time": "11:42"
+    },
+    {
+      "title": "한은·예보 등 6개 기관 노조, 31일 지방 이전 반대 공동집회(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261228044651002",
+      "source": "",
+      "time": "11:41"
+    },
+    {
+      "title": "\"올해 아시아 최고 승자는 블랙핑크 리사\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MTUMtQmMwNUNyWFBrOUkxUHdqOUF0bDR4LU1kQ0pJZjA5VDhDOUZxSENXT3psUTY2aFBuMEUxeFdvWUVtazhsSkJvb2o1STlWSEd0MWJ4QVNLUGc?oc=5",
+      "source": "연합뉴스",
+      "time": "11:41"
+    },
+    {
+      "title": "국고채 금리 대체로 상승…3년물 장중 연 3.464%",
+      "link": "https://www.yna.co.kr/view/AKR20261228078600008",
+      "source": "",
+      "time": "11:41"
     }
   ],
   "note": "AI 작성 시황 · 참고용(투자판단 책임은 본인)"
