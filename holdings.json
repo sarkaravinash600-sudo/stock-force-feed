@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 07:00",
+  "updated": "2026-12-28 09:02",
   "holdings": [
     {
       "code": "000270",
@@ -474,7 +474,7 @@
       {
         "code": "008040",
         "name": "사조동아원",
-        "shares": 31,
+        "shares": 30,
         "avgPrice": 6650,
         "buyLevel": 1,
         "maxLevel": 10,
