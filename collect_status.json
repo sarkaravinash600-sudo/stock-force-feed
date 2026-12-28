@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 15:55:04",
+  "updated": "2026-12-28 16:00:05",
   "system": {
     "connected": true,
     "trading": true,
@@ -59,15 +59,15 @@
       "table": "daily_ohlcv",
       "label": "일봉",
       "tr": "opt10081",
-      "rows": 1307370,
+      "rows": 1307631,
       "codes": 2533,
       "target": 2362,
       "first": "2020-02-20",
       "last": "2026-12-28",
-      "progress_pct": 47,
+      "progress_pct": 59,
       "busy": true,
       "state": "busy",
-      "fmt": "1,118/2,362 (47%)",
+      "fmt": "1,401/2,362 (59%)",
       "schedule": "매일 투17:05·창16:20·신15:35·일15:35"
     },
     {
