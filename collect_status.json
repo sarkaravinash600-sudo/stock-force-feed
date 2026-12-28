@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29 02:55:04",
+  "updated": "2026-12-29 03:00:09",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 19368,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 0
+    "heartbeat_age_sec": 1
   },
   "collections": [
     {
@@ -104,7 +104,7 @@
       "table": "broker_daily",
       "label": "창구일별",
       "tr": "opt10078",
-      "rows": 114409722,
+      "rows": 114410570,
       "codes": 2487,
       "target": 2362,
       "first": "2023-03-24",
