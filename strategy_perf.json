@@ -3899,11 +3899,11 @@
       "key": "bbdisp",
       "name": "📉 과매도 반등",
       "desc": "밴드·이격 동시 이탈 첫날 → 익일 시가 진입 / 실계좌 ⚡ 설정으로 청산",
-      "n": 32,
-      "open": 8,
+      "n": 33,
+      "open": 7,
       "win_rate": 100.0,
-      "avg_ret": 2.46,
-      "cum_ret": 78.8,
+      "avg_ret": 2.55,
+      "cum_ret": 84.0,
       "pf": 999.0,
       "buy_rule": "볼린저 하단과 이격도선 하단을 처음 함께 이탈한 유동 종목을 다음 거래일 시가에 매수",
       "sell_rule": "고점 수익 일부 반납 시 전량 청산(손절 없음)",
@@ -3931,14 +3931,6 @@
           "buy": 25450,
           "cur": 23900,
           "ret": -6.09
-        },
-        {
-          "date": "2026-10-23",
-          "code": "088350",
-          "name": "한화생명",
-          "buy": 4075,
-          "cur": 4330,
-          "ret": 6.26
         },
         {
           "date": "2026-10-23",
@@ -3974,6 +3966,15 @@
         }
       ],
       "closed_stocks": [
+        {
+          "date": "20261229",
+          "code": "088350",
+          "name": "한화생명",
+          "buy": 4075,
+          "sell": 4290,
+          "ret": 5.28,
+          "entry_date": "20261023"
+        },
         {
           "date": "20261211",
           "code": "091700",
@@ -4234,22 +4235,13 @@
           "sell": 8440,
           "ret": 1.08,
           "entry_date": "20261013"
-        },
-        {
-          "date": "20261007",
-          "code": "114090",
-          "name": "GKL",
-          "buy": 8450,
-          "sell": 8650,
-          "ret": 2.37,
-          "entry_date": "20261007"
         }
       ],
       "tradable": true,
       "avg_add_buys": 0.0,
-      "avg_hold_days": 3.1,
+      "avg_hold_days": 4.4,
       "real_only": true,
-      "real_note": "실제 신호만 33건 · 과거 실적은 Test",
+      "real_note": "실제 신호만 34건 · 과거 실적은 Test",
       "cond": {
         "editable": true,
         "link": "trade_config",
