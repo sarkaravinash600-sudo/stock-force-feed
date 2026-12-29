@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29 07:00",
-  "count": 2393,
+  "updated": "2026-12-29 09:40",
+  "count": 2394,
   "marks": {
     "026910": [
       {
@@ -26306,6 +26306,19 @@
         "strategy": "장중",
         "entry_time": "09:00:28",
         "exit_time": "15:25:06"
+      }
+    ],
+    "417030": [
+      {
+        "entry": "2026-12-29",
+        "entry_price": 9610,
+        "exit": "",
+        "exit_price": 0,
+        "ret": null,
+        "reason": "",
+        "origin": "paper",
+        "strategy": "장중",
+        "entry_time": "09:36:24"
       }
     ]
   }
