@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29 14:29",
+  "updated": "2026-12-29 14:35",
   "holdings": [
     {
       "code": "000270",
@@ -178,7 +178,7 @@
         "trailArm": 14410,
         "trailQty": 34,
         "trailExitFlag": 1,
-        "fastStop": 12330
+        "fastStop": 12340
       }
     },
     {
