@@ -1,62 +1,62 @@
 {
-  "asof": "2026-12-29 12:00",
-  "generated_at": "2026-12-29T12:00:11.886145+09:00",
-  "summary": "오늘 국내 금융시장은 코스피와 코스닥이 모두 1%대 강세를 보이며 코스피는 5220선을 회복했습니다. 개인 매수세 유입과 네고물량 영향으로 원·달러 환율은 1330원 선으로 하락했습니다. 반면 채권시장에서 국고채 금리는 일제히 상승세를 기록했습니다.",
-  "summary_long": "오늘 국내 금융시장은 코스피와 코스닥 지수가 모두 1%대 강세를 나타내며 뚜렷한 상승 흐름을 보였습니다. 코스피 지수는 개인의 매수세가 유입되면서 1.67% 상승하여 5220선을 회복했습니다. 이러한 증시 강세는 미·중 반도체 전운 등의 우려가 선반영된 가운데, 네고물량 유입과 맞물려 원·달러 환율이 1330원 선으로 다시 내려앉는 데 영향을 미쳤습니다. 반면 채권시장에서는 국고채 금리가 일제히 상승세를 보였으며, 3년물 국고채 금리는 장중 연 3.506%를 기록했습니다. 외환시장과 채권시장은 美 쿠바 공습에 따른 확전 여부와 국제 금융시장의 통화정책 흐름을 주시하는 모습이었습니다. 한편 실물경제와 정책 환경을 둘러싼 지표들도 이어졌습니다. 문화일보 보도에 따르면 내년 1월 기업 경기전망은 4.3포인트 하락하여 새해 경제에 대한 경계감을 높였으며, 국가 부채비율이 하락하더라도 이자 부담은 커지는 부채착시 우려도 제기됐습니다. 부동산 및 도시정비 부문에서는 서대문 좌원상과와 영등포 영진시장이 재개발 사업시행 인가를 받았습니다. 금융 및 산업계에서는 연말 수신 막차 수요에 따른 저축은행 특판 및 만기별 금리 전략이 주목받았으며, 면역항암제 키트루다 피하주사에 대해 내년 1월부터 건강보험이 적용될 예정이라는 소식도 전해졌습니다.",
+  "asof": "2026-12-29 16:00",
+  "generated_at": "2026-12-29T16:00:24.680759+09:00",
+  "summary": "오늘 국내 증시는 미국의 쿠바 공습이라는 지정학적 불확실성에도 개인 매수세가 유입되며 코스피와 코스닥 모두 큰 폭으로 반등했습니다. 삼성전자와 SK하이닉스 등 시가총액 상위 종목이 상승을 이끌었고, 원·달러 환율은 하락 마감했습니다. 다만 중소기업은 고금리와 환율 변동성으로 체감경기가 악화되었습니다.",
+  "summary_long": "오늘 국내 증시는 미국의 쿠바 공습이라는 지정학적 불확실성에도 불구하고 개인 투자자들의 강한 매수세가 유입되면서 큰 폭의 반등을 기록했습니다. 코스피 지수는 전 거래일 대비 1.93% 상승한 5,238.44에 거래를 마쳤으며 코스닥 지수 역시 3%대의 급등세를 나타냈습니다. 배당락이라는 하락 요인에도 불구하고 증시 전반에 매수세가 살아나는 모습을 보였습니다. 시가총액 상위 종목 중에서는 삼성전자가 배당락에도 불구하고 1%대 상승 마감했으며 SK하이닉스도 2.0% 오르며 지수 상승을 이끌었습니다. 반면 안랩은 8거래일 만에 하락 마감했고 고려아연은 경영권 분쟁 소강 가능성이 제기되면서 3% 하락했습니다. 중국의 태양광 생산량 조정 발표에 힘입어 국내 태양광 관련주들은 급등세를 시현했습니다. 서울외환시장에서 원·달러 환율은 전일 대비 5.5원 내린 1330.3원에 마감되었습니다. 다만 금융시장 전반의 훈풍과 달리 실물경제와 중소기업들이 체감하는 여건은 녹록지 않은 상황입니다. 중소기업의 신규대출 금리가 5%에 육박하면서 이자 부담이 가중되고 있으며 수출 중소기업들은 환율 변동성에 골머리를 앓고 있습니다. 기업의 체감경기가 2년 만에 최대폭으로 하락한 가운데 5대 시중은행의 예대금리차는 더 벌어졌습니다. 공공부문 청년 3% 이상 의무고용 제도가 3년 연장되는 법안이 국회 본회의를 통과했으며 정부와 금융권은 기후부 순환경제실 신설 및 중소기업 지원을 위한 다양한 정책적 협약을 이어갔습니다.",
   "themes": [
-    "반도체",
     "금리/연준",
+    "반도체",
     "환율",
     "중국/수출"
   ],
   "highlights": [
     {
-      "title": "서대문 좌원상가·영등포 영진시장, 재개발 사업시행 인가",
-      "link": "https://www.yna.co.kr/view/AKR20261229089800003",
+      "title": "[증시-마감] 돌아온 개인, 코스피 2% 가까이 상승…美쿠바공습 무색",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE82cmpuaHVOZklLVmZIUGIxNVB5cERhVHVuYmRHVE90aW05TzYwSUZ6NjFlQkZwel9kOWhEVERqSV9WOXpqUVJicDFDT2JMVkdGNEg0eFY5SEJlVlRlWWJLNUVwUklfanRZSWRSSlluc3dfUQ?oc=5",
+      "source": "KB Think",
+      "time": "15:56"
+    },
+    {
+      "title": "중소기업 신규대출 금리 5% 육박…이자 부담 '이중고'",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1eGNFVGh6NlpBRTdSUW1ON1FZbHJvdVlUOFVIVFE0Z01nWnlqMjhSRlloTkNSSHNNNWFkT180TFpRSEZhSGt2bmhZbW5lOG9JY3A1czFud0h5TUR2?oc=5",
+      "source": "뉴스핌",
+      "time": "15:56"
+    },
+    {
+      "title": "신한은행 올해 성과급 350%+α…최대 520% 전망",
+      "link": "https://www.yna.co.kr/view/AKR20261229135800002",
       "source": "",
-      "time": "11:52"
+      "time": "15:53"
     },
     {
-      "title": "그칠 줄 모르는 엔저…日정부, 올해 환율 개입에 221조원 투입",
-      "link": "https://www.yna.co.kr/view/AKR20261229087700073",
+      "title": "[특징주] 삼전, 배당락에도 1%대 상승 마감…하닉은 2.0%↑(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261229040051008",
       "source": "",
-      "time": "11:52"
+      "time": "15:52"
     },
     {
-      "title": "[아유경제_부동산] 아파트ㆍ빌라 사이 ‘도심블록형 기본주택’ 논의",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tWF9HLXhLcVpJN2dsbHJuYXlCcjBKVVpkNWwzSEJzNWM5eUtoaU1CVHg3ZmhkWEN1QmxNT1VVMk9NV0piRHVVY0xQTVpDeDNZLWhtc3dDajlkSk85UWdWZWt4TjFEek9IV1E?oc=5",
-      "source": "아유경제",
-      "time": "11:51"
+      "title": "관세보다 지정학적 위기…수출 중소기업 절반 환율에 골머리",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BS0YzMGpaNDBBOEhWQVdPZzRJZXhOX0pwTTdDSmV3MlJpSkFKQjh3WERWam5NTHVkTmpZbW00SGFuYUF1V0lSMjVlckQ4Ti0tVXJ6TnlFaDBPSkl4aVJJLVRB?oc=5",
+      "source": "경기신문",
+      "time": "15:48"
     },
     {
-      "title": "장발장은행, 올해 176명에 3억8천만원 '벌금 대출'",
-      "link": "https://www.yna.co.kr/view/AKR20261229089900004",
+      "title": "[지역현안] 강화의 새로운 성장동력 평화경제특구 … 군민 유치활동 본격화",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42di13cThWVVhLWnM1YWpfaFVuWVJZVGhQOUpCUjdhMDJidHNHNk1fVURoM2d5TWd5Qml6UUJ4Z1Itbk9TaDQ1dnhpWHR4b2Nnai1ja19ldVRfWkpMbHoyNGtqOTB2LWVqSjBCV3FjVQ?oc=5",
+      "source": "인천뉴스",
+      "time": "15:47"
+    },
+    {
+      "title": "휴엠앤씨 이충모 대표, 지역경제 활성화 공로 인천시장 표창",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QenV3VWRzT005N2k5TXoyeTI4bFdSbGRMOHRqR2VkR25aUnExZFhPUXNWc1c1RUVyU1lKN3diS3ctZGVwM0draTZzWmhCZVdtRllkaG5DbXNELXY2V0Q5UU5fOFBoQkE3YlBzX2hR?oc=5",
+      "source": "팜이데일리",
+      "time": "15:44"
+    },
+    {
+      "title": "공공부문 청년 3% 이상 의무고용, 3년 연장…국회 본회의 통과",
+      "link": "https://www.yna.co.kr/view/AKR20261229131100530",
       "source": "",
-      "time": "11:50"
-    },
-    {
-      "title": "ETRI, 지역 기술사업화 新 성장해법 제시",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50bmcydlpaaHFwTDF2VUQwVWNrRFhYNVQxMEJ2T1lmLTlRR21JU2FsWUlXTWZUc0Y0UEZtVVlUZC1GaGN6aVZ3MTEyd1pBVGd0c3h6dlgyY28tVUdSdUMwR2ZMUWZMY3E4?oc=5",
-      "source": "테크월드",
-      "time": "11:50"
-    },
-    {
-      "title": "남양주시, 사회연대경제기업 판로 확대 성과 인정…전국 우수 지자체 선정",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zSmZXMVVNdTUyTHJkbGJaQ0NYbXpIei1LVHUzaGZjNTZ6MjVyT0YyWnBWZnd4MGFCaU9haGRoSmJ6NUlGTlpFRVYyQnBmVDgtQUpZVV96QjM1ZDZkOWF2ODVzSWxNYTA?oc=5",
-      "source": "경인신문",
-      "time": "11:49"
-    },
-    {
-      "title": "李대통령 \"부동산담보대출·기업대출 별 차이없어…조정해야\"",
-      "link": "https://www.yna.co.kr/view/AKR20261229080400001",
-      "source": "",
-      "time": "11:48"
-    },
-    {
-      "title": "연말 수신 막차 수요…저축은행 특판·만기별 금리 전략",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3Rk43aDROaHNLMVZzMjJDa0JPdTFCMFRIMXMwTGNvODhTekd0dlNDb2tsV0VQSDNSYnNVWlE0YmJqYXhaUTBITlZRazdxSW9PLWtIcjBQTG14QXJTZFVkRXNiY25KdkNIRFVldw?oc=5",
-      "source": "위클리서울",
-      "time": "11:47"
+      "time": "15:44"
     }
   ],
   "note": "AI 작성 시황 · 참고용(투자판단 책임은 본인)"
