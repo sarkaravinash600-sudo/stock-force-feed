@@ -1,63 +1,63 @@
 {
-  "asof": "2026-12-30 08:00",
-  "generated_at": "2026-12-30T08:00:14.258225+09:00",
-  "summary": "미국 국채금리 상승과 인공지능 관련 규제 강화 우려가 겹치면서 뉴욕증시 3대 지수가 일제히 하락했습니다. 미 국채금리가 연중 최고치에 근접하고 빅테크 기업들이 흔들리면서 나스닥 지수가 하락했습니다. 반도체와 AI 관련 종목이 약세를 보인 반면 일부 보안주는 상승했습니다.",
-  "summary_long": "미국 국채금리 상승과 인공지능 관련 규제 강화 우려가 겹치면서 뉴욕증시 3대 지수가 일제히 하락 마감했습니다. 미 국채금리가 연중 최고치에 근접하고 메타 등 빅테크 기업들이 AI 투자 부담과 구글 해킹 및 코드 유출 이슈로 흔들리면서 나스닥 지수가 0.6%대 하락률을 기록했습니다. 특히 반도체와 AI 관련 종목들이 약세를 보인 반면 일부 보안주는 상승세를 보",
+  "asof": "2026-12-30 11:13",
+  "generated_at": "2026-12-30T11:13:33.770368+09:00",
+  "summary": "📌 오늘의 화두: 금리/연준 · 반도체 · 환율 · 부동산/내수\n• 금리/연준: 급등한 주담대 금리...시중은행 5% 넘어, 4%대 인터넷은행으로 쏠림 우려\n• 반도체: 해수부, AI 기반 차세대 항만 운영 기술 개발…수행기관 공모\n• 환율: 美 추가 금리 인상 전망에 '킹달러'…11년 만에 최대폭 상승\n• 부동산/내수: 소비자원 \"전기차 휴대용 충전기, 멀티탭 연결 시 화재 위험\"",
+  "summary_long": "",
   "themes": [
     "금리/연준",
     "반도체",
     "환율",
-    "중국/수출"
+    "부동산/내수"
   ],
   "highlights": [
     {
-      "title": "충북道, 2025년 경제성장률 5.5%로 전국 1위",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jVGRsQU1tMDVVVVdTMV9vR2NienlRYjFTbUI1VG8tbTA3M1MySG1LZm1mNDNjOUtUOU02WDBQbzZmRnBTaDZhSFAtSFhsWThRMkd2WjhwYnRTeGRfQzJsU1FNYk1adkFV?oc=5",
-      "source": "오늘의한국",
-      "time": "07:47"
+      "title": "목포시, 지역경제 활성화 평가 ‘대상’·지방물가 안정관리 평가 최고 등급 ‘S등급’ 동시 달성",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mNlQtdThZbU1aVDA2ZGxDZGpCQk5GNEFIM3pjV1JCZjhXMkQ2UWs2QkR5RVNZSHo1T2QzaTk0OWR3WVlhTS1kRXVqd3lzZ05Jb2FwUkhNYWpDZi0xNUpkbXlEYzg5R2szeklwdg?oc=5",
+      "source": "호남타임즈",
+      "time": "11:05"
     },
     {
-      "title": "송파구 청년행정인턴 모집…\"실무경험 쌓고 취업역량도 강화\"",
-      "link": "https://www.yna.co.kr/view/AKR20261230018700004",
+      "title": "급등한 주담대 금리...시중은행 5% 넘어, 4%대 인터넷은행으로 쏠림 우려",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVMHZFODRhWW1EZlpCRG9QRmd4RnNyUExoQnpqQUxrX1Q4Q3dZMDRwS1JQX2txRl9IOVVDUUstcEc0bUN6cVZhSmk4Q3NPSHM3cF8xcTNnSjNDRVl4Q0ROdUk2WXV4bEo0elNZ?oc=5",
+      "source": "서울뉴스통신",
+      "time": "11:04"
+    },
+    {
+      "title": "[2026년 결산] 글로벌 격변 속 빛난 베트남 경제…30년 만에 최고 성장률 눈앞",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQNHVBWGZuMEd2R05TX3NGbVFHY05pTWJOUFNzaE8zcnQwSHJWNDljR0laQXVQU1dWTDVNVDNMSGpPTUJKNEdmamFwVFdyTGdzTU5uTlhMZmRSdERrMXNTRnhuMVZPUWhIanRERmF6dmg?oc=5",
+      "source": "굿모닝베트남미디어",
+      "time": "11:04"
+    },
+    {
+      "title": "\"이번엔 다를 줄 알았다\"…코스피 반토막에 증권사 이례적 '반성문'",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ONG43VFhGSzFsbGpVWDJwQUVlZDBMUURGX0UzMVFVVFd1MnhEN2I3VDd6THd0R1N3VXRrbEppeGUwWGVhV2VJdFRwUFEyQjBPU3liS3BodzlJVVYyZV93dQ?oc=5",
+      "source": "KBC광주방송",
+      "time": "11:03"
+    },
+    {
+      "title": "가축분뇨 고체연료, 첫 상업 발전…여수발전본부, 2호기 개시",
+      "link": "https://www.yna.co.kr/view/AKR20261230069800030",
       "source": "",
-      "time": "07:45"
+      "time": "11:02"
     },
     {
-      "title": "[오늘의 글로벌마켓] 뉴욕증시, 미 국채금리 상승에 AI 규제 강화 우려...3대지수↓",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iMUZiRFBEYjh5ZU16ME56am4ybkdROW5HNk5DekpVSDhPNzBIdHprT1NVVFZmX21EZkVnbEZVZ3A0Xzlab1ZKSU5ZTWEyb3dQTUhlOWJISFY2WHlyS2s1WWsyTFFTdUNhNnA5Z3pfMFY?oc=5",
-      "source": "오피니언뉴스",
-      "time": "07:44"
+      "title": "美 추가 금리 인상 전망에 '킹달러'…11년 만에 최대폭 상승",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qRGppUmlPZGxDRVY5X05WRXp0UFp3VWVhejlqQWQzb3lUWW5vdkdVcXpadnVod2M2bVhXbUJnRjhvMDU3Rm56M0drLTNPOVdRampRMFVyNEN0dw?oc=5",
+      "source": "한국경제",
+      "time": "11:01"
     },
     {
-      "title": "가계대출 금리 5.11%로 또 올랐다…주담대는 7개월 만에 하락",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1waTcydlM2UG1UWl85VUxtTmd2MlFYMGNMVUJuZ0c3LXA2YXV1NUxUMTVYZ0ZzM1p3LUpvX1J5NjZoM3lpTVB4MFNPMWo1Vm1COE5zVlM1SEpYaER4Y0owMEtCRTU4YkhhTTh30gFwQVVfeXFMTkRBWWFXNWU1c0lqS3MwOHh4ZWk1MUlRc3A5VnBQNjYzTVBEdGk2TWkycTZzT01DVnlpclhKSElQMTFQdDNFc0pGQ1BpVHB2X3hiOVhUU0NhSmNJSlppYUM4b0hBNWZwM0xGaW9wT0JMQw?oc=5",
-      "source": "머니투데이",
-      "time": "07:43"
+      "title": "대형 유통업체 판매수수료 낮아졌지만…중소·대기업 격차 확대",
+      "link": "https://www.yna.co.kr/view/AKR20261230075400002",
+      "source": "",
+      "time": "11:00"
     },
     {
-      "title": "정미년 새해, 소상공인과 함께 도약하는 태안경제",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZVEZjNE1BREZrNm43WGk1MXRuUWpxaDNwWXZHczZpMV84NWNPWm9aeGFxdDB2ZUpQODh4eW5mNmx6RnFTYTRScDBoR3NxTmZtMDRQRGhZLThKWWRiUHg0RFJ2VGtGZ0drb2c?oc=5",
-      "source": "태안미래",
-      "time": "07:42"
-    },
-    {
-      "title": "뉴욕증시 나스닥100 '또 하락'..보안주 '활짝', 반도체·AI주 '뚝'",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfaFBZWGZRRWUwX3FaaTZseE0tRXlZcUloa05qaHQyMlNQXzlMTXBQQThzYVFSNHk4YXM1eDY5dnQ1MDc4UkY4ZEU3NTVDb2VmMUR1aldMSEtBYkZuMEZ6SnEycFVFdUJseENGa080X3XSAXNBVV95cUxObGlHT0pNb0dQNXljSTJlRXBEN0FKb3piTWVuVGxPWXlpYWF3ajVkRGlDSzdWblkzYk9PdGFtUUNieHY1Z1hFaTU5Um5Bam02Y1A1QzZXQU9SdmQtS0tFN3paaXZOeHlHTjlxclJhTWpsT3ln?oc=5",
-      "source": "초이스경제",
-      "time": "07:31"
-    },
-    {
-      "title": "ING, 2027년 한국 경제 수출 성장세 지속·원화 강세 전망",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wN3ZUTzFHOE9XQWZWTW04TGFuY3dQME5RYl9mOVJyVnRvMzFMSWFpQl9uR3RUSmNqTnZVT0tGZjVyMVFrdEtWU1BzR2dWOGdrLVpmRTRBWndxOEdFSUdZRGJQVEJPTWQwYUlZ?oc=5",
-      "source": "미디어데일",
-      "time": "07:31"
-    },
-    {
-      "title": "[KFT 모닝 브리프] 2026.12.30 — 오늘 꼭 알아야 할 국내외 경제뉴스",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GdnNNVk5TMUNhbThEZUdXWTJwZEd6RE9pNDAwRURPS3V2bGwxdmZBZlZMQlJfbnJwNmFiTzI5S09aVGM0cFAzamIwczBZZzFsZnljUVMtOXZNa0NwTFRZaFptUF9MOS02Z25XVkZoUUlZaWpwOG1oekxpd2U?oc=5",
-      "source": "한국금융신문",
-      "time": "07:30"
+      "title": "해수부, AI 기반 차세대 항만 운영 기술 개발…수행기관 공모",
+      "link": "https://www.yna.co.kr/view/AKR20261230024900051",
+      "source": "",
+      "time": "11:00"
     }
   ],
-  "note": "AI 작성 시황 · 참고용(투자판단 책임은 본인)"
+  "note": "규칙기반 자동 취합 · 참고용(투자판단 책임은 본인)"
 }
