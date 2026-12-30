@@ -2487,7 +2487,7 @@
     },
     "6070547210": {
       "updated": "2026-12-30 14:33",
-      "todayRealized": null,
+      "todayRealized": 0,
       "weekRealized": null,
       "realizedSeries": [
         {
