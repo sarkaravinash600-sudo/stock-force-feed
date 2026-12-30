@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 17:14",
+  "updated": "2026-12-30 17:15",
   "todayRealized": 11110,
   "weekRealized": 11110,
   "realizedSeries": [
@@ -1654,7 +1654,7 @@
   "primary_account": "3699285811",
   "accounts": {
     "5101152910": {
-      "updated": "2026-12-30 17:14",
+      "updated": "2026-12-30 17:15",
       "todayRealized": 23895,
       "weekRealized": 13604,
       "realizedSeries": [
@@ -2068,11 +2068,11 @@
         }
       ],
       "totalBuying": 7263750,
-      "totalValue": 7288640,
-      "totalProfit": 8543,
-      "profitRate": 0.12,
+      "totalValue": 7289490,
+      "totalProfit": 9398,
+      "profitRate": 0.13,
       "deposit": 2779181,
-      "balanceAsset": 10052344,
+      "balanceAsset": 10053199,
       "monthRealized": 40301,
       "yearRealized": 23360,
       "cumRealized": 379534,
@@ -2080,7 +2080,7 @@
       "dividendYear": 2026
     },
     "5931460210": {
-      "updated": "2026-12-30 17:14",
+      "updated": "2026-12-30 17:15",
       "todayRealized": 0,
       "weekRealized": 0,
       "realizedSeries": [
@@ -2486,7 +2486,7 @@
       "dividendYear": 2026
     },
     "6070547210": {
-      "updated": "2026-12-30 17:14",
+      "updated": "2026-12-30 17:15",
       "todayRealized": 0,
       "weekRealized": 0,
       "realizedSeries": [
@@ -2868,7 +2868,7 @@
       "dividendYear": 2026
     },
     "6138743810": {
-      "updated": "2026-12-30 17:14",
+      "updated": "2026-12-30 17:15",
       "todayRealized": 0,
       "weekRealized": 0,
       "realizedSeries": [
