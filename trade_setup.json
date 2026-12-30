@@ -10,6 +10,11 @@
     "buy_amount_large": 300000,
     "buy_amount_mid": 200000,
     "buy_amount_small": 100000,
+    "ts_profit_low": 0.0,
+    "ts_profit_mid": 0.0,
+    "ts_profit_high": 0.0,
+    "band_low_pct": 33.0,
+    "band_high_pct": 67.0,
     "ts_step": 10.0,
     "max_buy_large": 7,
     "max_buy_mid": 7,
@@ -40,7 +45,7 @@
     "oversold_disp_extra": 0.0,
     "oversold_disp_slope": 3.0
   },
-  "updated": "2026-12-30 14:31:53",
+  "updated": "2026-12-30 15:09:19",
   "accounts": {
     "5101152910": {
       "account": "5101152910",
@@ -54,6 +59,11 @@
         "buy_amount_large": 0,
         "buy_amount_mid": 0,
         "buy_amount_small": 0,
+        "ts_profit_low": 0.0,
+        "ts_profit_mid": 0.0,
+        "ts_profit_high": 0.0,
+        "band_low_pct": 33.0,
+        "band_high_pct": 67.0,
         "ts_step": 10.0,
         "max_buy_large": 10,
         "max_buy_mid": 10,
@@ -84,7 +94,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 14:31:53",
+      "updated": "2026-12-30 15:09:19",
       "dry_run": false,
       "entry_condition": false
     },
@@ -100,6 +110,11 @@
         "buy_amount_large": 0,
         "buy_amount_mid": 0,
         "buy_amount_small": 0,
+        "ts_profit_low": 0.0,
+        "ts_profit_mid": 0.0,
+        "ts_profit_high": 0.0,
+        "band_low_pct": 33.0,
+        "band_high_pct": 67.0,
         "ts_step": 10.0,
         "max_buy_large": 7,
         "max_buy_mid": 7,
@@ -130,7 +145,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 14:31:53",
+      "updated": "2026-12-30 15:09:19",
       "dry_run": false,
       "entry_condition": false
     },
@@ -146,6 +161,11 @@
         "buy_amount_large": 0,
         "buy_amount_mid": 0,
         "buy_amount_small": 0,
+        "ts_profit_low": 0.0,
+        "ts_profit_mid": 0.0,
+        "ts_profit_high": 0.0,
+        "band_low_pct": 33.0,
+        "band_high_pct": 67.0,
         "ts_step": 10.0,
         "max_buy_large": 7,
         "max_buy_mid": 7,
@@ -176,7 +196,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 14:31:53",
+      "updated": "2026-12-30 15:09:19",
       "dry_run": false,
       "entry_condition": false
     },
@@ -192,6 +212,11 @@
         "buy_amount_large": 0,
         "buy_amount_mid": 0,
         "buy_amount_small": 0,
+        "ts_profit_low": 0.0,
+        "ts_profit_mid": 0.0,
+        "ts_profit_high": 0.0,
+        "band_low_pct": 33.0,
+        "band_high_pct": 67.0,
         "ts_step": 10.0,
         "max_buy_large": 7,
         "max_buy_mid": 7,
@@ -222,7 +247,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 14:31:53",
+      "updated": "2026-12-30 15:09:19",
       "dry_run": false,
       "entry_condition": false
     }
