@@ -2869,7 +2869,7 @@
     },
     "6138743810": {
       "updated": "2026-12-30 15:11",
-      "todayRealized": null,
+      "todayRealized": 0,
       "weekRealized": null,
       "realizedSeries": [
         {
