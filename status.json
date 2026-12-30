@@ -1,34 +1,34 @@
 {
- "ts": 1798620818,
- "ts_str": "2026-12-30 17:53:38",
+ "ts": 1798621121,
+ "ts_str": "2026-12-30 17:58:41",
  "kiwoom_alive": true,
  "kiwoom_connected": true,
  "trading": true,
- "last_real": 1798620797.8535905,
+ "last_real": 1798621097.7421846,
  "collect_auto_on": true,
  "collect_sched": "17:00",
  "collect_done_today": false,
  "collect_last_complete": "",
- "collect_progress": "투자자 1,648/2,358 · 창구 ✓ · 신용 대기 · 일봉 ✓",
+ "collect_progress": "투자자 1,909/2,358 · 창구 ✓ · 신용 대기 · 일봉 ✓",
  "watchdog_pid": 3216,
  "restarts_today": 1,
  "active_window": "07-04",
  "programs": {
   "main": {
    "alive": true,
-   "age": 21
+   "age": 24
   },
   "strategy": {
    "alive": true,
-   "age": 6
+   "age": 9
   },
   "analyzer": {
    "alive": true,
-   "age": 10
+   "age": 13
   },
   "watchdog": {
    "alive": true,
-   "age": 1
+   "age": 0
   }
  },
  "alert": null,
