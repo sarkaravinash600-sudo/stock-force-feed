@@ -33,9 +33,6 @@
     "fast_ts_profit": 5.0,
     "fast_ts_giveback": 50.0,
     "max_level_stop_pct": 0.0,
-    "fast_ts_on_cond": 1,
-    "fast_ts_on_other": 1,
-    "fast_ts_on_exit": 1,
     "trail_floor_pct": 15.0,
     "trail_floor_ratio": 75.0,
     "entry_oversold_yn": 1,
@@ -48,7 +45,7 @@
     "oversold_disp_extra": 0.0,
     "oversold_disp_slope": 3.0
   },
-  "updated": "2026-12-30 21:25:10",
+  "updated": "2026-12-30 22:43:01",
   "accounts": {
     "5101152910": {
       "account": "5101152910",
@@ -85,9 +82,6 @@
         "fast_ts_profit": 5.0,
         "fast_ts_giveback": 50.0,
         "max_level_stop_pct": 0.0,
-        "fast_ts_on_cond": 1,
-        "fast_ts_on_other": 1,
-        "fast_ts_on_exit": 1,
         "trail_floor_pct": 15.0,
         "trail_floor_ratio": 75.0,
         "entry_oversold_yn": 0,
@@ -100,7 +94,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 21:25:10",
+      "updated": "2026-12-30 22:43:01",
       "dry_run": false,
       "entry_condition": false
     },
@@ -139,9 +133,6 @@
         "fast_ts_profit": 5.0,
         "fast_ts_giveback": 50.0,
         "max_level_stop_pct": 20.0,
-        "fast_ts_on_cond": 0,
-        "fast_ts_on_other": 0,
-        "fast_ts_on_exit": 0,
         "trail_floor_pct": 15.0,
         "trail_floor_ratio": 75.0,
         "entry_oversold_yn": 0,
@@ -154,7 +145,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 21:25:10",
+      "updated": "2026-12-30 22:43:01",
       "dry_run": false,
       "entry_condition": false
     },
@@ -193,9 +184,6 @@
         "fast_ts_profit": 5.0,
         "fast_ts_giveback": 50.0,
         "max_level_stop_pct": 20.0,
-        "fast_ts_on_cond": 0,
-        "fast_ts_on_other": 0,
-        "fast_ts_on_exit": 0,
         "trail_floor_pct": 15.0,
         "trail_floor_ratio": 75.0,
         "entry_oversold_yn": 0,
@@ -208,7 +196,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 21:25:10",
+      "updated": "2026-12-30 22:43:01",
       "dry_run": false,
       "entry_condition": false
     },
@@ -247,9 +235,6 @@
         "fast_ts_profit": 5.0,
         "fast_ts_giveback": 50.0,
         "max_level_stop_pct": 20.0,
-        "fast_ts_on_cond": 0,
-        "fast_ts_on_other": 0,
-        "fast_ts_on_exit": 0,
         "trail_floor_pct": 15.0,
         "trail_floor_ratio": 75.0,
         "entry_oversold_yn": 0,
@@ -262,7 +247,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 21:25:10",
+      "updated": "2026-12-30 22:43:01",
       "dry_run": false,
       "entry_condition": false
     }
