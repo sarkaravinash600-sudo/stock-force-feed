@@ -1654,7 +1654,7 @@
     "5101152910": {
       "updated": "2026-12-30 10:33",
       "todayRealized": 7910,
-      "weekRealized": -10291,
+      "weekRealized": -2381,
       "realizedSeries": [],
       "totalBuying": 7456670,
       "totalValue": 7489290,
@@ -1662,8 +1662,8 @@
       "profitRate": 0.21,
       "deposit": 2570236,
       "balanceAsset": 10043653,
-      "monthRealized": 16406,
-      "yearRealized": -535,
+      "monthRealized": 24316,
+      "yearRealized": 7375,
       "cumRealized": 363549
     },
     "5931460210": {
