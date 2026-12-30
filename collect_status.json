@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31 07:01:20",
+  "updated": "2026-12-31 07:05:05",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 2272,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 15
+    "heartbeat_age_sec": 30
   },
   "collections": [
     {
@@ -89,15 +89,15 @@
       "table": "signal_log",
       "label": "세력신호",
       "tr": "파생",
-      "rows": 4506,
+      "rows": 4512,
       "codes": 1426,
       "target": 2358,
       "first": "2026-07-02",
-      "last": "2026-12-30",
+      "last": "2026-12-31",
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "최신 12-30 · 4,506행",
+      "fmt": "최신 12-31 · 4,512행",
       "schedule": "매일 투17:05·창16:20·신15:35·일15:35"
     },
     {
