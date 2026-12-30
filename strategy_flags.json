@@ -1,31 +1,26 @@
 {
-  "updated": "2026-12-30 18:48:37",
+  "updated": "2026-12-30 22:43:08",
   "flags": {},
   "accounts": {
     "5101152910": {
       "bbdisp": {
         "enabled": true,
-        "fast_trail": true,
         "add_buy": true
       },
       "force_gate": {
         "enabled": true,
-        "fast_trail": true,
         "add_buy": true
       },
       "bbbreak": {
         "enabled": false,
-        "fast_trail": true,
         "add_buy": true
       },
       "stochgc": {
         "enabled": true,
-        "fast_trail": true,
         "add_buy": true
       },
       "morning": {
         "enabled": false,
-        "fast_trail": true,
         "add_buy": true
       }
     },
