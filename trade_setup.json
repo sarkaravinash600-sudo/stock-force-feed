@@ -48,7 +48,7 @@
     "oversold_disp_extra": 0.0,
     "oversold_disp_slope": 3.0
   },
-  "updated": "2026-12-30 15:55:43",
+  "updated": "2026-12-30 16:30:07",
   "accounts": {
     "5101152910": {
       "account": "5101152910",
@@ -100,7 +100,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 15:55:43",
+      "updated": "2026-12-30 16:30:07",
       "dry_run": false,
       "entry_condition": false
     },
@@ -154,7 +154,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 15:55:43",
+      "updated": "2026-12-30 16:30:07",
       "dry_run": false,
       "entry_condition": false
     },
@@ -208,7 +208,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 15:55:43",
+      "updated": "2026-12-30 16:30:07",
       "dry_run": false,
       "entry_condition": false
     },
@@ -262,7 +262,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 15:55:43",
+      "updated": "2026-12-30 16:30:07",
       "dry_run": false,
       "entry_condition": false
     }
