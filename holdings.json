@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 11:23",
+  "updated": "2026-12-30 11:26",
   "holdings": [
     {
       "code": "000270",
@@ -815,19 +815,6 @@
           "water": 4455,
           "waterQty": 44,
           "fastArm": 5200
-        }
-      },
-      {
-        "code": "493330",
-        "name": "지에프아이",
-        "shares": 16,
-        "avgPrice": 12080,
-        "buyLevel": 1,
-        "maxLevel": 10,
-        "plan": {
-          "water": 10870,
-          "waterQty": 17,
-          "fastStop": 12480
         }
       }
     ],
