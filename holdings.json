@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 11:41",
+  "updated": "2026-12-30 13:34",
   "holdings": [
     {
       "code": "000270",
@@ -731,7 +731,7 @@
         "plan": {
           "water": 3185,
           "waterQty": 62,
-          "fastArm": 3720
+          "fastStop": 3630
         }
       },
       {
