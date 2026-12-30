@@ -7,6 +7,9 @@
     "ts_profit": 20.0,
     "stop_rate": 20.0,
     "buy_amount": 250000,
+    "buy_amount_large": 0,
+    "buy_amount_mid": 0,
+    "buy_amount_small": 0,
     "ts_step": 10.0,
     "max_buy_large": 7,
     "max_buy_mid": 7,
@@ -36,7 +39,7 @@
     "oversold_disp_extra": 0.0,
     "oversold_disp_slope": 3.0
   },
-  "updated": "2026-12-30 11:12:31",
+  "updated": "2026-12-30 13:57:50",
   "accounts": {
     "5101152910": {
       "account": "5101152910",
@@ -47,6 +50,9 @@
         "ts_profit": 20.0,
         "stop_rate": 20.0,
         "buy_amount": 200000,
+        "buy_amount_large": 0,
+        "buy_amount_mid": 0,
+        "buy_amount_small": 0,
         "ts_step": 10.0,
         "max_buy_large": 10,
         "max_buy_mid": 10,
@@ -76,7 +82,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 11:12:31",
+      "updated": "2026-12-30 13:57:50",
       "dry_run": false,
       "entry_condition": false
     },
@@ -89,6 +95,9 @@
         "ts_profit": 20.0,
         "stop_rate": 20.0,
         "buy_amount": 200000,
+        "buy_amount_large": 0,
+        "buy_amount_mid": 0,
+        "buy_amount_small": 0,
         "ts_step": 10.0,
         "max_buy_large": 7,
         "max_buy_mid": 7,
@@ -118,7 +127,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 11:12:31",
+      "updated": "2026-12-30 13:57:50",
       "dry_run": false,
       "entry_condition": false
     },
@@ -131,6 +140,9 @@
         "ts_profit": 20.0,
         "stop_rate": 20.0,
         "buy_amount": 200000,
+        "buy_amount_large": 0,
+        "buy_amount_mid": 0,
+        "buy_amount_small": 0,
         "ts_step": 10.0,
         "max_buy_large": 7,
         "max_buy_mid": 7,
@@ -160,7 +172,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 11:12:31",
+      "updated": "2026-12-30 13:57:50",
       "dry_run": false,
       "entry_condition": false
     },
@@ -173,6 +185,9 @@
         "ts_profit": 20.0,
         "stop_rate": 20.0,
         "buy_amount": 200000,
+        "buy_amount_large": 0,
+        "buy_amount_mid": 0,
+        "buy_amount_small": 0,
         "ts_step": 10.0,
         "max_buy_large": 7,
         "max_buy_mid": 7,
@@ -202,7 +217,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 11:12:31",
+      "updated": "2026-12-30 13:57:50",
       "dry_run": false,
       "entry_condition": false
     }
