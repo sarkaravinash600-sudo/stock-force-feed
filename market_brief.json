@@ -1,8 +1,8 @@
 {
-  "asof": "2026-12-30 16:00",
-  "generated_at": "2026-12-30T16:00:42.148958+09:00",
-  "summary": "2026년 국내 금융시장이 마지막 거래일을 마감했습니다. 코스피는 반도체 부진으로 1.16% 하락한 5,177.80을 기록했으나 연간 기준 22.9% 상승했습니다. 반면 코스닥은 2.27% 오른 779.11로 마감했고, 원·달러 환율은 1333.0원에 거래를 마쳤습니다.",
-  "summary_long": "2026년 국내 금융시장이 다사다난했던 한 해를 마무리하며 마지막 거래일을 맞이했습니다. 이날 코스피는 반도체 부진 등의 영향으로 하락 압력을 받으며 전 거래일 대비 1.16% 내린 5,177.80에 올해 장을 마감했습니다. 연중 한때 가파른 상승세를 보이며 고점을 기록하기도 했으나 고점 대비 조정을 거치며 5100선에서 한 해를 마감했습니다. 다만 연간 기준으로는 22.9% 상승률을 기록하며 다사다난했던 흐름 속에서도 의미 있는 성장을 보였습니다. 유가증권시장에서는 개인투자자가 1조 원 대의 순매수를 기록하며 방어에 나섰으나 반도체 관련 종목들이 약세를 보였습니다. 반면 코스닥지수는 2.27% 오른 779.11에 거래를 마치며 유가증권시장과 다른 상승 흐름을 나타냈습니다. 개별 종목 중에서는 삼성SDS가 네이버와 두나무 합병 불허 소식에 영향을 받으며 급등분을 반납하는 등 변동성을 보였습니다. 서울 외환시장에서 원·달러 환율은 전일 대비 소폭 움직인 1333.0원에 마감가를 형성했습니다. 올해 외환시장은 반도체 호황과 대외 변수 속에서 200원 넘는 변동폭을 보였습니다. 금융시장 전반은 전쟁과 고금리, 반도체 업황 등 다양한 거시경제 변수에 흔들렸던 한 해의 마침표를 찍었습니다.",
+  "asof": "2026-12-30 16:31",
+  "generated_at": "2026-12-30T16:31:00.132101+09:00",
+  "summary": "국내 증시는 폐장일 하락했으나 연간 20%가 넘는 상승률을 기록하며 마감했습니다. 반면 중국 증시는 4년 만에 최악의 한 해를 보였으며, 외환시장에서는 달러 강세로 원달러 환율이 1,333원을 기록했습니다. 새해 증시는 오전 10시에 개장할 예정입니다.",
+  "summary_long": "올해 마지막 거래일을 맞이한 국내 증시는 폐장일 하락 마감에도 불구하고 연간 기준 20%가 넘는 상승률을 기록하며 한 해의 거래를 마쳤습니다. 이날 코스피는 5,177.80으로 정규장 거래를 마감했으며, 연간 상승률은 22.9%로 집계되었습니다. 연중 9,000선을 기록하기도 했던 코스피는 이달 들어 하락세를 보였으나 우주, 로봇, 신재생, 인공지능(AI) 관련 상장지수펀드(ETF) 등이 산타랠리를 보였습니다. 한편 중국 증시는 당국의 증시 부양책에도 불구하고 기술주 약세와 인공지능 강국의 역설 속에 4년 만에 최악의 한 해를 보냈으며 혼조세로 마감했습니다. 외환시장에서는 달러 강세의 영향으로 원달러 환율이 1,333원을 기록했으며, 미국 국채 10년물 금리는 장중 5.1%를 돌파하는 등 강달러 흐름이 이어졌습니다. 환율 하락이 겹친 면세점 업계는 매출이 올해 최저 수준을 기록했습니다. 신한은행은 잠실 스포츠와 마이스 복합개발 사업에 5조 원 규모의 금융주선을 단행했습니다. 새해 증시는 평소보다 한 시간 늦춰진 오전 10시에 개장할 예정입니다.",
   "themes": [
     "금리/연준",
     "반도체",
@@ -11,52 +11,52 @@
   ],
   "highlights": [
     {
-      "title": "[증시 레이더] 코스피 5,177로 올해 마감⋯연간 22.9% 상승",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xY2g0ZVg3RGtDLUxSdjBiZ290alFJMFBhcjJRSllzTlhBSmwxQi0xWUxfRFJyR1FKUmJZM1RERDdKMUFiMWVyejc4ZE5wZ21aRzdQcVlYeThYZjlNSEEw?oc=5",
-      "source": "포커스온경제",
-      "time": "15:54"
+      "title": "리플 연준 계좌 21개월째 대기…3단계 승인은 3곳뿐",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBRUThienZ6UUpiUzltTHBpcHprdExNXzkzZ3E5TGNVU0g4VGxNX2EwTDJDd3I5Ykpta2g3UGEzVC1EaEJJZ3U0ZDhB?oc=5",
+      "source": "코인리더스",
+      "time": "16:26"
     },
     {
-      "title": "[도쿄증시-마감] 올해 마지막 거래일 상승…연간 포인트 상승폭 역대 최대",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SUWktXzBiQTJ2MGxmWkVJNnBObDIwOFpJcWptbHVPaU1NYVd6S2xSWjc1VGVTY21SZkpQaVhHbVZKZVNrbmplRU04ekJMeHdxWTEwbzNQM1ZoVzhhdGhkaHRmMWI5TzJGYmJ0c0M5VkpnQQ?oc=5",
-      "source": "KB Think",
-      "time": "15:54"
-    },
-    {
-      "title": "원·달러 환율, 2.7원 오른 1333.0원",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DMkdVbjVBNFExa1Boc21EbHRXOGdOZHBfVnBkU2FIY1cydk1CNWJ2U2ZWT2JxeWgwQU1lbGx1bXN1ekdrYWFieHkwZFNfaXl0RlNsMWhsdTdDS1pZUUdDWFNmYXhDTF80aUxrTGtva0ZVamZt?oc=5",
+      "title": "'아듀 2026년 코스피' 5,177.80 마감...연간 상승률 22.9%",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3M3BYNXQzNjdiRkgtaHRqZFdxOTJJQnRQVGpEeTJENzVoTEJCajNXTmdRWDZaeXl4cjhfNlR0ZGxvb2p0dTAtc3BISUFBcDNmTFBzOWhYem5GVUNhRzRkWkxCMi1DcUhmYS1zMkF1Vzk3U0d6?oc=5",
       "source": "조세일보",
-      "time": "15:53"
+      "time": "16:24"
     },
     {
-      "title": "[마켓뷰] 2026 ‘마지막 거래일’ 코스피 하락 마감…코스닥은 상승",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVjNyNDVLUWVzeTZ5cTdhSmlmSVduQTQ0UzllVnhoaXBZY3hkcEIxUEdyQVhHQjR5dnVSVE5HYTdnNzNfRmk5WjZEZlFsc3ByNHJpQy1CZTN4THNqUl9qVk9RWUY1X0xUTk1vSFVCVVNDQmtGZ3U5MUxFM1Iwc1p3eWlxdkQzdUlS0gGcAUFVX3lxTFBWaWlmaEE2MkExbVRwbWRHLXNlZTJYWTEzRFN1aWw2OENnQTFBVHVySHZpTVktRnptM0lObVJJY0ZfTFNWOWlyeXYxQlBTdlR0WjROY2t2d2JlNG9NVVBLMXBQMEdmbjh3RFh3X3RLQTk3TXlueml4ckx1ckdGNV9VdTJENXlnU3ZKTDZJc25qaEktZmpNbUxNVHhpaQ?oc=5",
-      "source": "Chosunbiz",
-      "time": "15:53"
+      "title": "올해 9000 찍었던 코스피, 5177.80 하락 마감",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HYTFjQlhwMGNheDRLNnZ6V1dzUnJzcHEwWjZ1Q19yYzl1a3NrY25RREh3QmgzWTNCeHJPUk5BMzJoZzdYdkFSeVltdjNSUQ?oc=5",
+      "source": "전자신문",
+      "time": "16:22"
     },
     {
-      "title": "코스피, 마지막 거래일 1.16% 하락한 5177.80 마감…코스닥 2.27%↑",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MQXBMR3VTRF9oc29zMjYyd3NDUkF0dEQxRlZsUE5xUWlHRVR1bzZMQ0hIaTVtOWpsbUNKMUQybUFDNC04MGZKZHZ4Z3RjWEp1T3k2OHVUaUV6N3g0cGJfeHhwYmFmOFBmN3I3M0FSaHhxY0tyUnfSAWZBVV95cUxNbk9PejVZZkxVNU5jMlBZd00zY0Foa0ZKb3lNSWVlcF9SVkJjbmx4SDZzNXJWV3lHUml3cXhVN2ZfcUk3M251akpNVWlVNUJ0cFRvMjFaM3lXOFdLb0RCMWFMY1BxcHc?oc=5",
-      "source": "동아일보",
-      "time": "15:48"
-    },
-    {
-      "title": "'1만피' 바라봤는데...코스피, 고점 대비 45% 폭락한 5,100선으로 올해 마감",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04emZ4U3ZZRXZjMDRob1o0NzRkRms2NEdJdEt0QlZCbEVfcEUzYTZCeXROVjF3TXZQOXhDaXVSZkhSZ3NxcDh0YkJoaGV4X2lRbTlMZUQ5QTktMUMxXzk4cQ?oc=5",
-      "source": "KBC광주방송",
-      "time": "15:48"
-    },
-    {
-      "title": "강원미래전략연구회 출범…초대 회장에 정광열 전 경제부지사",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rZVdia29wemFMaWphVEt5TEVwTGtwb0VUY3FoQWRYaEg1X1JGLXJvczhfampkVnNlMWsyQ1FTTTZWWnBDdEdMMWM3MW1LbWR1SDVyWVM0WU9KdW8?oc=5",
-      "source": "강원일보",
-      "time": "15:47"
-    },
-    {
-      "title": "폐장일 코스피 1.16%↓ 마감…연간으론 22.9% 상승",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDclRhRVJ6REVrRGJVcTA0NkR2ZTZOUzNmQXFLSk9Pc0RPNHZVS2dQaURpNTRCM3VuczNqdy1COGlrZmRDdnF5ZEhndXpGcDRlQzZDTmpfRlExNEljR3ZIeDhvQUxGaWI3YnhxMVR3RQ?oc=5",
+      "title": "새해 증시 1월4일 10시 개장…1시간 늦춰",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VaTdYQmg0cllmdENQSFZBQ1NkT2Fvd0licXk2czFMNm83VGNNQzVJUlZzUFZVbmxYNGJ3YjRLR3Yydmd4aklLRHJHaUZNRlhpdmwydF9ZeFpfaVJuOVdZbkg4T2lyTXVwazY1TGFlQQ?oc=5",
       "source": "전남일보|진일보",
-      "time": "15:46"
+      "time": "16:22"
+    },
+    {
+      "title": "‘9천’ 찍었던 코스피, 5,177로 올해 마감…연간 상승률 22.9%",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XSm91LWFCN1hKRVFURlc0Uk1DQXRRdXltNS10WXBnek03SlpzNEtHUm5Ta1FOUmppT3pWU3VsOGJkYUNIbXpIaHU5NnNNWEFqVFBqNmtqSXpoZVE?oc=5",
+      "source": "KBS 뉴스",
+      "time": "16:22"
+    },
+    {
+      "title": "[중국증시-마감] 당국 증시 부양책에도 기술주 약세에 혼조",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9BWms3Q3FfdUQxMHZOYXp0SWcwZW9xVHZWRmp4SzI2MVpqVE5UVjlYdW9HRDBLM3Vmd0otNVR4SHlvNHJNVEJZd2hXbWRmM3h1MTJXOURMcDhQVjRqY2s4MDNrRE1VLTg1dlhTZlBVY1VXdw?oc=5",
+      "source": "KB Think",
+      "time": "16:20"
+    },
+    {
+      "title": "2025년 국제 금값 17% 하락…연준(The Fed) 영향인가?",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPZ1JEaE12OTlsSkl1RWI3eVNLdnJCZVFZbmNNRm9vT3lySnFJUmlZci1rWXV2ZGRIU0xGTXFsZXVUTUVvMUw4N21LZXhBU01iSFdyVk5KVHdIckd6QmN4ZDlGam5saEJGSWZFQ280QTlYWnV0Ui1mUU1naERkb0x5cC14NGUwTE8wWUtvcm0wUGg2ZXQ0T3hSNDZndGs0QXRFckRXZXc3RHNTS2tsUm9JVjNMQnpmOG9RRzBucGpuSWI4SG9Qa3hTUzVTbkRlU0MwYzRGODU5NW9oYVE4Q09OdFkxS1loTUhxeGIzLWhHZm5hM0lRN3FlQ0ZqeUVYVnpFcHA1dW52VzZkNHc?oc=5",
+      "source": "IDNFinancials",
+      "time": "16:20"
+    },
+    {
+      "title": "예보 4급 이어 5급 직원도 세종 이전 철회 촉구",
+      "link": "https://www.yna.co.kr/view/AKR20261230143000002",
+      "source": "",
+      "time": "16:19"
     }
   ],
   "note": "AI 작성 시황 · 참고용(투자판단 책임은 본인)"
