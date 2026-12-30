@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 21:13:10",
+  "updated": "2026-12-30 21:18:12",
   "system": {
     "connected": true,
     "trading": true,
@@ -230,7 +230,7 @@
       "table": "minute_ohlcv",
       "label": "분봉원본",
       "tr": "opt10080",
-      "rows": 20480217,
+      "rows": 20520448,
       "codes": 1430,
       "target": 2358,
       "first": "2025-08-01 09:00",
