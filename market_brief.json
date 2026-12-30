@@ -1,8 +1,8 @@
 {
-  "asof": "2026-12-30 14:32",
-  "generated_at": "2026-12-30T14:32:26.333873+09:00",
-  "summary": "뉴욕증시 하락과 국채금리 상승 여파로 코스피는 반도체 약세 속 1.7% 하락했습니다. 반면 바이오와 이차전지 업종은 강세를 보이며 업종별 차별화 장세를 나타냈습니다. 국내 증시는 31일 휴장을 거쳐 내년 1월 4일 오전 10시에 첫 개장합니다.",
-  "summary_long": "뉴욕증시가 국채금리 상승과 기술주 약세 여파로 이틀째 하락세를 보였습니다. 이러한 해외 증시의 조정 흐름은 국내 금융시장에도 영향을 미쳐 반도체 종목이 약세를 보였습니다. 이로 인해 코스피 지수는 1.7% 하락하는 모습을 나타냈습니다. 반면 바이오와 이차전지 업종은 상대적으로 강세를 보이며 업종별 차별화된 등락률을 기록했습니다. 외환시장에서는 달러-엔 환율이 장중 162.91엔을 기록하며 엔화 가치가 5개월 만에 최저 수준으로 떨어졌습니다. 국내 금융당국과 관련 업계에서는 네이버와 두나무의 결합 불허 결정이 내려지며 핀테크 업계의 혁신 위축 우려와 금융권의 공정경쟁 입장이 엇갈렸습니다. 이와 함께 두나무는 미국 알파카와 투자 인프라 협력을 추진하며 토큰증권 시장에서 주목을 받았습니다. 주요 기업 소식으로는 대우건설이 80메가와트급 북천안 데이터센터를 수주하며 공사비 6500억원의 계약을 체결했습니다. 금융권에서는 NH농협손해보험 차기 대표이사에 김철회 부사장이 내정되었습니다. 한편 국내 증시는 31일 휴장을 거쳐 내년 1월 4일 오전 10시에 첫 개장을 앞두고 있습니다.",
+  "asof": "2026-12-30 15:09",
+  "generated_at": "2026-12-30T15:09:50.654275+09:00",
+  "summary": "오늘 국내 금융시장은 반도체 업종을 중심으로 혼조세를 보였습니다. 외국인과 기관의 매매 공방 속에서 지수는 박스권 흐름을 나타냈습니다. 향후 경제 지표 발표를 앞두고 관망세가 짙은 하루였습니다.",
+  "summary_long": "오늘 국내 금융시장은 반도체 업",
   "themes": [
     "금리/연준",
     "반도체",
@@ -11,52 +11,52 @@
   ],
   "highlights": [
     {
-      "title": "[천살의 부동산 칼럼] 기준금리 3.25% 시대와 쌓이는 매물… 2027년 아파트 경매, ‘진짜 기회’가 되는 조건",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NLThOYS11RHFBaElKUXNwUm40dlV3ZnZOQVJ3UUI3aHhOYXdHclpLSWRxSzdsaFZ0YlE2WjBhazZmZDZkNHJoQXEzeFF1dWxvRElNcFdCM0UwV2FpSWZtOHFB?oc=5",
-      "source": "시사매거진",
-      "time": "14:30"
-    },
-    {
-      "title": "[오후시황] 반도체 약세에 코스피 1.7%↓…바이오·2차전지는 '훨훨'",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLM1o1amlySVVvRVVqSEdYeVYwcWFUVkJERnkxQ1ZhbFk4ZG16NjBTd0taRnlXOEM0WmRpOVlOU3hPMEk4SkUwZFRDd3FkQklYZ1VwQXNaQl9UZw?oc=5",
-      "source": "한국경제",
-      "time": "14:27"
-    },
-    {
-      "title": "대구시, 내년도 중소기업·소상공인 금융 지원 확대",
-      "link": "https://www.yna.co.kr/view/AKR20261230114200053",
+      "title": "[인사] ABL생명",
+      "link": "https://www.yna.co.kr/view/AKR20261230125300002",
       "source": "",
-      "time": "14:24"
+      "time": "15:05"
     },
     {
-      "title": "[신년사] \"새만금 초광역특구 지정으로 군산 경제 도약 이끌겠다\"",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WUHpsOERfUDhUMEdZXzIzMmlIMEZrcWhFS1B1SWJweTVnc3kxOExVOTZJT3NIVjNBeFgyamZpTzZiRU9lVmhWc3Y2UWgzbGk1bC1mV2pNbmROcW1iNkJxaXJUVXhHRTRiOVlRakw1OA?oc=5",
-      "source": "투데이 군산",
-      "time": "14:24"
+      "title": "[키워드 시사경제]미소 짓는 '스마일 달러'",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pU3NGazZjM3pRSk9DOUMzNGREaEtrbDFVWVJPcWZ3bUpiUnhxdFhOdlZCQUVYX1kxVFB5UmdiTGxPWDc5VU0tQWhBSE52Nm95Y194aS1ydUxzWFU?oc=5",
+      "source": "생글생글",
+      "time": "15:01"
     },
     {
-      "title": "무전동, 어두운 골목엔 안심등! 이웃 곁엔 안심동행!",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01SHZ5UnZFSThTMzlNLWZZN3JqNm1FZ3EzdzJQWXJHSlBnOEpMdWpESDZlTmpxUGd3OGJ6elJ5SHItVDlyaFJkLTR3TVNwd2NRSms5clhjNzFkVmVab01IUjI5UkoxWkpuOExrdW13?oc=5",
-      "source": "한산신문",
-      "time": "14:22"
-    },
-    {
-      "title": "NH농협손보 차기 대표이사에 김철회 부사장 내정",
-      "link": "https://www.yna.co.kr/view/AKR20261230111700002",
+      "title": "[인사] 동양생명",
+      "link": "https://www.yna.co.kr/view/AKR20261230123100002",
       "source": "",
-      "time": "14:17"
+      "time": "15:00"
     },
     {
-      "title": "두나무, 미국 알파카와 투자 인프라 협력…토큰증권 시장 주목",
-      "link": "https://www.yna.co.kr/view/AKR20261230111500002",
+      "title": "전남광주 기업들, 내년 1월 경기전망 여전히 비관적",
+      "link": "https://www.yna.co.kr/view/AKR20261230122200054",
       "source": "",
-      "time": "14:16"
+      "time": "15:00"
     },
     {
-      "title": "어니스트AI 대출 100건 중 98건이 중금리",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pckREV000WHg0MkNDZW1HQ3NGMnRQTERyUGFRWmtnRkN1NjNPN1k5ZWtNWE5hQ0NXLWNpMjB2cFVIYm5pbDlHNWlQdjdvWmNqOWVOSzV4eFR1dzhrTC1NNXlLT2ZaNHJfcHI5U1NBOA?oc=5",
-      "source": "전남일보|진일보",
-      "time": "14:16"
+      "title": "노무라 \"반도체 호황에도 소비 부진…한은 금리 인상 끝났다\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wWnBnME0tWU9kTWJpSUJpSGVwZHVRbGtLUGhvZG1mYWxVTlJqTW9lTGZqbUZRbXUwUTRoTWhmVDgyT0xhQ0k2Y1E1Z0ZxNnhSczFPd1pGbTAwcUXSAWBBVV95cUxPMjh1cHUwcTFSZ1E3NnI1TGdQZ00xNmFiN1RhUG5FQjJtZTVHTWxJTVlwVzU3ZTBlbVlhMWhIb0YzUzNRZWF4T25naVE2b0cxNE93bkVfVjk2UWxJREFUdmE?oc=5",
+      "source": "연합뉴스",
+      "time": "14:58"
+    },
+    {
+      "title": "IBK기업은행·신보, 2천억원 규모 해외진출 기업 금융지원 협약",
+      "link": "https://www.yna.co.kr/view/AKR20261230122000002",
+      "source": "",
+      "time": "14:57"
+    },
+    {
+      "title": "실적·금리·AI 투자로 읽는 내년 시장",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qZHhGdW1oMlRQNWhBdjF5cGl1d2xFenRYblE4WGl5MTZhRlJOYTFONTgtNk45UEl1Z0J2MGJrNV9vR0dQWXd2MUw2Q0M4bWh6ZlNOWXd2UUI?oc=5",
+      "source": "네이버페이 머니스토리",
+      "time": "14:57"
+    },
+    {
+      "title": "순창군, 스포츠마케팅 빛났다… 51억 원 경제효과 거둬",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xQnhhTS1RMHpMWFpWdjREbk4zQ3U5VHB6OV9ISjRsSVd2V21aSFJfOGhuZzVvNk1tYjJ3d3BfVkI4a1BrTjIzVmZta2dTUGlqU2hna05hR2xvMVFldS0zNVI1ZGpRcWZNZW9henhxMXQ?oc=5",
+      "source": "산경일보",
+      "time": "14:55"
     }
   ],
   "note": "AI 작성 시황 · 참고용(투자판단 책임은 본인)"
