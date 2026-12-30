@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 13:34",
+  "updated": "2026-12-30 13:35",
   "holdings": [
     {
       "code": "000270",
@@ -719,19 +719,6 @@
         "plan": {
           "water": 100200,
           "waterQty": 2
-        }
-      },
-      {
-        "code": "086890",
-        "name": "이수앱지스",
-        "shares": 56,
-        "avgPrice": 3540,
-        "buyLevel": 1,
-        "maxLevel": 10,
-        "plan": {
-          "water": 3185,
-          "waterQty": 62,
-          "fastStop": 3630
         }
       },
       {
