@@ -16,7 +16,7 @@
     "band_low_pct": 33.0,
     "band_high_pct": 67.0,
     "water_atr_mult": 4.0,
-    "water_atr_min": 15.0,
+    "water_atr_min": 10.0,
     "water_atr_max": 30.0,
     "ts_step": 10.0,
     "max_buy_large": 7,
@@ -45,7 +45,7 @@
     "oversold_disp_extra": 0.0,
     "oversold_disp_slope": 3.0
   },
-  "updated": "2026-12-30 23:18:24",
+  "updated": "2026-12-31 01:07:34",
   "accounts": {
     "5101152910": {
       "account": "5101152910",
@@ -94,7 +94,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 23:18:24",
+      "updated": "2026-12-31 01:07:34",
       "dry_run": false,
       "entry_condition": false
     },
@@ -145,7 +145,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 23:18:24",
+      "updated": "2026-12-31 01:07:34",
       "dry_run": false,
       "entry_condition": false
     },
@@ -196,7 +196,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 23:18:24",
+      "updated": "2026-12-31 01:07:34",
       "dry_run": false,
       "entry_condition": false
     },
@@ -247,7 +247,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 23:18:24",
+      "updated": "2026-12-31 01:07:34",
       "dry_run": false,
       "entry_condition": false
     }
