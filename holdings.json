@@ -25,8 +25,8 @@
       "maxLevel": 7,
       "dps": 19500,
       "plan": {
-        "water": 382500,
-        "waterQty": 12,
+        "water": 463000,
+        "waterQty": 10,
         "trailArm": 657000,
         "trailQty": 4
       }
@@ -69,8 +69,8 @@
       "maxLevel": 7,
       "dps": 1300,
       "plan": {
-        "water": 18510,
-        "waterQty": 208,
+        "water": 22300,
+        "waterQty": 173,
         "trailArm": 31750,
         "trailQty": 73
       }
@@ -130,8 +130,8 @@
       "maxLevel": 7,
       "dps": 4000,
       "plan": {
-        "water": 61000,
-        "waterQty": 64,
+        "water": 74100,
+        "waterQty": 52,
         "trailArm": 104700,
         "trailQty": 22
       }
@@ -145,8 +145,8 @@
       "maxLevel": 7,
       "dps": 1660,
       "plan": {
-        "water": 51900,
-        "waterQty": 25,
+        "water": 61900,
+        "waterQty": 21,
         "trailArm": 96500,
         "trailQty": 9
       }
@@ -160,8 +160,8 @@
       "maxLevel": 7,
       "dps": 14010,
       "plan": {
-        "water": 47750,
-        "waterQty": 8
+        "water": 57900,
+        "waterQty": 7
       }
     },
     {
@@ -173,8 +173,8 @@
       "maxLevel": 7,
       "dps": 1048,
       "plan": {
-        "water": 14560,
-        "waterQty": 98,
+        "water": 17680,
+        "waterQty": 81,
         "trailArm": 25000,
         "trailQty": 34
       }
@@ -188,8 +188,8 @@
       "maxLevel": 7,
       "dps": 2800,
       "plan": {
-        "water": 32300,
-        "waterQty": 40,
+        "water": 39250,
+        "waterQty": 32,
         "trailArm": 55500,
         "trailQty": 14
       }
@@ -263,8 +263,8 @@
       "maxLevel": 7,
       "dps": 6000,
       "plan": {
-        "water": 31000,
-        "waterQty": 7
+        "water": 37650,
+        "waterQty": 5
       }
     },
     {
@@ -291,8 +291,8 @@
       "maxLevel": 7,
       "dps": 1320,
       "plan": {
-        "water": 9330,
-        "waterQty": 42,
+        "water": 11320,
+        "waterQty": 35,
         "trailArm": 14670,
         "trailQty": 14
       }
@@ -306,8 +306,8 @@
       "maxLevel": 7,
       "dps": 3000,
       "plan": {
-        "water": 57800,
-        "waterQty": 28,
+        "water": 62700,
+        "waterQty": 26,
         "trailArm": 99300,
         "trailQty": 10
       }
@@ -351,8 +351,8 @@
       "maxLevel": 7,
       "dps": 150,
       "plan": {
-        "water": 1613,
-        "waterQty": 285,
+        "water": 1958,
+        "waterQty": 235,
         "trailArm": 2995,
         "trailQty": 100
       }
@@ -411,11 +411,7 @@
         "avgPrice": 570000,
         "buyLevel": 1,
         "maxLevel": 10,
-        "dps": 19500,
-        "plan": {
-          "water": 399000,
-          "waterQty": 1
-        }
+        "dps": 19500
       },
       {
         "code": "001720",
@@ -426,7 +422,7 @@
         "maxLevel": 10,
         "dps": 5000,
         "plan": {
-          "water": 96900,
+          "water": 112000,
           "waterQty": 1
         }
       },
@@ -454,8 +450,8 @@
         "maxLevel": 10,
         "dps": 570,
         "plan": {
-          "water": 8580,
-          "waterQty": 22
+          "water": 10420,
+          "waterQty": 18
         }
       },
       {
@@ -467,7 +463,7 @@
         "maxLevel": 10,
         "dps": 7600,
         "plan": {
-          "water": 117800,
+          "water": 140600,
           "waterQty": 1
         }
       },
@@ -480,8 +476,8 @@
         "maxLevel": 10,
         "dps": 1300,
         "plan": {
-          "water": 17920,
-          "waterQty": 10
+          "water": 21550,
+          "waterQty": 8
         }
       },
       {
@@ -493,7 +489,7 @@
         "maxLevel": 10,
         "dps": 1000,
         "plan": {
-          "water": 34750,
+          "water": 39450,
           "waterQty": 5
         }
       },
@@ -505,8 +501,8 @@
         "buyLevel": 1,
         "maxLevel": 10,
         "plan": {
-          "water": 7990,
-          "waterQty": 24,
+          "water": 8530,
+          "waterQty": 22,
           "fastArm": 12000
         }
       },
@@ -519,7 +515,7 @@
         "maxLevel": 10,
         "dps": 4000,
         "plan": {
-          "water": 56700,
+          "water": 68800,
           "waterQty": 2
         }
       },
@@ -532,7 +528,7 @@
         "maxLevel": 10,
         "dps": 1660,
         "plan": {
-          "water": 52500,
+          "water": 62700,
           "waterQty": 2
         }
       },
@@ -545,7 +541,7 @@
         "maxLevel": 10,
         "dps": 14010,
         "plan": {
-          "water": 50100,
+          "water": 60900,
           "waterQty": 2
         }
       },
@@ -558,8 +554,8 @@
         "maxLevel": 10,
         "dps": 1048,
         "plan": {
-          "water": 13250,
-          "waterQty": 14
+          "water": 16090,
+          "waterQty": 11
         }
       },
       {
@@ -571,8 +567,8 @@
         "maxLevel": 10,
         "dps": 2800,
         "plan": {
-          "water": 29400,
-          "waterQty": 5
+          "water": 35700,
+          "waterQty": 4
         }
       },
       {
@@ -584,8 +580,8 @@
         "maxLevel": 10,
         "dps": 1230,
         "plan": {
-          "water": 13440,
-          "waterQty": 14
+          "water": 16320,
+          "waterQty": 11
         }
       },
       {
@@ -597,8 +593,8 @@
         "maxLevel": 10,
         "dps": 2400,
         "plan": {
-          "water": 31600,
-          "waterQty": 5
+          "water": 38400,
+          "waterQty": 4
         }
       },
       {
@@ -638,8 +634,8 @@
         "maxLevel": 10,
         "dps": 950,
         "plan": {
-          "water": 9630,
-          "waterQty": 20
+          "water": 11700,
+          "waterQty": 16
         }
       },
       {
@@ -651,7 +647,7 @@
         "maxLevel": 10,
         "dps": 11500,
         "plan": {
-          "water": 172200,
+          "water": 193400,
           "waterQty": 1
         }
       },
@@ -677,7 +673,7 @@
         "maxLevel": 10,
         "dps": 2590,
         "plan": {
-          "water": 58300,
+          "water": 70800,
           "waterQty": 2
         }
       },
@@ -690,7 +686,7 @@
         "maxLevel": 10,
         "dps": 3000,
         "plan": {
-          "water": 51800,
+          "water": 56100,
           "waterQty": 7,
           "trailArm": 88900,
           "trailQty": 4
@@ -705,8 +701,8 @@
         "maxLevel": 10,
         "dps": 100,
         "plan": {
-          "water": 34400,
-          "waterQty": 5,
+          "water": 41750,
+          "waterQty": 4,
           "fastArm": 51700
         }
       },
@@ -719,7 +715,7 @@
         "maxLevel": 10,
         "dps": 4105,
         "plan": {
-          "water": 77900,
+          "water": 94600,
           "waterQty": 2
         }
       },
@@ -732,8 +728,8 @@
         "maxLevel": 10,
         "dps": 735,
         "plan": {
-          "water": 9270,
-          "waterQty": 21
+          "water": 11250,
+          "waterQty": 17
         }
       },
       {
@@ -745,8 +741,8 @@
         "maxLevel": 10,
         "dps": 700,
         "plan": {
-          "water": 11110,
-          "waterQty": 17
+          "water": 13490,
+          "waterQty": 14
         }
       },
       {
@@ -772,8 +768,8 @@
         "maxLevel": 10,
         "dps": 1140,
         "plan": {
-          "water": 15730,
-          "waterQty": 24,
+          "water": 18720,
+          "waterQty": 20,
           "trailArm": 27000,
           "trailQty": 8
         }
@@ -787,8 +783,8 @@
         "maxLevel": 10,
         "dps": 1000,
         "plan": {
-          "water": 10910,
-          "waterQty": 17
+          "water": 13250,
+          "waterQty": 14
         }
       },
       {
@@ -800,8 +796,8 @@
         "maxLevel": 10,
         "dps": 1360,
         "plan": {
-          "water": 20850,
-          "waterQty": 17,
+          "water": 25350,
+          "waterQty": 14,
           "trailArm": 35800,
           "trailQty": 5
         }
