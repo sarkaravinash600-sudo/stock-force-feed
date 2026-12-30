@@ -34,7 +34,7 @@
     "fast_ts_giveback": 50.0,
     "max_level_stop_pct": 0.0,
     "fast_ts_on_cond": 1,
-    "fast_ts_on_other": 0,
+    "fast_ts_on_other": 1,
     "fast_ts_on_exit": 1,
     "trail_floor_pct": 15.0,
     "trail_floor_ratio": 75.0,
@@ -48,7 +48,7 @@
     "oversold_disp_extra": 0.0,
     "oversold_disp_slope": 3.0
   },
-  "updated": "2026-12-30 18:48:30",
+  "updated": "2026-12-30 21:25:10",
   "accounts": {
     "5101152910": {
       "account": "5101152910",
@@ -100,7 +100,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 18:48:30",
+      "updated": "2026-12-30 21:25:10",
       "dry_run": false,
       "entry_condition": false
     },
@@ -154,7 +154,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 18:48:30",
+      "updated": "2026-12-30 21:25:10",
       "dry_run": false,
       "entry_condition": false
     },
@@ -208,7 +208,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 18:48:30",
+      "updated": "2026-12-30 21:25:10",
       "dry_run": false,
       "entry_condition": false
     },
@@ -262,7 +262,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 18:48:30",
+      "updated": "2026-12-30 21:25:10",
       "dry_run": false,
       "entry_condition": false
     }
