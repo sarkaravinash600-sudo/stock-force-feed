@@ -45,14 +45,14 @@
     "oversold_disp_extra": 0.0,
     "oversold_disp_slope": 3.0
   },
-  "updated": "2026-12-31 01:08:35",
+  "updated": "2026-12-31 01:09:04",
   "accounts": {
     "5101152910": {
       "account": "5101152910",
       "auto_trade_enabled": true,
       "emergency_stop": false,
       "setup": {
-        "buy_profit_rate": -15.0,
+        "buy_profit_rate": -20.0,
         "ts_profit": 20.0,
         "stop_rate": 20.0,
         "buy_amount": 200000,
@@ -94,7 +94,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-31 01:08:35",
+      "updated": "2026-12-31 01:09:04",
       "dry_run": false,
       "entry_condition": false
     },
@@ -145,7 +145,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-31 01:08:35",
+      "updated": "2026-12-31 01:09:04",
       "dry_run": false,
       "entry_condition": false
     },
@@ -196,7 +196,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-31 01:08:35",
+      "updated": "2026-12-31 01:09:04",
       "dry_run": false,
       "entry_condition": false
     },
@@ -247,7 +247,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-31 01:08:35",
+      "updated": "2026-12-31 01:09:04",
       "dry_run": false,
       "entry_condition": false
     }
