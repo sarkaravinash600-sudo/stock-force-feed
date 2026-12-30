@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-30 18:16",
   "todayRealized": 11110,
-  "weekRealized": null,
+  "weekRealized": 11110,
   "realizedSeries": [
     {
       "d": "2008-12-23",
@@ -1646,9 +1646,9 @@
   "profitRate": -10.73,
   "deposit": 903697,
   "balanceAsset": 57423122,
-  "monthRealized": null,
-  "yearRealized": null,
-  "cumRealized": null,
+  "monthRealized": 161704,
+  "yearRealized": 3877110,
+  "cumRealized": 8091791,
   "yearDividend": 304448,
   "dividendYear": 2026,
   "primary_account": "3699285811",
