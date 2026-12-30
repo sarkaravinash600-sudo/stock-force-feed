@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 21:28:12",
+  "updated": "2026-12-30 21:33:10",
   "system": {
     "connected": true,
     "trading": true,
@@ -230,7 +230,7 @@
       "table": "minute_ohlcv",
       "label": "분봉원본",
       "tr": "opt10080",
-      "rows": 20569554,
+      "rows": 20570012,
       "codes": 1431,
       "target": 2358,
       "first": "2025-08-01 09:00",
@@ -238,7 +238,7 @@
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "최신 12-30 · 20,569,554행",
+      "fmt": "최신 12-30 · 20,570,012행",
       "schedule": "저녁 자동(이어받기·주1회)+원격"
     },
     {
