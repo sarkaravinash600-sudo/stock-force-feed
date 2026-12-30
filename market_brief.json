@@ -1,62 +1,62 @@
 {
-  "asof": "2026-12-31 08:00",
-  "generated_at": "2026-12-31T08:00:22.488646+09:00",
-  "summary": "미국 뉴욕증시는 연방준비제도의 추가 금리 인상 우려와 매파적 기조 영향으로 3거래일 연속 하락세를 기록했습니다. 이에 따라 다우지수와 나스닥 등 주요 기술주가 약세를 보였고, 안전자산 선호 심리가 확산되면서 달러화가 강세를 나타냈습니다. 국내 외환시장에서도 원·달러 환율이 상승하며 위험회피 분위기가 반영되었습니다.",
-  "summary_long": "미국 뉴욕증시는 연방준비제도의 추가 금리 인상 우려와 매파적 기조가 부각되면서 3거래일 연속 하락세를 나타냈습니다. 12월 FOMC 의사록에서 추가 금리 인상 필요성이 제기되고 일부 위원들 사이에서 빅스텝 가능성까지 거론되면서 투자 심리가 위축되었습니다. 이로 인해 다우존스30산업평균지수는 1% 가까이 하락하며 5만선 아래로 밀려났고, 나스닥지수를 비롯한 주요 기술주와 반도체 관련 종목들도 일제히 약세를 보였습니다. 글로벌 증시의 긴축 경계감 속에서 달러화는 강세를 보였고, 달러인덱스가 한때 107을 돌파하는 등 안전자산 선호 심리가 확산되었습니다. 국내 외환시장에서도 원·달러 환율이 1330원 중반대에서 거래되며 위험회피 분위기가 반영되었습니다. 국내 증시와 관련해서는 증권가에서 코스피 전망과 함께 외국인 수급 복귀 여부가 주요 변수로 제시되었으며, 부동산 시장에서는 강남권 재건축 단지의 재건축초과이익환수제 부담금 부과 소식이 전해지는 등 실물 경제와 자본시장의 지표들이 엇갈린 흐름을 보였습니다.",
+  "asof": "2026-12-31 08:57",
+  "generated_at": "2026-12-31T08:57:56.018958+09:00",
+  "summary": "미 연준의 추가 금리 인상 예고와 인공지능 투자 우려로 뉴욕증시가 하락했습니다. 원달러 환율은 1330원대에서 공방을 벌였으며, 가상자산 시장에서 비트코인은 5만 달러를 돌파했습니다. 한편 올해 소비자물가는 2.7% 상승하며 인플레이션 압력이 지속되었습니다.",
+  "summary_long": "미국 연방준비제도의 추가 금리 인상 예고와 인공지능 관련 투자 우려가 겹치면서 뉴욕증시가 3거래일 연속 하락세를 보였습니다. 뉴욕증시 하락과 함께 미국 연준의 빅스텝 논의 소식이 전해지면서 글로벌 금융시장의 경계감이 고조되었습니다. 국내 외환시장에서 원달러 환율은 강달러 압력과 배당금 역송금 변수가 겹치면서 1330원대에서 공방을 벌였습니다. 이러한 거시경제적 불확실성 속에서도 가상자산 시장에서는 미 연준의 금리 인상 우려에도 불구하고 비트코인이 5만 달러를 돌파하며 숏 포지션 청산 물량이 집중되는 흐름을 나타냈습니다. 국내 증시를 둘러싼 투자자 설문 조사에서는 응답자의 75%가 코스피 강세를 전망했으며 60%가 내년 증시 주도주로 반도체를 꼽았습니다. 새해 초반 국내 증시는 삼성전자 실적 발표와 미국 소비자가전쇼를 앞두고 있으며 반도체 실적과 미중 갈등이 첫 시험대가 될 것으로 전망되고 있습니다. 올해 국내 증시에서는 인공지능 인프라와 보안 관련 종목들이 강세를 보인 반면 바이오와 콘텐츠 업종은 부진한 모습을 보였습니다. 또한 수출용 바이오 의약품에 대한 등록만으로 생산이 가능해지는 위탁개발생산 규제지원법이 시행에 들어갔습니다. 한편 올해 소비자물가는 2.7% 오르며 3년 만에 최고치를 기록했고 12월 물가 역시 3% 턱밑까지 오르는 등 인플레이션 압력이 지속되었습니다. 정부와 지자체 차원에서는 무장애 관광 표준조례안이 처음 마련되었고 당진사랑상품권 할인율이 상향 조정되는 등의 민생 경제 대책도 함께 추진되었습니다.",
   "themes": [
     "금리/연준",
     "반도체",
     "환율",
-    "중국/수출"
+    "유가/원자재"
   ],
   "highlights": [
     {
-      "title": "[이슈 콕] 북한의 2027년 청사진",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5id0pyZXAyYzFuXzlBeHA2MjNHbG5ZanotVnZ5LW44SzFCYXdkRnAxdDdXRWZGTTQtNlJMUXJ3Z1NRcEIxTnVGakZMdFJMS1hTZWUyZlJhZExIWFJvcWpOUHZTTGdleW9Qdm9v?oc=5",
-      "source": "SPN 서울평양뉴스",
-      "time": "07:52"
+      "title": "30년물 금리 연속 상승 ... 45년만에 신기록 왜",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZbTRMemJHNmt3OTROdHY5N2Z4cHRPcXlIYmxrYk9MalJrTHFPRDBWUEhrQVp5NGh3YUhhRldpOHduRE12akxVU0E0czJXRFQ5Y1E?oc=5",
+      "source": "매일경제",
+      "time": "08:55"
     },
     {
-      "title": "베트남 경제 모닝 브리핑 | 2026년 12월 31일",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QQXZPQ2dOaXJULXZSdFljQUp6blBOY3pEWUlTeklfcng4akI5YXhnRUxaUkFTQmpnNVNMSTFQZENLdWx2eDQ4RWdNa2J2enRLWmFfbWhhNzZMdXZyeWJ3cjRYTHJBZEVXRVlVUFc1cnQ?oc=5",
-      "source": "굿모닝베트남미디어",
-      "time": "07:45"
-    },
-    {
-      "title": "[글로벌 마켓시황] 미 증시 사흘 연속 하락…금리 인상 우려에 기술주 '휘청'",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RTkZtY2luc24taml4dWdhYzdxM3labElwbFVVVUFsRl9FUmZOaUVpamlGS3Zka3hzNUlOSzRQV25waTItZnVhbTNQSFdmMklRRGtPaEVuVWJaQmFPTmd0QnNpdkZQSm91OFHSAWZBVV95cUxOemhxSDZ5MEdqZ3N3UVJEVGp4VmY3ZUxnTlp5NUZXQ2NqUHRIWVBGRkFIVThHZG5PMlRnSFhaUjhwbnd5SmtlRXU4blZSc2hyWVR4X0Y5UUtxeE5tR1dZdVVidEtSbFE?oc=5",
-      "source": "SBS 뉴스",
-      "time": "07:42"
-    },
-    {
-      "title": "펀드스트랫 톰 리 \"연준, 내년 예상보다 덜 매파적…S&amp;P500 20% 상승 여력\"",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UQ3VqVlUtNlRlMktMbF9kdEtZVWlKbWE3cXRNRDNTcXktNDhyRk1DN29aTTdrbDB1U1VZNDN5eGFWZGJ2SHJOdUNFOVJ2djgzbUtxcC1iblh0WE5GUC14Z1pmT3U3TjJQWkJNWHUxa1dHZw?oc=5",
-      "source": "KB Think",
-      "time": "07:41"
-    },
-    {
-      "title": "연준 “2027년 금리 추가 인상 필요”",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxX2NWdkxNLXpuazFDVk1Sa3pwb3czSmkwT2hLbHhPYlE4djFpRGVxenRjNlpnVEZEMTlsVllSWUZUbjNpb2FQNGFGOEhydUhLQmZLZi0tamtkdw?oc=5",
-      "source": "경북매일",
-      "time": "07:41"
-    },
-    {
-      "title": "한은·예보 등 6개 기관 노조, 오늘 지방이전 반대 집회",
-      "link": "https://www.yna.co.kr/view/AKR20261231017200002",
+      "title": "문체부, '무장애 관광 표준조례안' 첫 마련…지자체 책무 명시",
+      "link": "https://www.yna.co.kr/view/AKR20261231028200030",
       "source": "",
-      "time": "07:39"
+      "time": "08:51"
     },
     {
-      "title": "2027년 코스피 전망 4300~9000…AI 이익·금리가 가른다",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJcXRfdTBGdnhySFdUNXM2MU9KOFRVQWRMVUVZNV9qOXl0Vk54S1Q2QzExMG9jcmxqSmtGV2tuQklDakV2MFNudXJYSUJxekRXbTdtTDBtWk9qdw?oc=5",
-      "source": "경북매일",
-      "time": "07:39"
+      "title": "비트코인, 美 금리 인상 우려에도 5만달러 돌파…숏 포지션 줄청산",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iT1NKdUkzY3UtOXdrWkgtMWhyQ0NlZHE1ckp6dVlZT1Y1RUs4NVlPZDUzN01TMzZZUmZfWmdIU0JIZW51dVNweGZUODhUNGlT?oc=5",
+      "source": "블루밍비트",
+      "time": "08:51"
     },
     {
-      "title": "뉴욕증시, 매파적 연준·AI 투자 우려에 사흘째 하락...다우 5만선 붕괴",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtNXBNOXVyZUZhUFdQY05jMVJyOUxMV29hLTFlU1BQZFNZQWU0elkxZEJJbUUyMUpuNUp4SDRQbmpJbXFkMVZDcjFrdnV6bWRoczBmXzdHWnVtV01OWlRZMVptQnAtVFE?oc=5",
-      "source": "M이코노미뉴스",
-      "time": "07:37"
+      "title": "뉴욕증시 3거래일 연속 하락…다우 5만선 하회",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZM1FxX254X3pXUUROcGhHaTNYa3lhWms3Vl9KRnNNRmJ0cng5Z0JBbXl0RU1ZODZHRkNhODdwalpyQnk2XzluUnJGc3BvamJrRWJsVk5WelZoMXFuZnk2V1JMc18?oc=5",
+      "source": "서울경제TV",
+      "time": "08:51"
+    },
+    {
+      "title": "원·달러 환율, 1330원대 공방 예상…美 추가 긴축·배당금 역송금 변수",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43aHVyQ1MyVUJxeGdlTnhVLThzcURaWk9YUlJUWGFId3gzUUMwa0lXbkRwUmlmNkFjcG85SGJQTV9wdEZRRmphRzlabF9wX3owWUNQYmZ2Q2NyXy1SUFYySnUtNWU1cExDYUpPeXloNzJndU1n?oc=5",
+      "source": "조세일보",
+      "time": "08:50"
+    },
+    {
+      "title": "투자자 60% \"내년 증시 주도주는 반도체\"…75% 코스피 강세 전망",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nY2FlX2hRTGJYM1ZfbTcyendJRkFudW1Qdkw2V0h5bk5uZjhILUVxSndUaGpOUHRQUUF6dFBPbmhGWGdxem5iVmNocV9HbFNRQVdzYnBjVWtJUHlr?oc=5",
+      "source": "뉴스핌",
+      "time": "08:49"
+    },
+    {
+      "title": "\"금리 인하 기대만으로도 증시 반등...에너지·바이오 주목\"",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VVnIweXpqZVZQbzZ1VEJYck4zUmJLRFR1RGZfSzRwOTdpT0JJblYyUm05UkQzZUpFeHNYTmNlQ2o0dDJtckNpemFEbENMVG5VRnpidzBjQ1hEa1d6SVE?oc=5",
+      "source": "뉴스투데이",
+      "time": "08:49"
+    },
+    {
+      "title": "2026 증시｜반도체 끌고 외인 던져…코스피 G20 2년째 1위",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtZFV0am53WUdSVFgwaF9jRU1LVGlRR0dBSjdnbVhWYWt2RkY0bWtzZ2hyYWdKUkNQdHBGU1loc0MxaWtMM3dBX192SDVxTHllYWl0Vy0xZ2lPRXdWMFZyN3l2Vm1lbGo4VWc?oc=5",
+      "source": "OBC 뉴스",
+      "time": "08:48"
     }
   ],
   "note": "AI 작성 시황 · 참고용(투자판단 책임은 본인)"
