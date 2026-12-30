@@ -48,7 +48,7 @@
     "oversold_disp_extra": 0.0,
     "oversold_disp_slope": 3.0
   },
-  "updated": "2026-12-30 16:30:07",
+  "updated": "2026-12-30 17:26:58",
   "accounts": {
     "5101152910": {
       "account": "5101152910",
@@ -59,12 +59,12 @@
         "ts_profit": 20.0,
         "stop_rate": 20.0,
         "buy_amount": 200000,
-        "buy_amount_large": 0,
-        "buy_amount_mid": 0,
-        "buy_amount_small": 0,
-        "ts_profit_low": 0.0,
-        "ts_profit_mid": 0.0,
-        "ts_profit_high": 0.0,
+        "buy_amount_large": 300000,
+        "buy_amount_mid": 200000,
+        "buy_amount_small": 100000,
+        "ts_profit_low": 30.0,
+        "ts_profit_mid": 20.0,
+        "ts_profit_high": 10.0,
         "band_low_pct": 33.0,
         "band_high_pct": 67.0,
         "water_atr_mult": 4.0,
@@ -84,7 +84,7 @@
         "fast_ts_enabled": 1,
         "fast_ts_profit": 5.0,
         "fast_ts_giveback": 50.0,
-        "max_level_stop_pct": 20.0,
+        "max_level_stop_pct": 0.0,
         "fast_ts_on_cond": 1,
         "fast_ts_on_other": 1,
         "fast_ts_on_exit": 1,
@@ -100,7 +100,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 16:30:07",
+      "updated": "2026-12-30 17:26:58",
       "dry_run": false,
       "entry_condition": false
     },
@@ -154,7 +154,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 16:30:07",
+      "updated": "2026-12-30 17:26:58",
       "dry_run": false,
       "entry_condition": false
     },
@@ -208,7 +208,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 16:30:07",
+      "updated": "2026-12-30 17:26:58",
       "dry_run": false,
       "entry_condition": false
     },
@@ -262,7 +262,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 16:30:07",
+      "updated": "2026-12-30 17:26:58",
       "dry_run": false,
       "entry_condition": false
     }
