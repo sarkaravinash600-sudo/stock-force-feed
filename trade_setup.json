@@ -15,7 +15,7 @@
     "ts_profit_high": 10.0,
     "band_low_pct": 33.0,
     "band_high_pct": 67.0,
-    "water_atr_mult": 0.0,
+    "water_atr_mult": 4.0,
     "water_atr_min": 15.0,
     "water_atr_max": 30.0,
     "ts_step": 10.0,
@@ -48,7 +48,7 @@
     "oversold_disp_extra": 0.0,
     "oversold_disp_slope": 3.0
   },
-  "updated": "2026-12-30 15:54:51",
+  "updated": "2026-12-30 15:55:43",
   "accounts": {
     "5101152910": {
       "account": "5101152910",
@@ -67,7 +67,7 @@
         "ts_profit_high": 0.0,
         "band_low_pct": 33.0,
         "band_high_pct": 67.0,
-        "water_atr_mult": 0.0,
+        "water_atr_mult": 4.0,
         "water_atr_min": 15.0,
         "water_atr_max": 30.0,
         "ts_step": 10.0,
@@ -100,7 +100,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 15:54:51",
+      "updated": "2026-12-30 15:55:43",
       "dry_run": false,
       "entry_condition": false
     },
@@ -121,7 +121,7 @@
         "ts_profit_high": 0.0,
         "band_low_pct": 33.0,
         "band_high_pct": 67.0,
-        "water_atr_mult": 0.0,
+        "water_atr_mult": 4.0,
         "water_atr_min": 15.0,
         "water_atr_max": 30.0,
         "ts_step": 10.0,
@@ -154,7 +154,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 15:54:51",
+      "updated": "2026-12-30 15:55:43",
       "dry_run": false,
       "entry_condition": false
     },
@@ -175,7 +175,7 @@
         "ts_profit_high": 0.0,
         "band_low_pct": 33.0,
         "band_high_pct": 67.0,
-        "water_atr_mult": 0.0,
+        "water_atr_mult": 4.0,
         "water_atr_min": 15.0,
         "water_atr_max": 30.0,
         "ts_step": 10.0,
@@ -208,7 +208,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 15:54:51",
+      "updated": "2026-12-30 15:55:43",
       "dry_run": false,
       "entry_condition": false
     },
@@ -229,7 +229,7 @@
         "ts_profit_high": 0.0,
         "band_low_pct": 33.0,
         "band_high_pct": 67.0,
-        "water_atr_mult": 0.0,
+        "water_atr_mult": 4.0,
         "water_atr_min": 15.0,
         "water_atr_max": 30.0,
         "ts_step": 10.0,
@@ -262,7 +262,7 @@
         "oversold_disp_extra": 0.0,
         "oversold_disp_slope": 3.0
       },
-      "updated": "2026-12-30 15:54:51",
+      "updated": "2026-12-30 15:55:43",
       "dry_run": false,
       "entry_condition": false
     }
