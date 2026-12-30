@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 11:26",
+  "updated": "2026-12-30 11:41",
   "holdings": [
     {
       "code": "000270",
@@ -480,6 +480,19 @@
         "plan": {
           "water": 23000,
           "waterQty": 7
+        }
+      },
+      {
+        "code": "007340",
+        "name": "DN오토모티브",
+        "shares": 4,
+        "avgPrice": 49650,
+        "buyLevel": 1,
+        "maxLevel": 10,
+        "dps": 1000,
+        "plan": {
+          "water": 44650,
+          "waterQty": 4
         }
       },
       {
