@@ -2081,7 +2081,7 @@
     },
     "5931460210": {
       "updated": "2026-12-30 18:50",
-      "todayRealized": null,
+      "todayRealized": 0,
       "weekRealized": null,
       "realizedSeries": [
         {
@@ -2481,7 +2481,7 @@
       "balanceAsset": 477,
       "monthRealized": null,
       "yearRealized": null,
-      "cumRealized": null,
+      "cumRealized": 5171549,
       "yearDividend": 0,
       "dividendYear": 2026
     },
