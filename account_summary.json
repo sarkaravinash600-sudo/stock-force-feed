@@ -1655,7 +1655,7 @@
   "accounts": {
     "5101152910": {
       "updated": "2026-12-31 00:04",
-      "todayRealized": 23895,
+      "todayRealized": 0,
       "weekRealized": 13604,
       "realizedSeries": [
         {
