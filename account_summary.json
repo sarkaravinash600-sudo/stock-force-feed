@@ -1672,7 +1672,7 @@
     },
     "5931460210": {
       "updated": "2026-12-30 11:14",
-      "todayRealized": null,
+      "todayRealized": 0,
       "weekRealized": null,
       "realizedSeries": [],
       "totalBuying": 0,
