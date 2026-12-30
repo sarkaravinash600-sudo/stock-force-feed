@@ -1,6 +1,6 @@
 {
- "ts": 1798660358,
- "ts_str": "2026-12-31 04:52:38",
+ "ts": 1798660660,
+ "ts_str": "2026-12-31 04:57:40",
  "kiwoom_alive": false,
  "kiwoom_connected": true,
  "trading": true,
@@ -16,15 +16,15 @@
  "programs": {
   "main": {
    "alive": false,
-   "age": 3184
+   "age": 3486
   },
   "strategy": {
    "alive": true,
-   "age": 6
+   "age": 8
   },
   "analyzer": {
    "alive": true,
-   "age": 10
+   "age": 12
   },
   "watchdog": {
    "alive": true,
