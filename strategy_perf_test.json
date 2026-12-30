@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 18:48",
+  "updated": "2026-12-30 21:25",
   "v": 1,
   "strategies": {
     "bbdisp": {
@@ -1225,7 +1225,7 @@
       },
       "until": "2026-12-30",
       "stale": false,
-      "computing": false,
+      "computing": true,
       "cond_test": {
         "editable": true,
         "scope": "test",
@@ -4698,7 +4698,7 @@
       },
       "until": "2026-12-30",
       "stale": false,
-      "computing": false,
+      "computing": true,
       "cond_test": {
         "editable": true,
         "scope": "test",
@@ -6473,8 +6473,8 @@
         "cap_positions": 66
       },
       "until": "2026-12-30",
-      "stale": false,
-      "computing": false,
+      "stale": true,
+      "computing": true,
       "cond_test": {
         "editable": true,
         "scope": "test",
@@ -7110,7 +7110,7 @@
       },
       "until": "2026-12-30",
       "stale": false,
-      "computing": false,
+      "computing": true,
       "cond_test": {
         "editable": true,
         "scope": "test",
@@ -7443,7 +7443,7 @@
       },
       "until": "2026-12-30",
       "stale": false,
-      "computing": false,
+      "computing": true,
       "cond_test": {
         "editable": true,
         "scope": "test",
