@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 15:09",
+  "updated": "2026-12-30 15:21",
   "holdings": [
     {
       "code": "000270",
@@ -99,10 +99,10 @@
       "maxLevel": 7,
       "dps": 280,
       "plan": {
-        "trailArm": 6450,
+        "trailArm": 6990,
         "trailQty": 74,
         "trailExitFlag": 1,
-        "fastStop": 5560
+        "fastStop": 5550
       }
     },
     {
@@ -116,7 +116,7 @@
       "plan": {
         "water": 23100,
         "waterQty": 96,
-        "trailArm": 32700,
+        "trailArm": 35400,
         "trailQty": 41,
         "fastArm": 28600
       }
@@ -147,7 +147,7 @@
       "plan": {
         "water": 63000,
         "waterQty": 21,
-        "trailArm": 89100,
+        "trailArm": 96500,
         "trailQty": 9
       }
     },
@@ -205,7 +205,7 @@
       "plan": {
         "water": 156500,
         "waterQty": 4,
-        "trailArm": 221500,
+        "trailArm": 203000,
         "trailQty": 2
       }
     },
@@ -218,7 +218,7 @@
       "maxLevel": 7,
       "dps": 8009,
       "plan": {
-        "trailArm": 125500,
+        "trailArm": 115000,
         "trailQty": 6,
         "trailExitFlag": 1,
         "fastArm": 109800
@@ -233,7 +233,7 @@
       "maxLevel": 7,
       "dps": 75,
       "plan": {
-        "trailArm": 43200,
+        "trailArm": 46800,
         "trailQty": 6,
         "trailExitFlag": 1,
         "fastArm": 37800
@@ -248,7 +248,7 @@
       "maxLevel": 7,
       "dps": 600,
       "plan": {
-        "trailArm": 97400,
+        "trailArm": 105600,
         "trailQty": 8,
         "trailExitFlag": 1,
         "fastArm": 85300
@@ -293,7 +293,7 @@
       "plan": {
         "water": 11320,
         "waterQty": 35,
-        "trailArm": 16000,
+        "trailArm": 14670,
         "trailQty": 14
       }
     },
@@ -321,7 +321,7 @@
       "maxLevel": 7,
       "dps": 850,
       "plan": {
-        "trailArm": 17180,
+        "trailArm": 18620,
         "trailQty": 17,
         "trailExitFlag": 1,
         "fastArm": 15040
@@ -338,7 +338,7 @@
       "plan": {
         "water": 126700,
         "waterQty": 4,
-        "trailArm": 178900,
+        "trailArm": 164000,
         "trailQty": 1
       }
     },
@@ -353,7 +353,7 @@
       "plan": {
         "water": 1958,
         "waterQty": 235,
-        "trailArm": 2765,
+        "trailArm": 2995,
         "trailQty": 100
       }
     },
@@ -366,7 +366,7 @@
       "maxLevel": 7,
       "dps": 1000,
       "plan": {
-        "trailArm": 31900,
+        "trailArm": 34550,
         "trailQty": 15,
         "trailExitFlag": 1,
         "fastArm": 27900
