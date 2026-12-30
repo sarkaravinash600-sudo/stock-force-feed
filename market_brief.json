@@ -1,62 +1,62 @@
 {
-  "asof": "2026-12-30 18:48",
-  "generated_at": "2026-12-30T18:48:57.852241+09:00",
-  "summary": "국내 금융시장이 차익실현 매물로 하락하며 올해 마지막 거래일을 마감했습니다. 연간 기준 코스피는 G20 국가 중 가장 높은 상승률을 기록했습니다. 채권시장에서는 내년 금리 하락기를 대비해 장기채를 확대하는 움직임이 나타났습니다.",
-  "summary_long": "국내 금융시장이 올해 마지막 거래일을 하락세로 마감했습니다. 코스피는 차익실현 매물이 출회되면서 1.16% 내려앉아 거래를 마쳤습니다. 연간 기준으로 코스피는 22.9%의 상승률을 기록하며 주요 20개국, G20 국가 가운데 가장 높은 수준의 상승폭을 보였으나, 연말 한산한 분위기 속에서 단기 구간 오퍼 우위와 함께 채권금리 하락 흐름이 나타났습니다. 아울러 환율과 글로벌 증시 변동성 속에서 투자자들의 자금 이동이 활발하게 이어졌습니다. 채권시장에서는 내년 금리 하락기 진입에 베팅하며 장기채를 확대하는 움직임이 관측되었고, 은행권에서는 새해를 앞두고 중도상환수수료를 다시 내려 조기상환 부담을 완화하기로 했습니다. 상장지수펀드, ETF 시장은 순자산 413조 원을 기록하며 하루 거래대금이 코스피의 72% 수준에 달하는 등 자금 유입이 지속되었습니다. 반면 일부 시중은행 지점에서의 비정상 이체 발생 소식과 함께 지역 경제의 성장률 부진 및 초광역 연대 지역금융 포럼에서의 규모의 경제 확보 필요성이 제기되는 등 산업과 금융 전반의 과제도 함께 조명되었습니다. 외환시장과 원자재 시장에서는 원유가 올해 수익률 1위를 기록한 가운데, 외국인 투자자의 자금 동향과 함께 주요 경제 주체들의 연말 포트폴리오 재편이 마무리되었습니다.",
+  "asof": "2026-12-30 20:00",
+  "generated_at": "2026-12-30T20:00:30.135639+09:00",
+  "summary": "올해 마지막 거래일 국내 금융시장에서 코스피는 1.16% 하락하며 5177선으로 한 해를 마감했습니다. 다만 연간 기준으로는 22.9%의 상승률을 기록했습니다.",
+  "summary_long": "올해 마지막 거래일을 맞이한 국내 금융시장은 코스피가 하락세를 보이며 한 해를 마무리했습니다. 연합뉴스TV 등 주요 경제매체에 따르면 코스피는 올해 마지막 거래일 1.16% 하락하며 5,177선으로 거래를 마쳤습니다. 다만 연간 기준으로는 22.9%의 상승률",
   "themes": [
     "금리/연준",
     "반도체",
     "환율",
-    "유가/원자재"
+    "중국/수출"
   ],
   "highlights": [
     {
-      "title": "[인사] 농림축산식품부",
-      "link": "https://www.yna.co.kr/view/AKR20261230168400030",
+      "title": "영암군, 지역경제 분야 3관왕, 재정 인센티브 1억 5,600만 원 확보",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZRHZaa0x6TUh4QlhaLVF4TkhqY0NGWU9kZENvQmhOa3d3TktjckQtTHhzS3g4U2F5NGVhOHhuYVBYRU5LaUFacGV1ZlVqUGE4M2Z5clpoVXpTU1JJMjRrZGVUVTZNVXRYN1lXRA?oc=5",
+      "source": "호남타임즈",
+      "time": "19:56"
+    },
+    {
+      "title": "판도라 (판을 읽는 도파민 라이브)",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONmIzWmRYWlZ0RUx5YVV1TXJLVXVqSnpueEpqdkJYYWljRFZDUXZSNDdkT2d4cEVSX0FvNmV4amh5TFVSZkJBaHJHNFJwNVB2dm9vRi1YNXByVk1rR3dnYnhRMkEza09XRjU5R1RJdno2YkpiNzdRMERxRHg3Sm82bDNUYWJ1ckY1THhXT25mSGs4c2tQU09yb2oxWXo5eFJTWmtV?oc=5",
+      "source": "한국경제TV",
+      "time": "19:54"
+    },
+    {
+      "title": "포항시, 지역 경제 버팀목 ‘우수장수기업·최고장인’",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9EeG5kcUdlZ0sybFUtWWdvVENOd3NMWEtyWHNXRGZxaGVSVE5YZjV2bDRkWWRabWtzVzZZLThzTUZGaWNNcGRyT2QzUENWUkdxTjVxVXN0SXI2WnN5Mllz?oc=5",
+      "source": "경상매일신문",
+      "time": "19:48"
+    },
+    {
+      "title": "3분기 충북 경제성장률 17.6%…6분기 연속 전국 1위 - 아이뉴스24",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mTUtaSU9ad2pSVDZNLXd3cW9BZ01KNG5sbWpZMUxQMi1PLWhVLXIzN2ZWSkRoYkdqY01MVmJSb3E3MjFJSGY2S2t4Zw?oc=5",
+      "source": "아이뉴스24",
+      "time": "19:44"
+    },
+    {
+      "title": "중앙대, 정시 2천112명 선발…대기업 채용조건 특별전형도 도입",
+      "link": "https://www.yna.co.kr/view/AKR20261230173100004",
       "source": "",
-      "time": "18:43"
+      "time": "19:41"
     },
     {
-      "title": "IRS 금리 하락…한산한 연말 속 단기 구간 오퍼 우위",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XQ25mUGJSaGVXc3ZEVE1FZl9zTVFkR0Uzd0ZONnpqczk1a3J0LUktdTZqM1RlWnIwd25iYThVa2k5S1FRYmYyN282SlRmX1NQUGRGRlk0cWFSTXNCOXUtRlZOVElhOXZoMElRc21HY0fSAXRBVV95cUxQQ0pnV3NwTmMxb3RQUDRtTnhmcnMzc1hNeG9lVHJmWEdNRDVzV1NqUHo1bmZ0OWlxWXhvNzlMSHZtTm05UlBrazBPZk52cXhTalgtVUVFd1lub3FJOHh2U1VPZjlJVmxxR0VHRlRUS3ViNDItSA?oc=5",
-      "source": "연합인포맥스",
-      "time": "18:39"
+      "title": "“조선·기계 호조에 내년 동남권 경제 2.7% 성장”",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96NTVySHZUbk1xUXNoaU1zNEI3MERZeVFEWTFnWWZjUjktZU1DVDZ6Qy0tbkFKS2pkVk5lLTZkWTkzLUNJZTFjUkR1NlJQbERTcXFWWXZWaDRGTEdmUmd0ZzNlNGo1aHAtWFZn?oc=5",
+      "source": "경남신문",
+      "time": "19:38"
     },
     {
-      "title": "코스피, 1.16% 내려 5,177로 올해 마감",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RRTZDRTk1RjNDV1hiYTRoZEUwRHJoT1dFTUpvQ1kwQlFQRnVGZHpWN05NRjF6MTR0MUpxWTRVVF94ODVKZUdDZnJvaTFJMHVRQ2ZoNFJYR2hBcElKdDQxMFQ2cEVrYzg?oc=5",
-      "source": "연합뉴스TV",
-      "time": "18:37"
+      "title": "코스피 22.9%↑ 상승률 G20 1위…AI·반도체가 이끌었다",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wWEdZVk84YU5ydmxwTTg4NFVXYlk2bkFNLWxwcENoUjBsTUs2ZkdpaWw5WUYtM2FxTU9JT0xIaTNvR3VKMWhyaGRLLV9VRHVJS0hneA?oc=5",
+      "source": "이투데이",
+      "time": "19:34"
     },
     {
-      "title": "코스피, 올해 마지막 거래일 1.16% 하락…연간 22.9% 상승",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aTWI0S1FTZ3pDTVlYNXlGUmpFU1FUbC15M2tBeTItaGZxWmg4cUFKVGlXRnFBcHU0cVJ5RWFCaUg3OTRTUzdwaFlOaVNpckZMbGJrUmktbGxldzBuUjFEaDN3MUdtSG10am05LWdhSUrSAXRBVV95cUxNVnJSci1qS1dmZmNUNDlESWtYNUtkSkxGZXNvdWdZaHMwRWZjSEZsLVp1aWdCYTVzckpsR0dkMUNrQ01tNmJyOEVUMmkxUGs3cjZ2NF9lREZad0x5ZDcwbDBBb3gwUFBvM0tNVHByQzRNcFd5TA?oc=5",
-      "source": "산경투데이",
-      "time": "18:27"
-    },
-    {
-      "title": "대구시. 2027년 1월 1일자 상반기 국·과장급 간부 인사 단행",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VWmxXNEpwT2tLVnpCSUNiX3dNSDhpTC1pbExMWFlmQkhrSkxJX3hNazZ5QzRQWmk0YU1GUXRQdUU4V3VJSThoT25lcnpSVmdBZUZTNHlHVHg3TTQxS0dHcHpBWEl6dw?oc=5",
-      "source": "데일리대구경북뉴스",
-      "time": "18:25"
-    },
-    {
-      "title": "부울경 경제통합 위해선 지역금융 경쟁력 확보 최우선 [초광역 연대 지역금융 포럼]",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12cGt0djJ0ZWZTWDlLY1V4YmxQRHBtOXlLQnZRX29ZSHptSGp4ZkxMd0VQaGNpcjFtaFg1dEZ0OHJ1RGR4X3lOOVJuank5Ri1aTzhFQ1NtdDJZMk1EYzZma0lEeHU4eFdlNlBLTmhOWVhWMTZt?oc=5",
-      "source": "부산일보",
-      "time": "18:25"
-    },
-    {
-      "title": "“지방은행 살길은 ‘규모의 경제’ 확보 통한 비용 효율화” [초광역 연대 지역금융 포럼]",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRNi03Q0JudGZPdXpiVTFIbmhoTXZ5SHZ5YlRRdlI3ZVZYeFUtUk42b0pxbnVfcjZvMHRPc2Q4TFpSX0pUYXdGbGJLMTNPV2ZodGhVdHlTRXY4dXZaZ1NidHd1TU5IVHhYQno0Qzc2NEZWeTJZ?oc=5",
-      "source": "부산일보",
-      "time": "18:24"
-    },
-    {
-      "title": "3분기 울산 경제성장률 -5.7% '전국 꼴찌'",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uMElwR1BIY3BRSWhmSlU1QWlhczFjV3BtdnlZeEZReWtubnpOVE9La1Y1STh4X0ZscUZob3NpUG1aT2lqWUxUZDh5Q1F3SVJ6ZGcxQ1dvQ2NkVnRheU1PSjFwQkwyMkVtOUdPMTRB0gFyQVVfeXFMT1lzNzk0YXF1d3dpMS15SmJoZmlfcTdFSGFWQkNtb3pkUHZDWllaQ1NPV01QQW5MbG8xMmtYMENSaTU3U1hleGQ2cDJBZjVoV1RmSjhBMDRpYWlTQ21uWjFSam16dXh0cmxOU1UzMWQzaGZR?oc=5",
-      "source": "울산신문",
-      "time": "18:24"
+      "title": "오늘의 파운드화: 연준 금리 인상 전망에 달러 강세…파운드 52주 최저",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WSUxFN3ZqZUlHVnhmcXFCMHQxQUlUMllUd3lvODFBTkk5UnY3UU5BdVpvTm1zckRlRE5LaFU5SGdyQVNDODZ2ZFNHZm50dTVEcVAybVJIYkpLdlFpMnk0Q0ZMNFNNV3c?oc=5",
+      "source": "Investing.com 한국어",
+      "time": "19:32"
     }
   ],
   "note": "AI 작성 시황 · 참고용(투자판단 책임은 본인)"
