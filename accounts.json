@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 16:29",
+  "updated": "2026-12-30 18:16",
   "primary": "3699285811",
   "accounts": [
     {
@@ -22,7 +22,7 @@
       "account": "5101153031",
       "alias": "",
       "auto_trade": false,
-      "dry_run": true,
+      "dry_run": false,
       "entry_condition": false,
       "view": false
     },
@@ -30,7 +30,7 @@
       "account": "5101153073",
       "alias": "",
       "auto_trade": false,
-      "dry_run": true,
+      "dry_run": false,
       "entry_condition": false,
       "view": false
     },
@@ -38,7 +38,7 @@
       "account": "5101153171",
       "alias": "",
       "auto_trade": false,
-      "dry_run": true,
+      "dry_run": false,
       "entry_condition": false,
       "view": false
     },
@@ -46,7 +46,7 @@
       "account": "5101153272",
       "alias": "",
       "auto_trade": false,
-      "dry_run": true,
+      "dry_run": false,
       "entry_condition": false,
       "view": false
     },
@@ -54,7 +54,7 @@
       "account": "5101153380",
       "alias": "",
       "auto_trade": false,
-      "dry_run": true,
+      "dry_run": false,
       "entry_condition": false,
       "view": false
     },
@@ -62,7 +62,7 @@
       "account": "5607737472",
       "alias": "",
       "auto_trade": false,
-      "dry_run": true,
+      "dry_run": false,
       "entry_condition": false,
       "view": false
     },
