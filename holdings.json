@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 17:30",
+  "updated": "2026-12-30 17:31",
   "holdings": [
     {
       "code": "000270",
@@ -601,7 +601,7 @@
         "name": "LG유플러스",
         "shares": 22,
         "avgPrice": 15735,
-        "buyLevel": 2,
+        "buyLevel": 1,
         "maxLevel": 10,
         "dps": 660,
         "plan": {
@@ -762,14 +762,12 @@
         "name": "JB금융지주",
         "shares": 17,
         "avgPrice": 22485,
-        "buyLevel": 2,
+        "buyLevel": 1,
         "maxLevel": 10,
         "dps": 1140,
         "plan": {
           "water": 18690,
-          "waterQty": 20,
-          "trailArm": 27000,
-          "trailQty": 3
+          "waterQty": 20
         }
       },
       {
@@ -790,14 +788,12 @@
         "name": "우리금융지주",
         "shares": 12,
         "avgPrice": 29825,
-        "buyLevel": 2,
+        "buyLevel": 1,
         "maxLevel": 10,
         "dps": 1360,
         "plan": {
           "water": 25350,
-          "waterQty": 14,
-          "trailArm": 35800,
-          "trailQty": 1
+          "waterQty": 14
         }
       },
       {
@@ -805,11 +801,13 @@
         "name": "글로벌테크놀로지",
         "shares": 40,
         "avgPrice": 4950,
-        "buyLevel": 1,
+        "buyLevel": 2,
         "maxLevel": 10,
         "plan": {
           "water": 3465,
           "waterQty": 57,
+          "trailArm": 5940,
+          "trailQty": 19,
           "fastArm": 5200
         }
       }
