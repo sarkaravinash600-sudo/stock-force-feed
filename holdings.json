@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 13:57",
+  "updated": "2026-12-30 14:04",
   "holdings": [
     {
       "code": "000270",
@@ -95,7 +95,7 @@
       "name": "흥국",
       "shares": 74,
       "avgPrice": 5375,
-      "buyLevel": 2,
+      "buyLevel": 3,
       "maxLevel": 7,
       "dps": 280,
       "plan": {
@@ -156,14 +156,12 @@
       "name": "현대엘리베이터",
       "shares": 6,
       "avgPrice": 68233,
-      "buyLevel": 2,
+      "buyLevel": 1,
       "maxLevel": 7,
       "dps": 14010,
       "plan": {
         "water": 57900,
-        "waterQty": 7,
-        "trailArm": 81900,
-        "trailQty": 2
+        "waterQty": 7
       }
     },
     {
@@ -216,7 +214,7 @@
       "name": "한국기업평가",
       "shares": 6,
       "avgPrice": 104533,
-      "buyLevel": 2,
+      "buyLevel": 3,
       "maxLevel": 7,
       "dps": 8009,
       "plan": {
@@ -274,7 +272,7 @@
       "name": "한국금융지주",
       "shares": 78,
       "avgPrice": 155848,
-      "buyLevel": 7,
+      "buyLevel": 6,
       "maxLevel": 7,
       "dps": 8690,
       "plan": {
@@ -296,7 +294,7 @@
         "water": 11320,
         "waterQty": 35,
         "trailArm": 16000,
-        "trailQty": 11
+        "trailQty": 14
       }
     },
     {
@@ -304,7 +302,7 @@
       "name": "GS",
       "shares": 20,
       "avgPrice": 82690,
-      "buyLevel": 4,
+      "buyLevel": 3,
       "maxLevel": 7,
       "dps": 3000,
       "plan": {
@@ -341,7 +339,7 @@
         "water": 126700,
         "waterQty": 4,
         "trailArm": 178900,
-        "trailQty": 2
+        "trailQty": 1
       }
     },
     {
@@ -356,7 +354,7 @@
         "water": 1958,
         "waterQty": 235,
         "trailArm": 2765,
-        "trailQty": 91
+        "trailQty": 100
       }
     },
     {
@@ -364,7 +362,7 @@
       "name": "클래시스",
       "shares": 15,
       "avgPrice": 26570,
-      "buyLevel": 2,
+      "buyLevel": 1,
       "maxLevel": 7,
       "dps": 1000,
       "plan": {
