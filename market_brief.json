@@ -1,8 +1,8 @@
 {
-  "asof": "2026-12-30 13:58",
-  "generated_at": "2026-12-30T13:58:26.765812+09:00",
-  "summary": "오늘 국내 금융시장은 미국 반도체주 급락과 AI 우려 속에서 혼조세를 보였습니다. 증시 폐장일을 맞이한 가운데 대우건설의 대규모 데이터센터 수주와 삼성바이오로직스의 임단협 타결 등 기업별 소식이 전해졌습니다. 또한 기준금리와 적정금리 격차로 자금 조달 부담이 이어졌고 주택담보대출 금리가 하락하는 등 대내외 경제 환경의 변화가 교차했습니다.",
-  "summary_long": "증시 마지막 거래일을 맞아 국내외 금융시장이 미국 반도체주 급락과 인공지능 관련 우려의 영향으로 긴장감이 감도는 모습을 보였습니다. 아시아 증시가 혼조세를 나타낸 가운데 미국 증시의 변동성과 반도체주 약세가 전해졌고 국내 증권가에서는 증시 폐장일을 맞아 예상과 다른 시장 흐름에 대한 반성문이 제기되기도 했습니다. 기업의 적정금리와 기준금리 격차가 0.75%포인트에 달하면서 자금 조달 부담이 가중되는 양상이 이어졌으며 7개월 만에 주택담보대출 금리가 꺾였으나 가계대출은 3년 9개월 만에 최고 수준을 기록했습니다. 국채시장에서는 선거철 재정 확대 경쟁이 불안 요인으로 지적되었고 외환시장에서는 중국 위안화 고시환율이 4년 반 만에 달러당 6.7위안을 하회하는 등 주요 통화 환율 변동이 관찰됐습니다. 산업계와 기업 부문에서는 대우건설이 80메가와트급 북천안 데이터센터를 6500억 원에 수주하는 계약을 체결했으며 삼성바이오로직스는 새해를 앞두고 노사 임단협이 타결되면서 파업 리스크가 해소되었습니다. 한국투자증권은 모바일 전환을 통한 12개 주요 업무의 온라인 처리 비중이 70에서 80퍼센트에 달한다고 밝혔고 연천군은 IBK기업은행과 손잡고 입주기업 대출금리를 낮추기로 했습니다. 가상자산 시장에서는 빗썸이 테더마켓 종료 1년여 만에 자체 오더북을 기반으로 재개에 나섰으며 보험업계에서는 10년간 연 4.4퍼센트의 확정금리를 제공하는 상품에 자금이 몰리는 등 자금 수급과 대내외 경제 환경의 변화가 교차하는 하루였습니다.",
+  "asof": "2026-12-30 14:32",
+  "generated_at": "2026-12-30T14:32:26.333873+09:00",
+  "summary": "뉴욕증시 하락과 국채금리 상승 여파로 코스피는 반도체 약세 속 1.7% 하락했습니다. 반면 바이오와 이차전지 업종은 강세를 보이며 업종별 차별화 장세를 나타냈습니다. 국내 증시는 31일 휴장을 거쳐 내년 1월 4일 오전 10시에 첫 개장합니다.",
+  "summary_long": "뉴욕증시가 국채금리 상승과 기술주 약세 여파로 이틀째 하락세를 보였습니다. 이러한 해외 증시의 조정 흐름은 국내 금융시장에도 영향을 미쳐 반도체 종목이 약세를 보였습니다. 이로 인해 코스피 지수는 1.7% 하락하는 모습을 나타냈습니다. 반면 바이오와 이차전지 업종은 상대적으로 강세를 보이며 업종별 차별화된 등락률을 기록했습니다. 외환시장에서는 달러-엔 환율이 장중 162.91엔을 기록하며 엔화 가치가 5개월 만에 최저 수준으로 떨어졌습니다. 국내 금융당국과 관련 업계에서는 네이버와 두나무의 결합 불허 결정이 내려지며 핀테크 업계의 혁신 위축 우려와 금융권의 공정경쟁 입장이 엇갈렸습니다. 이와 함께 두나무는 미국 알파카와 투자 인프라 협력을 추진하며 토큰증권 시장에서 주목을 받았습니다. 주요 기업 소식으로는 대우건설이 80메가와트급 북천안 데이터센터를 수주하며 공사비 6500억원의 계약을 체결했습니다. 금융권에서는 NH농협손해보험 차기 대표이사에 김철회 부사장이 내정되었습니다. 한편 국내 증시는 31일 휴장을 거쳐 내년 1월 4일 오전 10시에 첫 개장을 앞두고 있습니다.",
   "themes": [
     "금리/연준",
     "반도체",
@@ -11,52 +11,52 @@
   ],
   "highlights": [
     {
-      "title": "연천BIX 입주기업 대출금리 낮춘다…연천군·IBK기업은행 맞손",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KQWpJbXp3Zl96NU9DZXQ3WW8wZnJfY29Vb2c4TkYwSTRKN2ltb3d3cEd3QjQ0WUxlc0JsTmgtRERGWHhLaFVXNlZkRTVNR0VmTHRfQlp0R1c2dEU?oc=5",
-      "source": "경기일보",
-      "time": "13:56"
+      "title": "[천살의 부동산 칼럼] 기준금리 3.25% 시대와 쌓이는 매물… 2027년 아파트 경매, ‘진짜 기회’가 되는 조건",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NLThOYS11RHFBaElKUXNwUm40dlV3ZnZOQVJ3UUI3aHhOYXdHclpLSWRxSzdsaFZ0YlE2WjBhazZmZDZkNHJoQXEzeFF1dWxvRElNcFdCM0UwV2FpSWZtOHFB?oc=5",
+      "source": "시사매거진",
+      "time": "14:30"
     },
     {
-      "title": "K-스탁 라이브",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdWhTWWZhWjZuWUNQdVlldnZHLXdRV19zZElPazV1RW5mX0pfZjJoRUh6X19Ed3Z4cFZMdHJDRDR3Q2tDcU43LWcweWloSE53YU9JWGg1b2tnLXRXNi1VY3NraU1aYWRnaEMwNENSLXRtMWVmVjBoRnZjdmM0LTNrYVRjRVNRWjUwZGpfTlRWOHRXZGRlOFBoMnNrcW1GelVVZUlz?oc=5",
-      "source": "한국경제TV",
-      "time": "13:55"
+      "title": "[오후시황] 반도체 약세에 코스피 1.7%↓…바이오·2차전지는 '훨훨'",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLM1o1amlySVVvRVVqSEdYeVYwcWFUVkJERnkxQ1ZhbFk4ZG16NjBTd0taRnlXOEM0WmRpOVlOU3hPMEk4SkUwZFRDd3FkQklYZ1VwQXNaQl9UZw?oc=5",
+      "source": "한국경제",
+      "time": "14:27"
     },
     {
-      "title": "대우건설, 80㎿급 북천안 데이터센터 수주…공사비 6천500억원",
-      "link": "https://www.yna.co.kr/view/AKR20261230100900003",
+      "title": "대구시, 내년도 중소기업·소상공인 금융 지원 확대",
+      "link": "https://www.yna.co.kr/view/AKR20261230114200053",
       "source": "",
-      "time": "13:49"
+      "time": "14:24"
     },
     {
-      "title": "한투증권 \"'모바일 전환' 12개 주요업무, 온라인 처리비중 70~80%\"",
-      "link": "https://www.yna.co.kr/view/AKR20261230104800008",
+      "title": "[신년사] \"새만금 초광역특구 지정으로 군산 경제 도약 이끌겠다\"",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WUHpsOERfUDhUMEdZXzIzMmlIMEZrcWhFS1B1SWJweTVnc3kxOExVOTZJT3NIVjNBeFgyamZpTzZiRU9lVmhWc3Y2UWgzbGk1bC1mV2pNbmROcW1iNkJxaXJUVXhHRTRiOVlRakw1OA?oc=5",
+      "source": "투데이 군산",
+      "time": "14:24"
+    },
+    {
+      "title": "무전동, 어두운 골목엔 안심등! 이웃 곁엔 안심동행!",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01SHZ5UnZFSThTMzlNLWZZN3JqNm1FZ3EzdzJQWXJHSlBnOEpMdWpESDZlTmpxUGd3OGJ6elJ5SHItVDlyaFJkLTR3TVNwd2NRSms5clhjNzFkVmVab01IUjI5UkoxWkpuOExrdW13?oc=5",
+      "source": "한산신문",
+      "time": "14:22"
+    },
+    {
+      "title": "NH농협손보 차기 대표이사에 김철회 부사장 내정",
+      "link": "https://www.yna.co.kr/view/AKR20261230111700002",
       "source": "",
-      "time": "13:47"
+      "time": "14:17"
     },
     {
-      "title": "나스닥100, 베어마켓 랠리인가 새로운 상승장의 시작인가",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfNXhKX3J3dU1YQnNIY21vdFl4ZFpTYVNycnRIZlJORnJpQzB6dGxENkJEZDhlaFNyMU5DTGlNZUphZkdZcl9OVHVvb1hpM2dSRDFFcWo4YS1HeTR4bXpTcTktdUdkdw?oc=5",
-      "source": "치과신문",
-      "time": "13:42"
-    },
-    {
-      "title": "인천도시공사, 구월2지구 단지조성공사 내년 하반기 발주",
-      "link": "https://www.yna.co.kr/view/AKR20261230100800065",
+      "title": "두나무, 미국 알파카와 투자 인프라 협력…토큰증권 시장 주목",
+      "link": "https://www.yna.co.kr/view/AKR20261230111500002",
       "source": "",
-      "time": "13:31"
+      "time": "14:16"
     },
     {
-      "title": "사회연대경제기본법 시행 70일 앞으로…'우산'은 펼쳤지만 빗줄기는 지역에서 갈린다",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YTkl3S0JaWVM5NGVSeXU1ekFDRWtnRk5QSXQzWDJlWWZBZXVIRGl3c3JPTm85bDBXWHp3M3RCenUyNkNCYUtDM01PMTBiVDVQeXZWZnQtTXNxOXhlSWVTTUJzNDhWTEk?oc=5",
-      "source": "이로운넷",
-      "time": "13:31"
-    },
-    {
-      "title": "[경제읽기] 증시 ’마지막 거래일’…美 반도체주 급락에 긴장",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WVmdsYjlIVy1FdjVLSGc1bVVWNGphLWJDQnJtb0w5dmxyMC1lTThnR3JGYVF4OU5YcHBpY09nLUFHcFVwc0dvZTQxbUpXU2NkLWxuQlg1S3FKaEd6UGFGZXVnUUxWVzQ?oc=5",
-      "source": "연합뉴스TV",
-      "time": "13:31"
+      "title": "어니스트AI 대출 100건 중 98건이 중금리",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pckREV000WHg0MkNDZW1HQ3NGMnRQTERyUGFRWmtnRkN1NjNPN1k5ZWtNWE5hQ0NXLWNpMjB2cFVIYm5pbDlHNWlQdjdvWmNqOWVOSzV4eFR1dzhrTC1NNXlLT2ZaNHJfcHI5U1NBOA?oc=5",
+      "source": "전남일보|진일보",
+      "time": "14:16"
     }
   ],
   "note": "AI 작성 시황 · 참고용(투자판단 책임은 본인)"
