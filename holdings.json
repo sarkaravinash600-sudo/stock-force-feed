@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 09:01",
+  "updated": "2026-12-30 09:02",
   "holdings": [
     {
       "code": "000270",
@@ -457,6 +457,22 @@
         "dps": 1300
       },
       {
+        "code": "011930",
+        "name": "신성이엔지",
+        "shares": 17,
+        "avgPrice": 11420,
+        "buyLevel": 1,
+        "maxLevel": 10
+      },
+      {
+        "code": "0161M0",
+        "name": "네오사피엔스",
+        "shares": 33,
+        "avgPrice": 5968,
+        "buyLevel": 1,
+        "maxLevel": 10
+      },
+      {
         "code": "016360",
         "name": "삼성증권",
         "shares": 2,
@@ -660,6 +676,22 @@
         "buyLevel": 2,
         "maxLevel": 10,
         "dps": 1360
+      },
+      {
+        "code": "486510",
+        "name": "글로벌테크놀로지",
+        "shares": 40,
+        "avgPrice": 4950,
+        "buyLevel": 1,
+        "maxLevel": 10
+      },
+      {
+        "code": "493330",
+        "name": "지에프아이",
+        "shares": 16,
+        "avgPrice": 12080,
+        "buyLevel": 1,
+        "maxLevel": 10
       }
     ],
     "5931460210": [],
