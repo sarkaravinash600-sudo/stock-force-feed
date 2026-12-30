@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 23:53:04",
+  "updated": "2026-12-31 00:03:04",
   "system": {
     "connected": true,
     "trading": true,
@@ -112,10 +112,10 @@
       "progress_pct": null,
       "busy": true,
       "state": "busy",
-      "fmt": "미도달 2,319종목(최대 181일)",
+      "fmt": "미도달 2,309종목(최대 181일)",
       "schedule": "상시(장외 이어받기)",
       "lag": {
-        "behind": 2319,
+        "behind": 2309,
         "max_lag": 181,
         "latest": "2026-12-30",
         "total": 2487
@@ -160,10 +160,10 @@
       "target": 2358,
       "first": "20250416",
       "last": "20261224",
-      "progress_pct": null,
-      "busy": false,
-      "state": "idle",
-      "fmt": "최신 12-24 · 127행",
+      "progress_pct": 0,
+      "busy": true,
+      "state": "busy",
+      "fmt": "",
       "schedule": "장외 5분주기(09:00-15:30 제외)"
     },
     {
