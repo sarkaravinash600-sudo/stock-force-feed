@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 09:02",
+  "updated": "2026-12-30 10:33",
   "holdings": [
     {
       "code": "000270",
@@ -461,14 +461,6 @@
         "name": "신성이엔지",
         "shares": 17,
         "avgPrice": 11420,
-        "buyLevel": 1,
-        "maxLevel": 10
-      },
-      {
-        "code": "0161M0",
-        "name": "네오사피엔스",
-        "shares": 33,
-        "avgPrice": 5968,
         "buyLevel": 1,
         "maxLevel": 10
       },
