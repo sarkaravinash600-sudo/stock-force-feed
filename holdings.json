@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 07:00",
+  "updated": "2026-12-30 09:01",
   "holdings": [
     {
       "code": "000270",
@@ -164,21 +164,6 @@
         "waterQty": 7,
         "trailArm": 81900,
         "trailQty": 2
-      }
-    },
-    {
-      "code": "019210",
-      "name": "와이지-원",
-      "shares": 34,
-      "avgPrice": 12005,
-      "buyLevel": 2,
-      "maxLevel": 7,
-      "dps": 190,
-      "plan": {
-        "trailArm": 14410,
-        "trailQty": 34,
-        "trailExitFlag": 1,
-        "fastStop": 12340
       }
     },
     {
