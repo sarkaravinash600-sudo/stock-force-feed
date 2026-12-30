@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 16:30",
+  "updated": "2026-12-30 17:30",
   "holdings": [
     {
       "code": "000270",
@@ -435,7 +435,6 @@
         "maxLevel": 10,
         "dps": 290,
         "plan": {
-          "maxStop": 5860,
           "trailArm": 8800,
           "trailQty": 27,
           "trailExitFlag": 1
@@ -606,8 +605,7 @@
         "maxLevel": 10,
         "dps": 660,
         "plan": {
-          "maxStop": 12580,
-          "trailArm": 18890,
+          "trailArm": 17310,
           "trailQty": 22,
           "trailExitFlag": 1
         }
@@ -689,7 +687,7 @@
           "water": 56100,
           "waterQty": 7,
           "trailArm": 88900,
-          "trailQty": 4
+          "trailQty": 3
         }
       },
       {
@@ -771,7 +769,7 @@
           "water": 18690,
           "waterQty": 20,
           "trailArm": 27000,
-          "trailQty": 8
+          "trailQty": 3
         }
       },
       {
@@ -799,7 +797,7 @@
           "water": 25350,
           "waterQty": 14,
           "trailArm": 35800,
-          "trailQty": 5
+          "trailQty": 1
         }
       },
       {
