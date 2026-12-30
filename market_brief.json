@@ -1,8 +1,8 @@
 {
-  "asof": "2026-12-30 15:09",
-  "generated_at": "2026-12-30T15:09:50.654275+09:00",
-  "summary": "오늘 국내 금융시장은 반도체 업종을 중심으로 혼조세를 보였습니다. 외국인과 기관의 매매 공방 속에서 지수는 박스권 흐름을 나타냈습니다. 향후 경제 지표 발표를 앞두고 관망세가 짙은 하루였습니다.",
-  "summary_long": "오늘 국내 금융시장은 반도체 업",
+  "asof": "2026-12-30 15:55",
+  "generated_at": "2026-12-30T15:55:17.660602+09:00",
+  "summary": "올해 마지막 거래일 국내 금융시장은 코스피가 하락한 반면 코스닥은 상승하며 마감했습니다. 코스피는 반도체 약세로 1.16% 내린 5,177.80을 기록했으나 연간 기준 22.9% 상승했습니다. 원·달러 환율은 2.7원 내린 1333.0원에 거래를 마쳤습니다.",
+  "summary_long": "올해 마지막 거래일을 맞이한 국내 금융시장은 코스피가 하락 마감한 반면 코스닥은 상승세를 나타내며 한 해의 거래를 마쳤습니다. 이날 코스피는 1.16% 하락한 5,177.80에 장을 마감했습니다. 장중 한때 9,000선을 기록하기도 했던 코스피는 고점 대비 큰 폭의 조정을 거치며 5,100선에서 연간 거래를 마무리했습니다. 다만 연간 기준으로 코스피는 22.9%의 상승률을 기록했습니다. 이날 유가증권시장에서는 개인투자자가 1조 원어치 순매수에 나섰으나 반도체 종목 등이 약세를 보이며 지수 하락을 방어하지 못했습니다. 개별 종목에서는 삼성SDS가 네이버와 두나무의 합병 불허 소식에 그간의 급등분을 반납하는 흐름을 보였습니다. 반면 코스닥지수는 2.27% 오른 779.11에 거래를 마치며 유가증권시장과 대조적인 모습을 보였습니다. 서울 외환시장에서 원·달러 환율은 전일 대비 2.7원 내린 1333.0원에 마감했습니다. 한편 시중은행의 예금금리가 연 4%대에 진입하면서 저축은행의 최고금리를 추월하는 금리 역전 현상이 나타나기도 했습니다. HDC현대산업개발은 올해 도시정비사업에서 6조 8,216억원을 수주하며 역대 최고 실적을 기록했습니다.",
   "themes": [
     "금리/연준",
     "반도체",
@@ -11,52 +11,52 @@
   ],
   "highlights": [
     {
-      "title": "[인사] ABL생명",
-      "link": "https://www.yna.co.kr/view/AKR20261230125300002",
+      "title": "'1만피' 바라봤는데...코스피, 고점 대비 45% 폭락한 5,100선으로 올해 마감",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04emZ4U3ZZRXZjMDRob1o0NzRkRms2NEdJdEt0QlZCbEVfcEUzYTZCeXROVjF3TXZQOXhDaXVSZkhSZ3NxcDh0YkJoaGV4X2lRbTlMZUQ5QTktMUMxXzk4cQ?oc=5",
+      "source": "KBC광주방송",
+      "time": "15:48"
+    },
+    {
+      "title": "강원미래전략연구회 출범…초대 회장에 정광열 전 경제부지사",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rZVdia29wemFMaWphVEt5TEVwTGtwb0VUY3FoQWRYaEg1X1JGLXJvczhfampkVnNlMWsyQ1FTTTZWWnBDdEdMMWM3MW1LbWR1SDVyWVM0WU9KdW8?oc=5",
+      "source": "강원일보",
+      "time": "15:47"
+    },
+    {
+      "title": "폐장일 코스피 1.16%↓ 마감…연간으론 22.9% 상승",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDclRhRVJ6REVrRGJVcTA0NkR2ZTZOUzNmQXFLSk9Pc0RPNHZVS2dQaURpNTRCM3VuczNqdy1COGlrZmRDdnF5ZEhndXpGcDRlQzZDTmpfRlExNEljR3ZIeDhvQUxGaWI3YnhxMVR3RQ?oc=5",
+      "source": "전남일보|진일보",
+      "time": "15:46"
+    },
+    {
+      "title": "[특징주] 삼성SDS, 네이버·두나무 합병 불허에 급등분 반납(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261230045351008",
       "source": "",
-      "time": "15:05"
+      "time": "15:44"
     },
     {
-      "title": "[키워드 시사경제]미소 짓는 '스마일 달러'",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pU3NGazZjM3pRSk9DOUMzNGREaEtrbDFVWVJPcWZ3bUpiUnhxdFhOdlZCQUVYX1kxVFB5UmdiTGxPWDc5VU0tQWhBSE52Nm95Y194aS1ydUxzWFU?oc=5",
-      "source": "생글생글",
-      "time": "15:01"
+      "title": "[외환] 원·달러 환율 1333.0원 마감···2.7원↓",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15bTF2aTNzU3hLSlgzdkNzTHlFUy1LTUxYdW9wWU5VYzFLZWNtNDNYMm9pNjFjNDdaZGdPSGxrQmtaSWRzUkpmUnNaNml0OTVPT2xrc0E5TUNseVhKcWxuZWUyaHVaaHgwYlE?oc=5",
+      "source": "서울파이낸스",
+      "time": "15:42"
     },
     {
-      "title": "[인사] 동양생명",
-      "link": "https://www.yna.co.kr/view/AKR20261230123100002",
-      "source": "",
-      "time": "15:00"
+      "title": "코스피, 올해 마지막 거래일 1.16% 하락해 5,177.80서 장 종료",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zRXo4eE93NnRkWGZWVUtLV0VrSWV1bjVZdEx3Vm85bzBpNU9tUFVCN2RqLUhqTmNUUTJpMVYwRDluZFU1SDdoTzN6U2JEYUNXRjVLbW9hOGp6T0VKSEJhbld1azQ5ZHc?oc=5",
+      "source": "연합뉴스TV",
+      "time": "15:42"
     },
     {
-      "title": "전남광주 기업들, 내년 1월 경기전망 여전히 비관적",
-      "link": "https://www.yna.co.kr/view/AKR20261230122200054",
-      "source": "",
-      "time": "15:00"
+      "title": "`9천` 찍었던 코스피, 5177.8로 올해 거래 마감",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWZGpOQjhzd0RMczlQcG9uZDRFTWgxZm5hdUpPXzhLMW5ibmxQQWJMUHBRUzZMUUJiMjNPM3R1M2pULThDN2tfbWhObzNZZXlIMnBmNkt4UTJNN29Va3NrajQ4YXBiX3A0QXlKZ05SSjRxN050?oc=5",
+      "source": "부산일보",
+      "time": "15:41"
     },
     {
-      "title": "노무라 \"반도체 호황에도 소비 부진…한은 금리 인상 끝났다\"",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wWnBnME0tWU9kTWJpSUJpSGVwZHVRbGtLUGhvZG1mYWxVTlJqTW9lTGZqbUZRbXUwUTRoTWhmVDgyT0xhQ0k2Y1E1Z0ZxNnhSczFPd1pGbTAwcUXSAWBBVV95cUxPMjh1cHUwcTFSZ1E3NnI1TGdQZ00xNmFiN1RhUG5FQjJtZTVHTWxJTVlwVzU3ZTBlbVlhMWhIb0YzUzNRZWF4T25naVE2b0cxNE93bkVfVjk2UWxJREFUdmE?oc=5",
-      "source": "연합뉴스",
-      "time": "14:58"
-    },
-    {
-      "title": "IBK기업은행·신보, 2천억원 규모 해외진출 기업 금융지원 협약",
-      "link": "https://www.yna.co.kr/view/AKR20261230122000002",
-      "source": "",
-      "time": "14:57"
-    },
-    {
-      "title": "실적·금리·AI 투자로 읽는 내년 시장",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qZHhGdW1oMlRQNWhBdjF5cGl1d2xFenRYblE4WGl5MTZhRlJOYTFONTgtNk45UEl1Z0J2MGJrNV9vR0dQWXd2MUw2Q0M4bWh6ZlNOWXd2UUI?oc=5",
-      "source": "네이버페이 머니스토리",
-      "time": "14:57"
-    },
-    {
-      "title": "순창군, 스포츠마케팅 빛났다… 51억 원 경제효과 거둬",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xQnhhTS1RMHpMWFpWdjREbk4zQ3U5VHB6OV9ISjRsSVd2V21aSFJfOGhuZzVvNk1tYjJ3d3BfVkI4a1BrTjIzVmZta2dTUGlqU2hna05hR2xvMVFldS0zNVI1ZGpRcWZNZW9henhxMXQ?oc=5",
-      "source": "산경일보",
-      "time": "14:55"
+      "title": "'삼천닥' 외치며 기관 불렀는데…코스피로 더 쏠린 큰손들",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa1MzWE1jUjV4dFFVTUExQUNLc093djU4b0s5dGk1OTgzNFQ1SFVsNG9kUm5JbUxnTWU0bjlJejU4SW1Ec2JzTjJxSlFFN2I2V2xyYnZkZ2x5TENPck1aZHVWeFJjTEZfZUF2RlVTWC1LbmVYTzFhdDE2ZEU2Z2liTTFNRQ?oc=5",
+      "source": "인베스트조선",
+      "time": "15:41"
     }
   ],
   "note": "AI 작성 시황 · 참고용(투자판단 책임은 본인)"
