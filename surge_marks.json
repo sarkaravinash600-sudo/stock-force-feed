@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 11:12",
+  "updated": "2026-12-30 13:22",
   "count": 2398,
   "marks": {
     "026910": [
@@ -2670,13 +2670,14 @@
       {
         "entry": "2026-12-30",
         "entry_price": 6910,
-        "exit": "",
-        "exit_price": 0,
-        "ret": null,
-        "reason": "",
+        "exit": "2026-12-30",
+        "exit_price": 7130,
+        "ret": 3.18,
+        "reason": "giveback",
         "origin": "paper",
         "strategy": "장중",
-        "entry_time": "09:54:28"
+        "entry_time": "09:54:28",
+        "exit_time": "13:12:55"
       }
     ],
     "0193W0": [
