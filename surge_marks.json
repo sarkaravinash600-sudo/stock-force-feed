@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31 08:57",
-  "count": 2398,
+  "updated": "2026-12-31 09:06",
+  "count": 2400,
   "marks": {
     "026910": [
       {
@@ -13942,6 +13942,17 @@
         "reason": "eod",
         "origin": "sim",
         "strategy": "장중"
+      },
+      {
+        "entry": "2026-12-31",
+        "entry_price": 259000,
+        "exit": "",
+        "exit_price": 0,
+        "ret": null,
+        "reason": "",
+        "origin": "paper",
+        "strategy": "장중",
+        "entry_time": "09:00:04"
       }
     ],
     "321370": [
@@ -20251,6 +20262,17 @@
         "reason": "init_stop",
         "origin": "sim",
         "strategy": "장중"
+      },
+      {
+        "entry": "2026-12-31",
+        "entry_price": 2010,
+        "exit": "",
+        "exit_price": 0,
+        "ret": null,
+        "reason": "",
+        "origin": "paper",
+        "strategy": "장중",
+        "entry_time": "09:00:03"
       }
     ],
     "030530": [
