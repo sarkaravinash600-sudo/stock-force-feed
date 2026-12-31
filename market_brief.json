@@ -1,8 +1,8 @@
 {
-  "asof": "2026-12-31 12:01",
-  "generated_at": "2026-12-31T12:01:07.299826+09:00",
-  "summary": "8월 수출물가는 환율 하락으로 3년 8개월 만에 최대폭 하락했습니다. 1~11월 국세 수입은 작년 동기보다 100조 원 늘었으며, 미 연준의 매파적 기류 속 금값은 4개월 연속 하락했습니다. 비트코인은 5%대 급등해 5만 달러선을 회복했습니다.",
-  "summary_long": "환율 하락의 영향으로 지난 8월 수출물가가 3.7% 하락하며 3년 8개월 만에 최대폭의 하락세를 기록했습니다. 이와 함께 올해 1월부터 11월까지 국세 수입은 법인세와 증시 거래 활성화 등에 힘입어 작년 동기 대비 100조원 늘어난 453조 9000억원을 기록했습니다. 글로벌 금융시장에서는 미국 연방준비위원회의 12월 FOMC 의사록을 통해 매파적 기류가 재확인되었으며, 추가 금리 인상 가능성과 함께 빅스텝 언급까지 더해지면서 금값은 4개월 연속 하락세를 보였습니다. 가상자산 시장에서는 양자 위협 대응 절충안이 나온 가운데 비트코인이 5%대 급등세를 나타내며 5만달러선을 회복했습니다. 국내 자본시장에서는 개인투자자들이 88조원을 순매수한 반면, 외국인 투자자들은 역대급 규모인 232조원을 순매도하는 수급 흐름이 이어졌습니다. 부동산 시장과 관련해서는 내년 상반기가 실수요자의 내집마련 적기가 될 수 있다는 전망이 나오는 가운데, 규제와 금리가 핵심 변수로 작용할 것으로 예상됐습니다. 산업계에서는 HD현대중공업이 직영과 협력사 3만 7000명을 대상으로 5000억원의 연말 성과금을 지급하기로 결정했습니다. 또한 서울경제진흥원 신임 대표이사로 이수연 전 서울시 경제실장이 취임하여 뷰티기업의 수출 경쟁력 강화를 추진하겠다고 밝혔습니다.",
+  "asof": "2026-12-31 16:01",
+  "generated_at": "2026-12-31T16:01:04.748387+09:00",
+  "summary": "미국 연방준비제도의 매파적 기조와 인공지능(AI) 열풍이 오늘의 주요 경제 흐름으로 나타났습니다. 연준의 정책 방향과 AI 관련 움직임이 시장에 영향을 미쳤습니다.",
+  "summary_long": "미국 연방준비제도의 매파적 기조와 인공지능(AI) 열풍",
   "themes": [
     "금리/연준",
     "반도체",
@@ -11,52 +11,52 @@
   ],
   "highlights": [
     {
-      "title": "환율 하락에 8월 수출물가 3.7%↓…3년 8개월 만에 최대폭",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDdHdhNUVKenhkcmEtOE02VEpwYmtmdWg3TFBkZDkyYVgtVGdGSUFLb3NKR1hOZzRNdGN3d25lbmFOZVdYWE1SZ3dxQVYxaWFZaVE?oc=5",
-      "source": "매일경제 마켓",
-      "time": "11:56"
+      "title": "한은 긴축기조 유지…금리 1~2회 올릴 듯",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxb3NEcHN0MmI4WDZmNzZYWFFjRWJvNWxPMkx4bERlU2xGQ1doS3Q2bERfUm12TFpFTmQ4Mm95WEpIeG1JYmd6WExPX1FrT1U5MC11dTBCcjlwQQ?oc=5",
+      "source": "한국경제",
+      "time": "15:55"
     },
     {
-      "title": "'취임 100일' 이소영 장관 \"자영업 대책 마련하고 양극화 완화\"",
-      "link": "https://www.yna.co.kr/view/AKR20261231080800030",
+      "title": "코스피 제친 탄소배출권…올해 122.5% 벌고 덜 흔들려",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yRjExNjBDZWdUSHRmVGZVRy1IeEpvR0RINmdiM1dkN3ptTE9Vd01YcnU4WDhna2FGSGQ2dHBYYkhBaVF5RTZkck1hcmNfSklhZGtXWWZvNEZkbDFMV0lCRTRKczVXMFUz?oc=5",
+      "source": "자본시장뉴스",
+      "time": "15:50"
+    },
+    {
+      "title": "원·달러 환율, 7.1원 내린 1325.9원 마감(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lSWRDVldYUmYzRDh0azFENEMxZENGQkt2Snk4WWsycVJwOVJqYV9UUDR6ZUZuMzdpQl81eEk0aHlwbDN1RURrUDBOUHlvcFdyWXEyTk9tMUFkcXJQcmtoMNIBeEFVX3lxTE9SR0Y4UTFKc3lIRGxfLUJSSExDV19DeDlsS0FBeWRSU2l2d2pGbUQ5VGdXaWxoOWZILVc5bEYyckUzNUhPUE42YjhCVjNWLW03T3NVM1UwRmRDeEpiQ0UzblQwMnhXY0NGTUNqT0JKSFFWY1Jjdlk1dQ?oc=5",
+      "source": "뉴시스",
+      "time": "15:44"
+    },
+    {
+      "title": "서울경제진흥원 신임 대표이사에 태백출신 이수연 전 서울시 경제실장",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91TGc5WFJxXzRxUlVqaGVHSWIwMExMbG1GanFQczRhMDQ4cFJ6MWd2OG5rdmlqQnBqZkhOWWMwMWNNSjRBTjlQSGZjZW9NQURXT090VWxKMXprd28?oc=5",
+      "source": "강원일보",
+      "time": "15:42"
+    },
+    {
+      "title": "서태원 가평군수, 2027년 군정 5대 과제로 지역경제 활성화 추진",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85Y2RjYk5ncUwwQUlBcnVfWHd0RzQtWUdYWU9jYjhmY1hyb21uR1dobG5ETWJJS0hPcXRoUlV3MlFVSkY3Q0FPU0dhYmk3eXhIcUd3cXcteVU5NTlIZGpCQjhEZDU?oc=5",
+      "source": "매일일보",
+      "time": "15:41"
+    },
+    {
+      "title": "정초부터 금리 또 올리나?…내년 1월에도 물가 3% 오른다는 한은",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCdlROTFp3N1I4VGh3aTJFRzZ2R3c3d0d3aVdQMGtmOG9nb3VFNXJqejJRYWt5NVplYUt3U20xbTZVNkZDYWMwaGZzREVfUDdIbVloUERn?oc=5",
+      "source": "중앙일보",
+      "time": "15:41"
+    },
+    {
+      "title": "외국환시세(12월31일·15:30 기준가)",
+      "link": "https://www.yna.co.kr/view/AKR20261231118900002",
       "source": "",
-      "time": "11:55"
+      "time": "15:41"
     },
     {
-      "title": "이수연 서울경제진흥원 대표 “뷰티기업 수출 경쟁력 강화”",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1neGJyVW5KeHFzbFM3SGRaZFllTTgwVW5NYUNJSkFGcG9QdVlaTXlQNkRVZG03OWlHQ0FFZjNNdS15RjItc0dLeEJXbVVNVEdUbUF1WVBJeE1pNjREMXVkNWRocw?oc=5",
-      "source": "코스모닝",
-      "time": "11:55"
-    },
-    {
-      "title": "12월 FOMC 의사록, 매파적 기류 재확인",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40djRQd0llUC1EY0Itc1lldGVNNGxGakdybkRSWFdackp4dmxnWU1UQjZiV09CQ096RzdDVGEzVFAxMFFEOVBiYnVHd0FadXhreERBWnpLR2dyQkdDVmdiY1VDNWl0YXQzYklVQw?oc=5",
-      "source": "위클리서울",
-      "time": "11:37"
-    },
-    {
-      "title": "김용식 인천본부세관장 취임…\"촘촘한 검사체계 구축\"",
-      "link": "https://www.yna.co.kr/view/AKR20261231076900065",
-      "source": "",
-      "time": "11:35"
-    },
-    {
-      "title": "정점식 \"조의장, 일몰법 정부 이송 거부…폐지되길 바라나\"",
-      "link": "https://www.yna.co.kr/view/AKR20261231071300001",
-      "source": "",
-      "time": "11:34"
-    },
-    {
-      "title": "비트코인 5%대 급등 5만달러 회복…양자 위협 대응 절충안 나와",
-      "link": "https://www.yna.co.kr/view/AKR20261231076000002",
-      "source": "",
-      "time": "11:32"
-    },
-    {
-      "title": "[2027년 신년사] 박준기 한국농촌경제연구원장",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RN0EwMkJMYzk2R25ReWhEZnBzWlhheUEyd2RxRW9EYTEzNFVNU1FhMHRaRmNNRlVlNTFQS3hnMHByX29wZEdGUVNkMnBIdl9BaTRWRWVjVHpJMGRKd1drR2RLYnJITF9TNVNSa1RmY0g5UQ?oc=5",
-      "source": "월간친환경",
-      "time": "11:30"
+      "title": "금리 불확실성에 개발비 부담까지 떠안는 게임업계, 투자전략 재점검",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rd3B5enFTNU1nVjFrTHlRRk1RUkVGWFA0ZUx3cnFIUjZkem9vd1JYM0YzTTBxc25RcmxNajdqX012eWFrcFZ2U0FJOTJmSmFBWGh1cEhNWGQ0c0pSVnM5aGswYmxkeENWMjFRb2Zn?oc=5",
+      "source": "폴리뉴스 Polinews",
+      "time": "15:39"
     }
   ],
   "note": "AI 작성 시황 · 참고용(투자판단 책임은 본인)"
