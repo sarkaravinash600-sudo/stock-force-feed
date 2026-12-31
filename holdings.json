@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31 14:56",
+  "updated": "2026-12-31 15:07",
   "holdings": [
     {
       "code": "000270",
@@ -8,6 +8,7 @@
       "avgPrice": 125674,
       "buyLevel": 5,
       "maxLevel": 7,
+      "dps": 6800,
       "plan": {
         "water": 106900,
         "waterQty": 45,
@@ -22,6 +23,7 @@
       "avgPrice": 546888,
       "buyLevel": 4,
       "maxLevel": 7,
+      "dps": 19500,
       "plan": {
         "water": 464500,
         "waterQty": 10,
@@ -36,6 +38,7 @@
       "avgPrice": 449772,
       "buyLevel": 6,
       "maxLevel": 7,
+      "dps": 10000,
       "plan": {
         "trailArm": 540000,
         "trailQty": 16
@@ -48,6 +51,7 @@
       "avgPrice": 211420,
       "buyLevel": 5,
       "maxLevel": 7,
+      "dps": 1668,
       "plan": {
         "water": 170800,
         "waterQty": 24,
@@ -62,6 +66,7 @@
       "avgPrice": 26452,
       "buyLevel": 5,
       "maxLevel": 7,
+      "dps": 1300,
       "plan": {
         "water": 22350,
         "waterQty": 172,
@@ -76,6 +81,7 @@
       "avgPrice": 183000,
       "buyLevel": 3,
       "maxLevel": 7,
+      "dps": 6576,
       "plan": {
         "trailArm": 220000,
         "trailQty": 5,
@@ -90,6 +96,7 @@
       "avgPrice": 5375,
       "buyLevel": 3,
       "maxLevel": 7,
+      "dps": 280,
       "plan": {
         "trailArm": 6990,
         "trailQty": 74,
@@ -104,6 +111,7 @@
       "avgPrice": 27220,
       "buyLevel": 4,
       "maxLevel": 7,
+      "dps": 1542,
       "plan": {
         "water": 23150,
         "waterQty": 96,
@@ -118,6 +126,7 @@
       "avgPrice": 87206,
       "buyLevel": 5,
       "maxLevel": 7,
+      "dps": 4000,
       "plan": {
         "water": 74300,
         "waterQty": 52,
@@ -132,6 +141,7 @@
       "avgPrice": 74200,
       "buyLevel": 3,
       "maxLevel": 7,
+      "dps": 1660,
       "plan": {
         "water": 62300,
         "waterQty": 21,
@@ -146,6 +156,7 @@
       "avgPrice": 68233,
       "buyLevel": 1,
       "maxLevel": 7,
+      "dps": 14010,
       "plan": {
         "water": 59700,
         "waterQty": 6
@@ -158,6 +169,7 @@
       "avgPrice": 20810,
       "buyLevel": 3,
       "maxLevel": 7,
+      "dps": 1048,
       "plan": {
         "water": 18680,
         "waterQty": 76,
@@ -172,6 +184,7 @@
       "avgPrice": 46189,
       "buyLevel": 3,
       "maxLevel": 7,
+      "dps": 2800,
       "plan": {
         "water": 41250,
         "waterQty": 31,
@@ -186,6 +199,7 @@
       "avgPrice": 184225,
       "buyLevel": 2,
       "maxLevel": 7,
+      "dps": 6000,
       "plan": {
         "water": 165800,
         "waterQty": 4,
@@ -200,6 +214,7 @@
       "avgPrice": 104533,
       "buyLevel": 3,
       "maxLevel": 7,
+      "dps": 8009,
       "plan": {
         "trailArm": 115000,
         "trailQty": 6,
@@ -214,6 +229,7 @@
       "avgPrice": 36000,
       "buyLevel": 1,
       "maxLevel": 7,
+      "dps": 75,
       "plan": {
         "trailArm": 46800,
         "trailQty": 6,
@@ -228,6 +244,7 @@
       "avgPrice": 81162,
       "buyLevel": 2,
       "maxLevel": 7,
+      "dps": 600,
       "plan": {
         "trailArm": 105600,
         "trailQty": 8,
@@ -242,6 +259,7 @@
       "avgPrice": 44350,
       "buyLevel": 1,
       "maxLevel": 7,
+      "dps": 6000,
       "plan": {
         "water": 38100,
         "waterQty": 5
@@ -254,6 +272,7 @@
       "avgPrice": 155848,
       "buyLevel": 6,
       "maxLevel": 7,
+      "dps": 8690,
       "plan": {
         "trailArm": 187100,
         "trailQty": 78,
@@ -268,6 +287,7 @@
       "avgPrice": 13328,
       "buyLevel": 2,
       "maxLevel": 7,
+      "dps": 1320,
       "plan": {
         "water": 11990,
         "waterQty": 33,
@@ -282,6 +302,7 @@
       "avgPrice": 82690,
       "buyLevel": 3,
       "maxLevel": 7,
+      "dps": 3000,
       "plan": {
         "water": 62900,
         "waterQty": 26,
@@ -296,6 +317,7 @@
       "avgPrice": 14316,
       "buyLevel": 1,
       "maxLevel": 7,
+      "dps": 850,
       "plan": {
         "trailArm": 18620,
         "trailQty": 17,
@@ -310,6 +332,7 @@
       "avgPrice": 149075,
       "buyLevel": 2,
       "maxLevel": 7,
+      "dps": 4367,
       "plan": {
         "water": 128600,
         "waterQty": 4,
@@ -324,6 +347,7 @@
       "avgPrice": 2304,
       "buyLevel": 2,
       "maxLevel": 7,
+      "dps": 150,
       "plan": {
         "water": 2070,
         "waterQty": 222,
@@ -338,6 +362,7 @@
       "avgPrice": 26570,
       "buyLevel": 1,
       "maxLevel": 7,
+      "dps": 1000,
       "plan": {
         "trailArm": 34550,
         "trailQty": 15,
@@ -352,6 +377,7 @@
       "avgPrice": 5231,
       "buyLevel": 1,
       "maxLevel": 7,
+      "dps": 70,
       "plan": {
         "trailArm": 6280,
         "trailQty": 47,
@@ -370,6 +396,7 @@
         "avgPrice": 97600,
         "buyLevel": 1,
         "maxLevel": 10,
+        "dps": 6800,
         "plan": {
           "water": 83000,
           "waterQty": 2
@@ -381,7 +408,8 @@
         "shares": 1,
         "avgPrice": 570000,
         "buyLevel": 1,
-        "maxLevel": 10
+        "maxLevel": 10,
+        "dps": 19500
       },
       {
         "code": "001720",
@@ -390,6 +418,7 @@
         "avgPrice": 138500,
         "buyLevel": 1,
         "maxLevel": 10,
+        "dps": 5000,
         "plan": {
           "water": 113000,
           "waterQty": 1
@@ -402,6 +431,7 @@
         "avgPrice": 7330,
         "buyLevel": 1,
         "maxLevel": 10,
+        "dps": 290,
         "plan": {
           "trailArm": 8800,
           "trailQty": 27,
@@ -416,6 +446,7 @@
         "avgPrice": 12260,
         "buyLevel": 1,
         "maxLevel": 10,
+        "dps": 570,
         "plan": {
           "water": 10700,
           "waterQty": 18
@@ -428,6 +459,7 @@
         "avgPrice": 168300,
         "buyLevel": 1,
         "maxLevel": 10,
+        "dps": 7600,
         "plan": {
           "water": 141400,
           "waterQty": 1
@@ -440,6 +472,7 @@
         "avgPrice": 25600,
         "buyLevel": 1,
         "maxLevel": 10,
+        "dps": 1300,
         "plan": {
           "water": 21650,
           "waterQty": 8
@@ -452,6 +485,7 @@
         "avgPrice": 49650,
         "buyLevel": 1,
         "maxLevel": 10,
+        "dps": 1000,
         "plan": {
           "water": 39850,
           "waterQty": 4
@@ -476,6 +510,7 @@
         "avgPrice": 81000,
         "buyLevel": 1,
         "maxLevel": 10,
+        "dps": 4000,
         "plan": {
           "water": 69000,
           "waterQty": 2
@@ -488,6 +523,7 @@
         "avgPrice": 75100,
         "buyLevel": 1,
         "maxLevel": 10,
+        "dps": 1660,
         "plan": {
           "water": 63100,
           "waterQty": 2
@@ -500,6 +536,7 @@
         "avgPrice": 71700,
         "buyLevel": 1,
         "maxLevel": 10,
+        "dps": 14010,
         "plan": {
           "water": 62700,
           "waterQty": 2
@@ -512,6 +549,7 @@
         "avgPrice": 18930,
         "buyLevel": 1,
         "maxLevel": 10,
+        "dps": 1048,
         "plan": {
           "water": 17000,
           "waterQty": 11
@@ -524,6 +562,7 @@
         "avgPrice": 42000,
         "buyLevel": 1,
         "maxLevel": 10,
+        "dps": 2800,
         "plan": {
           "water": 37500,
           "waterQty": 4
@@ -536,6 +575,7 @@
         "avgPrice": 19200,
         "buyLevel": 1,
         "maxLevel": 10,
+        "dps": 1230,
         "plan": {
           "water": 16680,
           "waterQty": 11
@@ -548,6 +588,7 @@
         "avgPrice": 45200,
         "buyLevel": 1,
         "maxLevel": 10,
+        "dps": 2400,
         "plan": {
           "water": 40550,
           "waterQty": 4
@@ -560,6 +601,7 @@
         "avgPrice": 15735,
         "buyLevel": 1,
         "maxLevel": 10,
+        "dps": 660,
         "plan": {
           "trailArm": 17310,
           "trailQty": 22,
@@ -574,6 +616,7 @@
         "avgPrice": 167800,
         "buyLevel": 1,
         "maxLevel": 10,
+        "dps": 6000,
         "plan": {
           "water": 151000,
           "waterQty": 1
@@ -586,6 +629,7 @@
         "avgPrice": 13770,
         "buyLevel": 1,
         "maxLevel": 10,
+        "dps": 950,
         "plan": {
           "water": 12390,
           "waterQty": 15
@@ -598,6 +642,7 @@
         "avgPrice": 246000,
         "buyLevel": 1,
         "maxLevel": 10,
+        "dps": 11500,
         "plan": {
           "water": 189100,
           "waterQty": 1
@@ -622,6 +667,7 @@
         "avgPrice": 83400,
         "buyLevel": 1,
         "maxLevel": 10,
+        "dps": 2590,
         "plan": {
           "water": 71300,
           "waterQty": 2
@@ -634,6 +680,7 @@
         "avgPrice": 74075,
         "buyLevel": 2,
         "maxLevel": 10,
+        "dps": 3000,
         "plan": {
           "water": 56300,
           "waterQty": 7,
@@ -648,6 +695,7 @@
         "avgPrice": 49150,
         "buyLevel": 1,
         "maxLevel": 10,
+        "dps": 100,
         "plan": {
           "water": 44200,
           "waterQty": 4
@@ -660,6 +708,7 @@
         "avgPrice": 111400,
         "buyLevel": 1,
         "maxLevel": 10,
+        "dps": 4105,
         "plan": {
           "water": 95100,
           "waterQty": 2
@@ -672,6 +721,7 @@
         "avgPrice": 13243,
         "buyLevel": 1,
         "maxLevel": 10,
+        "dps": 735,
         "plan": {
           "water": 11440,
           "waterQty": 17
@@ -684,6 +734,7 @@
         "avgPrice": 15880,
         "buyLevel": 1,
         "maxLevel": 10,
+        "dps": 700,
         "plan": {
           "water": 13580,
           "waterQty": 14
@@ -696,6 +747,7 @@
         "avgPrice": 9975,
         "buyLevel": 1,
         "maxLevel": 10,
+        "dps": 100,
         "plan": {
           "water": 7080,
           "waterQty": 28
@@ -708,6 +760,7 @@
         "avgPrice": 22485,
         "buyLevel": 1,
         "maxLevel": 10,
+        "dps": 1140,
         "plan": {
           "water": 18800,
           "waterQty": 20
@@ -720,6 +773,7 @@
         "avgPrice": 15590,
         "buyLevel": 1,
         "maxLevel": 10,
+        "dps": 1000,
         "plan": {
           "water": 13430,
           "waterQty": 13
@@ -732,6 +786,7 @@
         "avgPrice": 29825,
         "buyLevel": 1,
         "maxLevel": 10,
+        "dps": 1360,
         "plan": {
           "water": 25900,
           "waterQty": 13
