@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 00:16",
+ "updated": "2027-01-01 00:21",
  "holdings": [
   {
    "code": "KRW-BTC",
@@ -97,8 +97,8 @@
   "monthRealized": 0,
   "yearRealized": 0,
   "cumRealized": 2150543,
-  "acctMonthRealized": 2688,
-  "acctYearRealized": -5712654,
+  "acctMonthRealized": 0,
+  "acctYearRealized": 0,
   "acctCumRealized": 7378801,
   "acctSince": "2020-11-24",
   "todayRealized": 0,
