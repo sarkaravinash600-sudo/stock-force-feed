@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31 10:59",
+  "updated": "2026-12-31 11:16",
   "holdings": [
     {
       "code": "000270",
@@ -41,9 +41,7 @@
       "dps": 10000,
       "plan": {
         "trailArm": 540000,
-        "trailQty": 33,
-        "trailExitFlag": 1,
-        "fastArm": 472500
+        "trailQty": 16
       }
     },
     {
@@ -277,7 +275,9 @@
       "dps": 8690,
       "plan": {
         "trailArm": 187100,
-        "trailQty": 39
+        "trailQty": 78,
+        "trailExitFlag": 1,
+        "fastArm": 163700
       }
     },
     {
