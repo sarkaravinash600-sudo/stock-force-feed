@@ -1,62 +1,62 @@
 {
-  "asof": "2026-12-31 08:57",
-  "generated_at": "2026-12-31T08:57:56.018958+09:00",
-  "summary": "미 연준의 추가 금리 인상 예고와 인공지능 투자 우려로 뉴욕증시가 하락했습니다. 원달러 환율은 1330원대에서 공방을 벌였으며, 가상자산 시장에서 비트코인은 5만 달러를 돌파했습니다. 한편 올해 소비자물가는 2.7% 상승하며 인플레이션 압력이 지속되었습니다.",
-  "summary_long": "미국 연방준비제도의 추가 금리 인상 예고와 인공지능 관련 투자 우려가 겹치면서 뉴욕증시가 3거래일 연속 하락세를 보였습니다. 뉴욕증시 하락과 함께 미국 연준의 빅스텝 논의 소식이 전해지면서 글로벌 금융시장의 경계감이 고조되었습니다. 국내 외환시장에서 원달러 환율은 강달러 압력과 배당금 역송금 변수가 겹치면서 1330원대에서 공방을 벌였습니다. 이러한 거시경제적 불확실성 속에서도 가상자산 시장에서는 미 연준의 금리 인상 우려에도 불구하고 비트코인이 5만 달러를 돌파하며 숏 포지션 청산 물량이 집중되는 흐름을 나타냈습니다. 국내 증시를 둘러싼 투자자 설문 조사에서는 응답자의 75%가 코스피 강세를 전망했으며 60%가 내년 증시 주도주로 반도체를 꼽았습니다. 새해 초반 국내 증시는 삼성전자 실적 발표와 미국 소비자가전쇼를 앞두고 있으며 반도체 실적과 미중 갈등이 첫 시험대가 될 것으로 전망되고 있습니다. 올해 국내 증시에서는 인공지능 인프라와 보안 관련 종목들이 강세를 보인 반면 바이오와 콘텐츠 업종은 부진한 모습을 보였습니다. 또한 수출용 바이오 의약품에 대한 등록만으로 생산이 가능해지는 위탁개발생산 규제지원법이 시행에 들어갔습니다. 한편 올해 소비자물가는 2.7% 오르며 3년 만에 최고치를 기록했고 12월 물가 역시 3% 턱밑까지 오르는 등 인플레이션 압력이 지속되었습니다. 정부와 지자체 차원에서는 무장애 관광 표준조례안이 처음 마련되었고 당진사랑상품권 할인율이 상향 조정되는 등의 민생 경제 대책도 함께 추진되었습니다.",
+  "asof": "2026-12-31 12:01",
+  "generated_at": "2026-12-31T12:01:07.299826+09:00",
+  "summary": "8월 수출물가는 환율 하락으로 3년 8개월 만에 최대폭 하락했습니다. 1~11월 국세 수입은 작년 동기보다 100조 원 늘었으며, 미 연준의 매파적 기류 속 금값은 4개월 연속 하락했습니다. 비트코인은 5%대 급등해 5만 달러선을 회복했습니다.",
+  "summary_long": "환율 하락의 영향으로 지난 8월 수출물가가 3.7% 하락하며 3년 8개월 만에 최대폭의 하락세를 기록했습니다. 이와 함께 올해 1월부터 11월까지 국세 수입은 법인세와 증시 거래 활성화 등에 힘입어 작년 동기 대비 100조원 늘어난 453조 9000억원을 기록했습니다. 글로벌 금융시장에서는 미국 연방준비위원회의 12월 FOMC 의사록을 통해 매파적 기류가 재확인되었으며, 추가 금리 인상 가능성과 함께 빅스텝 언급까지 더해지면서 금값은 4개월 연속 하락세를 보였습니다. 가상자산 시장에서는 양자 위협 대응 절충안이 나온 가운데 비트코인이 5%대 급등세를 나타내며 5만달러선을 회복했습니다. 국내 자본시장에서는 개인투자자들이 88조원을 순매수한 반면, 외국인 투자자들은 역대급 규모인 232조원을 순매도하는 수급 흐름이 이어졌습니다. 부동산 시장과 관련해서는 내년 상반기가 실수요자의 내집마련 적기가 될 수 있다는 전망이 나오는 가운데, 규제와 금리가 핵심 변수로 작용할 것으로 예상됐습니다. 산업계에서는 HD현대중공업이 직영과 협력사 3만 7000명을 대상으로 5000억원의 연말 성과금을 지급하기로 결정했습니다. 또한 서울경제진흥원 신임 대표이사로 이수연 전 서울시 경제실장이 취임하여 뷰티기업의 수출 경쟁력 강화를 추진하겠다고 밝혔습니다.",
   "themes": [
     "금리/연준",
     "반도체",
     "환율",
-    "유가/원자재"
+    "부동산/내수"
   ],
   "highlights": [
     {
-      "title": "30년물 금리 연속 상승 ... 45년만에 신기록 왜",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZbTRMemJHNmt3OTROdHY5N2Z4cHRPcXlIYmxrYk9MalJrTHFPRDBWUEhrQVp5NGh3YUhhRldpOHduRE12akxVU0E0czJXRFQ5Y1E?oc=5",
-      "source": "매일경제",
-      "time": "08:55"
+      "title": "환율 하락에 8월 수출물가 3.7%↓…3년 8개월 만에 최대폭",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDdHdhNUVKenhkcmEtOE02VEpwYmtmdWg3TFBkZDkyYVgtVGdGSUFLb3NKR1hOZzRNdGN3d25lbmFOZVdYWE1SZ3dxQVYxaWFZaVE?oc=5",
+      "source": "매일경제 마켓",
+      "time": "11:56"
     },
     {
-      "title": "문체부, '무장애 관광 표준조례안' 첫 마련…지자체 책무 명시",
-      "link": "https://www.yna.co.kr/view/AKR20261231028200030",
+      "title": "'취임 100일' 이소영 장관 \"자영업 대책 마련하고 양극화 완화\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231080800030",
       "source": "",
-      "time": "08:51"
+      "time": "11:55"
     },
     {
-      "title": "비트코인, 美 금리 인상 우려에도 5만달러 돌파…숏 포지션 줄청산",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iT1NKdUkzY3UtOXdrWkgtMWhyQ0NlZHE1ckp6dVlZT1Y1RUs4NVlPZDUzN01TMzZZUmZfWmdIU0JIZW51dVNweGZUODhUNGlT?oc=5",
-      "source": "블루밍비트",
-      "time": "08:51"
+      "title": "이수연 서울경제진흥원 대표 “뷰티기업 수출 경쟁력 강화”",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1neGJyVW5KeHFzbFM3SGRaZFllTTgwVW5NYUNJSkFGcG9QdVlaTXlQNkRVZG03OWlHQ0FFZjNNdS15RjItc0dLeEJXbVVNVEdUbUF1WVBJeE1pNjREMXVkNWRocw?oc=5",
+      "source": "코스모닝",
+      "time": "11:55"
     },
     {
-      "title": "뉴욕증시 3거래일 연속 하락…다우 5만선 하회",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZM1FxX254X3pXUUROcGhHaTNYa3lhWms3Vl9KRnNNRmJ0cng5Z0JBbXl0RU1ZODZHRkNhODdwalpyQnk2XzluUnJGc3BvamJrRWJsVk5WelZoMXFuZnk2V1JMc18?oc=5",
-      "source": "서울경제TV",
-      "time": "08:51"
+      "title": "12월 FOMC 의사록, 매파적 기류 재확인",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40djRQd0llUC1EY0Itc1lldGVNNGxGakdybkRSWFdackp4dmxnWU1UQjZiV09CQ096RzdDVGEzVFAxMFFEOVBiYnVHd0FadXhreERBWnpLR2dyQkdDVmdiY1VDNWl0YXQzYklVQw?oc=5",
+      "source": "위클리서울",
+      "time": "11:37"
     },
     {
-      "title": "원·달러 환율, 1330원대 공방 예상…美 추가 긴축·배당금 역송금 변수",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43aHVyQ1MyVUJxeGdlTnhVLThzcURaWk9YUlJUWGFId3gzUUMwa0lXbkRwUmlmNkFjcG85SGJQTV9wdEZRRmphRzlabF9wX3owWUNQYmZ2Q2NyXy1SUFYySnUtNWU1cExDYUpPeXloNzJndU1n?oc=5",
-      "source": "조세일보",
-      "time": "08:50"
+      "title": "김용식 인천본부세관장 취임…\"촘촘한 검사체계 구축\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231076900065",
+      "source": "",
+      "time": "11:35"
     },
     {
-      "title": "투자자 60% \"내년 증시 주도주는 반도체\"…75% 코스피 강세 전망",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nY2FlX2hRTGJYM1ZfbTcyendJRkFudW1Qdkw2V0h5bk5uZjhILUVxSndUaGpOUHRQUUF6dFBPbmhGWGdxem5iVmNocV9HbFNRQVdzYnBjVWtJUHlr?oc=5",
-      "source": "뉴스핌",
-      "time": "08:49"
+      "title": "정점식 \"조의장, 일몰법 정부 이송 거부…폐지되길 바라나\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231071300001",
+      "source": "",
+      "time": "11:34"
     },
     {
-      "title": "\"금리 인하 기대만으로도 증시 반등...에너지·바이오 주목\"",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VVnIweXpqZVZQbzZ1VEJYck4zUmJLRFR1RGZfSzRwOTdpT0JJblYyUm05UkQzZUpFeHNYTmNlQ2o0dDJtckNpemFEbENMVG5VRnpidzBjQ1hEa1d6SVE?oc=5",
-      "source": "뉴스투데이",
-      "time": "08:49"
+      "title": "비트코인 5%대 급등 5만달러 회복…양자 위협 대응 절충안 나와",
+      "link": "https://www.yna.co.kr/view/AKR20261231076000002",
+      "source": "",
+      "time": "11:32"
     },
     {
-      "title": "2026 증시｜반도체 끌고 외인 던져…코스피 G20 2년째 1위",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtZFV0am53WUdSVFgwaF9jRU1LVGlRR0dBSjdnbVhWYWt2RkY0bWtzZ2hyYWdKUkNQdHBGU1loc0MxaWtMM3dBX192SDVxTHllYWl0Vy0xZ2lPRXdWMFZyN3l2Vm1lbGo4VWc?oc=5",
-      "source": "OBC 뉴스",
-      "time": "08:48"
+      "title": "[2027년 신년사] 박준기 한국농촌경제연구원장",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RN0EwMkJMYzk2R25ReWhEZnBzWlhheUEyd2RxRW9EYTEzNFVNU1FhMHRaRmNNRlVlNTFQS3hnMHByX29wZEdGUVNkMnBIdl9BaTRWRWVjVHpJMGRKd1drR2RLYnJITF9TNVNSa1RmY0g5UQ?oc=5",
+      "source": "월간친환경",
+      "time": "11:30"
     }
   ],
   "note": "AI 작성 시황 · 참고용(투자판단 책임은 본인)"
