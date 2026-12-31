@@ -1,39 +1,105 @@
-{
- "ts": 1798731857,
- "ts_str": "2027-01-01 00:44:17",
- "kiwoom_alive": true,
- "kiwoom_connected": true,
- "trading": true,
- "last_real": 0.0,
- "collect_auto_on": true,
- "collect_sched": "17:00",
- "collect_done_today": true,
- "collect_last_complete": "2027-01-01",
- "collect_progress": "완료",
- "watchdog_pid": 3216,
- "restarts_today": 1,
- "active_window": "07-04",
- "programs": {
-  "main": {
-   "alive": true,
-   "age": 27
-  },
-  "strategy": {
-   "alive": true,
-   "age": 15
-  },
-  "analyzer": {
-   "alive": true,
-   "age": 19
-  },
-  "watchdog": {
-   "alive": true,
-   "age": 0
-  }
- },
- "alert": null,
- "last_restart_result": "relaunch 노후(age=260s>240) @10:27",
- "restart_capped": false,
- "task_ok": true,
- "push_fail_streak": 0
-}
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Time & Device Info</title>
+  <style>
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 16px;
+    }
+    .card {
+      width: 100%;
+      max-width: 420px;
+      background: #1e293b;
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+    }
+    .clock {
+      font-size: 2.2rem;
+      font-weight: 700;
+      text-align: center;
+      letter-spacing: 1px;
+    }
+    .date {
+      text-align: center;
+      color: #94a3b8;
+      margin: 6px 0 18px;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.15);
+      font-size: 0.92rem;
+    }
+    .row:last-child { border-bottom: none; }
+    .label { color: #94a3b8; }
+    .value { font-weight: 600; text-align: right; word-break: break-word; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div id="clock" class="clock">--:--:--</div>
+    <div id="date" class="date">লোড হচ্ছে...</div>
+
+    <div class="row"><span class="label">প্ল্যাটফর্ম</span><span id="platform" class="value">-</span></div>
+    <div class="row"><span class="label">স্ক্রিন রেজোলিউশন</span><span id="screen" class="value">-</span></div>
+    <div class="row"><span class="label">ভাষা</span><span id="lang" class="value">-</span></div>
+    <div class="row"><span class="label">অনলাইন স্ট্যাটাস</span><span id="online" class="value">-</span></div>
+    <div class="row"><span class="label">CPU Cores</span><span id="cores" class="value">-</span></div>
+    <div class="row"><span class="label">RAM (আনুমানিক)</span><span id="ram" class="value">-</span></div>
+    <div class="row"><span class="label">ব্যাটারি</span><span id="battery" class="value">চেক করা হচ্ছে...</span></div>
+    <div class="row"><span class="label">User Agent</span><span id="ua" class="value">-</span></div>
+  </div>
+
+  <script>
+    function updateClock() {
+      const now = new Date();
+      document.getElementById("clock").textContent = now.toLocaleTimeString("bn-BD");
+      document.getElementById("date").textContent = now.toLocaleDateString("bn-BD", {
+        weekday: "long", year: "numeric", month: "long", day: "numeric"
+      });
+    }
+
+    function loadDeviceInfo() {
+      document.getElementById("platform").textContent = navigator.platform || "অজানা";
+      document.getElementById("screen").textContent = `${screen.width} × ${screen.height} (DPR ${window.devicePixelRatio})`;
+      document.getElementById("lang").textContent = navigator.language || "অজানা";
+      document.getElementById("online").textContent = navigator.onLine ? "অনলাইন" : "অফলাইন";
+      document.getElementById("cores").textContent = navigator.hardwareConcurrency || "অজানা";
+      document.getElementById("ram").textContent = navigator.deviceMemory ? `${navigator.deviceMemory} GB` : "ব্রাউজার ব্লকড";
+      document.getElementById("ua").textContent = navigator.userAgent;
+
+      if (navigator.getBattery) {
+        navigator.getBattery().then(bat => {
+          const updateBat = () => {
+            const pct = Math.round(bat.level * 100);
+            document.getElementById("battery").textContent = `${pct}% (${bat.charging ? "চার্জিং" : "ডিসচার্জিং"})`;
+          };
+          updateBat();
+          bat.addEventListener("levelchange", updateBat);
+          bat.addEventListener("chargingchange", updateBat);
+        });
+      } else {
+        document.getElementById("battery").textContent = "সাপোর্টেড নয়";
+      }
+    }
+
+    updateClock();
+    setInterval(updateClock, 1000);
+    window.addEventListener("online", loadDeviceInfo);
+    window.addEventListener("offline", loadDeviceInfo);
+    loadDeviceInfo();
+  </script>
+</body>
+</html>
