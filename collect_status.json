@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31 18:36:58",
+  "updated": "2026-12-31 18:41:53",
   "system": {
     "connected": true,
     "trading": true,
@@ -7,7 +7,7 @@
     "pid": 636,
     "watchdog_enabled": true,
     "restarts_today": 1,
-    "heartbeat_age_sec": 2
+    "heartbeat_age_sec": 32
   },
   "collections": [
     {
@@ -74,7 +74,7 @@
       "table": "match",
       "label": "매칭",
       "tr": "파생",
-      "rows": 121815,
+      "rows": 121814,
       "codes": 2525,
       "target": 2358,
       "first": "2026-04-15",
@@ -82,7 +82,7 @@
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "최신 12-30 · 121,815행",
+      "fmt": "최신 12-30 · 121,814행",
       "schedule": "매일 투17:05·창16:20·신15:35·일15:35"
     },
     {
@@ -125,15 +125,15 @@
       "table": "news_volume",
       "label": "뉴스량",
       "tr": "뉴스크롤",
-      "rows": 23518,
+      "rows": 23543,
       "codes": 628,
       "target": 2358,
       "first": "2025-02-03",
-      "last": "2026-12-30",
+      "last": "2026-12-31",
       "progress_pct": null,
       "busy": false,
       "state": "idle",
-      "fmt": "최신 12-30 · 23,518행",
+      "fmt": "최신 12-31 · 23,543행",
       "schedule": ""
     },
     {
