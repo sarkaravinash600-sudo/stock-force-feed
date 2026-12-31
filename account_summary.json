@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 00:06",
+  "updated": "2027-01-01 00:07",
   "todayRealized": 0,
   "weekRealized": 11110,
   "realizedSeries": [
@@ -1654,7 +1654,7 @@
   "primary_account": "3699285811",
   "accounts": {
     "5101152910": {
-      "updated": "2027-01-01 00:06",
+      "updated": "2027-01-01 00:07",
       "todayRealized": 0,
       "weekRealized": 13604,
       "realizedSeries": [
@@ -2080,7 +2080,7 @@
       "dividendYear": 2027
     },
     "5931460210": {
-      "updated": "2027-01-01 00:06",
+      "updated": "2027-01-01 00:07",
       "todayRealized": 0,
       "weekRealized": 0,
       "realizedSeries": [
@@ -2482,11 +2482,11 @@
       "monthRealized": 0,
       "yearRealized": 0,
       "cumRealized": 5171549,
-      "yearDividend": null,
-      "dividendYear": null
+      "yearDividend": 0,
+      "dividendYear": 2027
     },
     "6070547210": {
-      "updated": "2027-01-01 00:06",
+      "updated": "2027-01-01 00:07",
       "todayRealized": 0,
       "weekRealized": 0,
       "realizedSeries": [
@@ -2868,7 +2868,7 @@
       "dividendYear": null
     },
     "6138743810": {
-      "updated": "2027-01-01 00:06",
+      "updated": "2027-01-01 00:07",
       "todayRealized": 0,
       "weekRealized": 0,
       "realizedSeries": [
