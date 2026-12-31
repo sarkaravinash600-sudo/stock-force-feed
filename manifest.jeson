@@ -1,0 +1,12 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "BD.TIME.AND.DETAILS",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Bdtime",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "id": "bdtime.app"
+}
