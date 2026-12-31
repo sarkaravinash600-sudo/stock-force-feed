@@ -1,62 +1,62 @@
 {
-  "asof": "2026-12-31 16:01",
-  "generated_at": "2026-12-31T16:01:04.748387+09:00",
-  "summary": "미국 연방준비제도의 매파적 기조와 인공지능(AI) 열풍이 오늘의 주요 경제 흐름으로 나타났습니다. 연준의 정책 방향과 AI 관련 움직임이 시장에 영향을 미쳤습니다.",
-  "summary_long": "미국 연방준비제도의 매파적 기조와 인공지능(AI) 열풍",
+  "asof": "2026-12-31 20:00",
+  "generated_at": "2026-12-31T20:00:59.271628+09:00",
+  "summary": "연준의 매파적 기조와 국제유가 급등 영향으로 코스피는 보합권을 기록했습니다. 원·달러 환율은 1325.9원에 마감했으며, 서울 아파트값은 5주째 하락세를 보였습니다. 메모리 반도체 가격의 변동성이 확대된 가운데 기업들의 개인정보 유출 사고도 발생했습니다.",
+  "summary_long": "새해 벽두부터 연방준비제도의 매파적 기조와 이란 재공습 검토 보도에 따른 국제유가 5%대 급등, 금리 인상 공포가 겹치면서 국내외 금융시장에 부담으로 작용했습니다. 코스피는 금리와 유가, 인공지능 속도 조절론 부담 속에서 보합권 등락을 거듭하는 모습을 보였습니다. 아시아 증시에서는 중국과 홍콩 증시가 당국의 부양책에 힘입어 상승 마감했고, 인도 증시는 국제유가와 매파 연준의 악재를 딛고 반등 마감했습니다. 2026년 마지막 거래일을 맞이한 원·달러 환율은 1,325.9원에 마감하여 1년 새 113원 하락한 기록을 남겼으며, 환율 하락에 대응하여 외환당국이 3분기 180억 달러를 순매수하며 역대 최대 규모를 기록했습니다. 산업계에서는 휘발유 최고가격제가 1월 1일부로 해제되면서 가격이 더 내려갈 것이라는 전망이 나왔고, 경유와 등유에 대한 최고가격제는 유지되었습니다. 반면 PC용 D램 가격은 9개월 만에 상승세가 멈췄고 낸드플래시 가격은 두 달 새 21% 하락하는 등 메모리 반도체 가격의 변동성이 확대되었습니다. 서울 아파트값은 5주째 하락세를 이어갔고 전세 시장은 99주 만에 상승 행진을 마감했습니다. 이와 함께 정치권에서는 국민의힘이 오후 8시 필리버스터를 중단하고 지방세기본법과 지방세법 처리에 협조하기로 합의했습니다. 금융권에서는 김철회 농협손보 신임 대표가 취임하여 현장경영 강화를 선언했으며, KFC코리아와 hy에서 잇단 개인정보 유출 사고가 발생해 임직원 등의 피해가 확인되었습니다.",
   "themes": [
     "금리/연준",
     "반도체",
     "환율",
-    "부동산/내수"
+    "중국/수출"
   ],
   "highlights": [
     {
-      "title": "한은 긴축기조 유지…금리 1~2회 올릴 듯",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxb3NEcHN0MmI4WDZmNzZYWFFjRWJvNWxPMkx4bERlU2xGQ1doS3Q2bERfUm12TFpFTmQ4Mm95WEpIeG1JYmd6WExPX1FrT1U5MC11dTBCcjlwQQ?oc=5",
-      "source": "한국경제",
-      "time": "15:55"
+      "title": "[인도증시] 국제유가·매파 연준 악재 딛고 반등 마감...연간 기준으론 11년 만에 하락",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9hVzZaVHdzVDEzVXFvbWdXUW9UcHU2VDU4WnVHaGljUXhZckxXYmVwR3ByZGIzWnV6d25oYVJkaVE2dkFkQVJlR2Z5TkIyV2dLNEo2R2NyR09CRTFl?oc=5",
+      "source": "뉴스핌",
+      "time": "19:40"
     },
     {
-      "title": "코스피 제친 탄소배출권…올해 122.5% 벌고 덜 흔들려",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yRjExNjBDZWdUSHRmVGZVRy1IeEpvR0RINmdiM1dkN3ptTE9Vd01YcnU4WDhna2FGSGQ2dHBYYkhBaVF5RTZkck1hcmNfSklhZGtXWWZvNEZkbDFMV0lCRTRKczVXMFUz?oc=5",
-      "source": "자본시장뉴스",
-      "time": "15:50"
-    },
-    {
-      "title": "원·달러 환율, 7.1원 내린 1325.9원 마감(종합)",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lSWRDVldYUmYzRDh0azFENEMxZENGQkt2Snk4WWsycVJwOVJqYV9UUDR6ZUZuMzdpQl81eEk0aHlwbDN1RURrUDBOUHlvcFdyWXEyTk9tMUFkcXJQcmtoMNIBeEFVX3lxTE9SR0Y4UTFKc3lIRGxfLUJSSExDV19DeDlsS0FBeWRSU2l2d2pGbUQ5VGdXaWxoOWZILVc5bEYyckUzNUhPUE42YjhCVjNWLW03T3NVM1UwRmRDeEpiQ0UzblQwMnhXY0NGTUNqT0JKSFFWY1Jjdlk1dQ?oc=5",
-      "source": "뉴시스",
-      "time": "15:44"
-    },
-    {
-      "title": "서울경제진흥원 신임 대표이사에 태백출신 이수연 전 서울시 경제실장",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91TGc5WFJxXzRxUlVqaGVHSWIwMExMbG1GanFQczRhMDQ4cFJ6MWd2OG5rdmlqQnBqZkhOWWMwMWNNSjRBTjlQSGZjZW9NQURXT090VWxKMXprd28?oc=5",
-      "source": "강원일보",
-      "time": "15:42"
-    },
-    {
-      "title": "서태원 가평군수, 2027년 군정 5대 과제로 지역경제 활성화 추진",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85Y2RjYk5ncUwwQUlBcnVfWHd0RzQtWUdYWU9jYjhmY1hyb21uR1dobG5ETWJJS0hPcXRoUlV3MlFVSkY3Q0FPU0dhYmk3eXhIcUd3cXcteVU5NTlIZGpCQjhEZDU?oc=5",
-      "source": "매일일보",
-      "time": "15:41"
-    },
-    {
-      "title": "정초부터 금리 또 올리나?…내년 1월에도 물가 3% 오른다는 한은",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCdlROTFp3N1I4VGh3aTJFRzZ2R3c3d0d3aVdQMGtmOG9nb3VFNXJqejJRYWt5NVplYUt3U20xbTZVNkZDYWMwaGZzREVfUDdIbVloUERn?oc=5",
-      "source": "중앙일보",
-      "time": "15:41"
-    },
-    {
-      "title": "외국환시세(12월31일·15:30 기준가)",
-      "link": "https://www.yna.co.kr/view/AKR20261231118900002",
+      "title": "\"수협중앙회 여수로\" 1천500명 여수 시민 총궐기대회",
+      "link": "https://www.yna.co.kr/view/AKR20261231157300054",
       "source": "",
-      "time": "15:41"
+      "time": "19:31"
     },
     {
-      "title": "금리 불확실성에 개발비 부담까지 떠안는 게임업계, 투자전략 재점검",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rd3B5enFTNU1nVjFrTHlRRk1RUkVGWFA0ZUx3cnFIUjZkem9vd1JYM0YzTTBxc25RcmxNajdqX012eWFrcFZ2U0FJOTJmSmFBWGh1cEhNWGQ0c0pSVnM5aGswYmxkeENWMjFRb2Zn?oc=5",
-      "source": "폴리뉴스 Polinews",
-      "time": "15:39"
+      "title": "전남광주 동구, AI 미래산업과 골목경제 양축으로 행정조직 재편",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kRHlzWDNMaVdtNHFLSE01dF9FbE9EUmE2MVg0LWc2Y0dVRDdnb09mblJCS3U5TWJwZ1drTkU5c1dwN2loMTV0MzJocWV3WHRlWDJ6WHBIaUx1aFQtU1ZYMmVMQkQ?oc=5",
+      "source": "매일일보",
+      "time": "19:24"
+    },
+    {
+      "title": "환율 공부합시다 : 환율 결정요인 및 27년 전망.",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRTV5XzA1ckhwUG9ZMFBnYzFLR3Zoak80NG90ZHlnVUZBYnVHTHhSYktrZTIyQ0RfazMwR1llbFpvYlZuVjZIWUxMTHlCa1ZfUGJLbHFrdUFfQWNTTmxrLTFjZUlnVGppNm5XSG9iOWl4NjJCLVZvVFdCaG1JQUNQYUQzdw?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "time": "19:21"
+    },
+    {
+      "title": "[속보] 국힘 \"오후 8시 필버 중단…지방세기본법·지방세법 처리 협조\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231156300001",
+      "source": "",
+      "time": "19:18"
+    },
+    {
+      "title": "시진핑 \"올해 경제 4.6% 성장\"…내년 당대회 앞두고 안정 강조",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rSUFhUUJFc0cyWmFYRWhaTDNqbFdESWJqd3BKYzExMEpuNlhaTnRnbllkX2U2YWFJaWNKbHhjN3c3RGE3TXZjU01yQ0x0ZU4yYUVEQmtIeE5SaGPSAWBBVV95cUxObU9oelRweE55UUkyaU5jejl1ZF9RWG1XTzNpeEFtd1RQZERrakRNMThCb21LSFpVZWhRamlFczhpdm1DekRKX19aNlFUVUc5NXJDZndEc0hDeG80bVBhZ3U?oc=5",
+      "source": "연합뉴스",
+      "time": "19:13"
+    },
+    {
+      "title": "트럼프 이란 다시 때리나…유가 5% 폭등, 금리인상 공포",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OdDBrUnNLNkNLcDdIQVlqN0lUcGxPSm5zNmlidUNnZnRjSWJINURtOVE2cGRCVkJBMUdoNm50b3hsdnRJVnhpcGprYm5mbGdqQVc3TWNaM0tIdw?oc=5",
+      "source": "한국경제",
+      "time": "19:07"
+    },
+    {
+      "title": "유럽 증시 연간 12% 상승 전망…AI 투자와 지정학적 갈등 속 선전",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxQkVKOVd0M2ZEVDlETXpyY21DS2tha2JPRzBjaFh2b3pFRk4zalN1ZUllQUZpWlI0Z2ZfSGRHTlhvalVxRzVYbUJ6b09WZEZ4V0hRVnBpNzlvRE1HUnJ0QkhsZE5SeHM?oc=5",
+      "source": "제민일보",
+      "time": "19:04"
     }
   ],
   "note": "AI 작성 시황 · 참고용(투자판단 책임은 본인)"
